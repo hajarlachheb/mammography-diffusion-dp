@@ -1,0 +1,54 @@
+{
+ "backbone": "dinov3_vits16",
+ "eps": 1,
+ "seeds_used_for_selection": [
+  42,
+  43,
+  44
+ ],
+ "rule": "highest seed-mean validation benign AUPRC at the selected checkpoint; test metrics not used",
+ "candidates": {
+  "Real": [
+   "1e-5",
+   "1e-4",
+   "1e-3",
+   "1e-2"
+  ],
+  "Real, matched schedule": [
+   "1e-5",
+   "1e-4",
+   "1e-3",
+   "1e-2"
+  ],
+  "Mixed": [
+   "1e-5",
+   "1e-4",
+   "1e-3",
+   "1e-2"
+  ]
+ },
+ "val_means": {
+  "Real@1e-5": 0.4684,
+  "Real@1e-4": 0.5763,
+  "Real@1e-3": 0.698,
+  "Real@1e-2": 0.6518,
+  "Real, matched schedule@1e-5": 0.4801,
+  "Real, matched schedule@1e-4": 0.5945,
+  "Real, matched schedule@1e-3": 0.7596,
+  "Real, matched schedule@1e-2": 0.5695,
+  "Mixed@1e-5": 0.5236,
+  "Mixed@1e-4": 0.6214,
+  "Mixed@1e-3": 0.7678,
+  "Mixed@1e-2": 0.6239
+ },
+ "best_lr": {
+  "Real": "1e-3",
+  "Real, matched schedule": "1e-3",
+  "Mixed": "1e-3"
+ },
+ "best_at_grid_edge": {
+  "Real": false,
+  "Real, matched schedule": false,
+  "Mixed": false
+ }
+}

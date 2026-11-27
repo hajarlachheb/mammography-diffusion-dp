@@ -1,0 +1,19 @@
+arm,privacy,description,dataset,n_seeds,auroc_mean,auroc_sd_ddof1,auprc_mal_mean,auprc_mal_sd_ddof1,auprc_ben_mean,auprc_ben_sd_ddof1
+A,DP eps6,"Real-only, bs128, q 1/9 (accepted)",CBIS-DDSM,3,0.5707,0.0585,0.4735,0.052,0.6771,0.0481
+A,DP eps6,"Real-only, bs128, q 1/9 (accepted)",BCDR,3,0.5394,0.0136,0.4757,0.0051,0.5923,0.0259
+M1,DP eps6,"Real-only, bs34, q 1/33 (accepted)",CBIS-DDSM,3,0.5929,0.0395,0.508,0.0374,0.6941,0.0318
+M1,DP eps6,"Real-only, bs34, q 1/33 (accepted)",BCDR,3,0.5688,0.0183,0.5077,0.0084,0.6172,0.0235
+C,DP eps6,"Real + CC-NET, bs128, q 1/33 (accepted)",CBIS-DDSM,3,0.6196,0.0178,0.5653,0.0294,0.7013,0.0158
+C,DP eps6,"Real + CC-NET, bs128, q 1/33 (accepted)",BCDR,3,0.6305,0.0086,0.5742,0.0063,0.6754,0.0115
+CPERM,DP eps6,Real + CC-NET with permuted synthetic labels,CBIS-DDSM,3,0.5864,0.0409,0.4873,0.0315,0.6917,0.031
+CPERM,DP eps6,Real + CC-NET with permuted synthetic labels,BCDR,3,0.5656,0.0232,0.4981,0.0153,0.6195,0.0256
+SYNONLY_NP,non-DP,"CC-NET only, non-private head",CBIS-DDSM,3,0.7319,0.002,0.6466,0.0019,0.8086,0.0017
+SYNONLY_NP,non-DP,"CC-NET only, non-private head",BCDR,3,0.6916,0.0025,0.665,0.0031,0.7191,0.002
+SYNPRE_DPFT,DP eps6 (fine-tune stage only),non-DP CC-NET head pretraining -> Real-only DP fine-tune (A schedule),CBIS-DDSM,3,0.7334,0.0014,0.6498,0.0021,0.8091,0.0011
+SYNPRE_DPFT,DP eps6 (fine-tune stage only),non-DP CC-NET head pretraining -> Real-only DP fine-tune (A schedule),BCDR,3,0.6937,0.0024,0.6678,0.0028,0.7218,0.0017
+A_INF,non-DP,"Real-only, bs128, 300 ep (2,700 updates)",CBIS-DDSM,3,0.7844,0.0017,0.7087,0.0034,0.8455,0.0014
+A_INF,non-DP,"Real-only, bs128, 300 ep (2,700 updates)",BCDR,3,0.6965,0.0038,0.6543,0.0025,0.7328,0.0032
+M1_INF,non-DP,"Real-only, bs34, 300 ep (9,900 updates)",CBIS-DDSM,3,0.79,0.0025,0.712,0.0025,0.8501,0.0013
+M1_INF,non-DP,"Real-only, bs34, 300 ep (9,900 updates)",BCDR,3,0.7071,0.0032,0.6601,0.0016,0.7422,0.0033
+C_INF,non-DP,"Real + CC-NET, bs128, 300 ep (9,900 updates)",CBIS-DDSM,3,0.768,0.0023,0.6895,0.0029,0.8348,0.0023
+C_INF,non-DP,"Real + CC-NET, bs128, 300 ep (9,900 updates)",BCDR,3,0.7,0.0045,0.6648,0.0046,0.7332,0.0041

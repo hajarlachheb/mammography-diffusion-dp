@@ -8,8 +8,8 @@ jobs:
   cpu-tests:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Install (CPU-only torch)
@@ -17,6 +17,19 @@ jobs:
           python -m pip install --upgrade pip
           pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cpu
           pip install -r requirements.txt
-          pip install -e . --no-deps
-      - name: Run tests (no medical data, no GPU, no training)
+          pip install -e legacy --no-deps
+      - name: All Python files compile
+        run: python -m compileall -q generation classification experiments figures legacy
+      - name: Published classifier scripts match their recorded hashes
+        run: |
+          python - <<'EOF'
+          import hashlib, json, pathlib
+          d = pathlib.Path('classification')
+          j = json.loads((d / 'PROVENANCE_HASHES.json').read_text())
+          bad = [k for k, v in j.items() if hashlib.sha256((d / k).read_bytes()).hexdigest() != v['published_sha256']]
+          assert not bad, bad
+          print(len(j), 'scripts verified')
+          EOF
+      - name: Legacy-protocol tests (no medical data, no GPU, no training)
+        working-directory: legacy
         run: pytest

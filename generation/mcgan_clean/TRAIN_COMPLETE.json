@@ -1,0 +1,9 @@
+{
+  "finished": "2026-11-15T02:18:31+0100",
+  "epochs": 1400,
+  "updates": 96600,
+  "generator_updates": 49000,
+  "checkpoint": "$MDP_WORKSPACE/analysis/clean_mcgan_comparison_20261114/generator/epoch_1400.pt",
+  "sha256": "9de66cd08dd4ce5a2ef4eb833f1a6536c2d1f70f9acf442e03fa0d5b614a292a",
+  "allowlist_sha256": "12692178bfcaf569718e016da1eebf0c1d64278c304e52dae192de7fb17aa22d"
+}

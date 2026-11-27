@@ -1,0 +1,124 @@
+{
+  "created": "2026-11-14T23:05:54+0100",
+  "public_repo": "https://github.com/RichardObi/mammo_dp",
+  "public_commit": "20caed79441855870bae6f7efca1cac0ca8bac7e",
+  "generator": {
+    "seed": 42,
+    "checkpoint_epoch": 1400,
+    "epoch_semantics": "1400 complete passes; epoch_index0=1399",
+    "initialization": "scratch",
+    "use_dp": false,
+    "allowlist_sha256": "12692178bfcaf569718e016da1eebf0c1d64278c304e52dae192de7fb17aa22d",
+    "images": 1104,
+    "patients": 578,
+    "class_mapping": {
+      "is_benign_false": 0,
+      "is_benign_true": 1
+    },
+    "image_size": 128,
+    "input_range": [
+      0,
+      1
+    ],
+    "nz": 100,
+    "ngf": 64,
+    "ndf": 64,
+    "nc_including_condition": 2,
+    "n_cond": 2,
+    "embedding_dimensions": 50,
+    "normalization": "BatchNorm2d",
+    "generator_kernel": 4,
+    "discriminator_kernel": 6,
+    "leakiness": 0.1,
+    "batch_size": 16,
+    "batches_per_epoch": 69,
+    "optimizer": "Adam",
+    "lr_g": 0.0001,
+    "lr_d": 0.0001,
+    "betas": [
+      0.5,
+      0.999
+    ],
+    "weight_decay": 0,
+    "smoothing_real": [
+      0.7,
+      1.2
+    ],
+    "fake_label": 0,
+    "G_target": 1,
+    "updates": "D every batch; G on batch indices0,2,...68; public d_iters_per_g_update=1 and epoch-local counter reset;69D/35G per epoch",
+    "augmentation": {
+      "horizontal_flip": 0.5,
+      "vertical_flip": 0.5,
+      "random_resized_crop_scale": [
+        0.95,
+        1.0
+      ],
+      "random_resized_crop_ratio": [
+        0.95,
+        1.1
+      ],
+      "note": "pinned public script values; reference prose differs"
+    },
+    "compatibility": "same public G/D parameterized architecture; D final Sigmoid expressed in BCEWithLogitsLoss to preserve targets above1 under currentPyTorch; no target clipping",
+    "resume": "epoch-boundary checkpoints, G/D/Adam/RNG/order state; no alternate epoch selection",
+    "expected_D_updates": 96600,
+    "expected_G_updates": 49000
+  },
+  "generation": {
+    "seed": 20261114,
+    "n": 3000,
+    "per_class": 1500,
+    "batch_size": 32,
+    "conversion": "fixed saturation to real training range[0,1], multiply255, round nearest, uint8 grayscalePNG; report clipping fractions; replaces historical modulo-overflow conversion",
+    "pool_shared_across_runs": true,
+    "filtering": "none; any invalid/nonfinite sample fails stage"
+  },
+  "classifier": {
+    "epsilon": [
+      1,
+      6,
+      60
+    ],
+    "delta": 0.0001,
+    "lr_grid": [
+      1e-05,
+      0.0001,
+      0.001,
+      0.01
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "runs": 36,
+    "epochs": 300,
+    "records": 4104,
+    "q": 0.030303030303030304,
+    "updates_per_epoch": 33,
+    "updates": 9900,
+    "requested_batch": 128,
+    "expected_batch": 124,
+    "physical_batch": 32,
+    "head": "ref_mlp",
+    "backbone": "frozen ImageNet Swin-T",
+    "optimizer": "AdamW",
+    "weight_decay": 1e-08,
+    "label_smoothing": 0.1,
+    "C": 1,
+    "accountant": "RDP",
+    "secure_mode": false,
+    "checkpoint_rule": "max validation benign AUPRC within[.75,1.05]\u00d7epsilon; exact tie lower validation loss",
+    "LR_rule": "three-seed validation mean; exact tie smallestLR",
+    "test_firewall": "ALL_DECISIONS_LOCKED.json saved+hashed before any test evaluation"
+  },
+  "bootstrap": {
+    "draws": 1000,
+    "rng_seed": 20261109,
+    "unit": "CBIS patient; reconstructed BCDR patient/group",
+    "statistic": "mean seed-matched metric difference; same group resample for all seeds and arms",
+    "seed_uncertainty": "sample SD and separate Student-t interval; ten-seed summaries excluded"
+  },
+  "privacy_scope": "non-private generator; classifier-only accountant, not end-to-end or patient DP"
+}

@@ -1,0 +1,24 @@
+{
+  "path": "$MDP_MODELS/ldm_ccnet_mammography/diffusion_best_model.pth",
+  "top_level_keys": [
+    "model",
+    "optimizer",
+    "epoch",
+    "best_loss",
+    "scale_factor",
+    "source_model",
+    "fine_tune",
+    "lr_scheduler"
+  ],
+  "epoch": 22,
+  "scheduler_last_epoch": 110,
+  "optimizer_step": 110.0,
+  "scalar_metadata": {
+    "epoch": 22,
+    "best_loss": 0.10683121596736347,
+    "scale_factor": 0.1,
+    "source_model": "Manojb/stable-diffusion-2-1-base",
+    "fine_tune": true
+  },
+  "membership_candidates": []
+}

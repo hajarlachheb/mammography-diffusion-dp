@@ -1,0 +1,15 @@
+{
+  "finished": "2026-11-15T02:19:00+0100",
+  "images": 3000,
+  "per_class": 1500,
+  "pool_digest": "a1b4639d501632298e05c7d0621704850bef840cc7184492eec5e59f649574d5",
+  "checkpoint_sha256": "9de66cd08dd4ce5a2ef4eb833f1a6536c2d1f70f9acf442e03fa0d5b614a292a",
+  "latent_file_sha256": "ee75d79b7377ce617bcb90e02a6bdb264d6271f66f6f0b8d5fe6240325c77fc6",
+  "manifest_sha256": "0a416891a43d0e492fae9027af253308f4caa39b02268577d54b1b922afcc06b",
+  "raw_min": -0.16351641714572906,
+  "raw_max": 0.9999974966049194,
+  "negative_clipping_fraction": 0.01065814208984375,
+  "above1_clipping_fraction": 0.0,
+  "manual_filtering": false,
+  "mixed_records": 4104
+}

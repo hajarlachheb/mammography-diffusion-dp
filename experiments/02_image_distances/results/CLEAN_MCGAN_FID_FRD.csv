@@ -1,0 +1,3 @@
+generator,metric,mean,sample_sd_ddof1,draws,n_per_side
+Clean MC-GAN epoch 1400,FID,226.67462227114524,3.8796531328299757,20,400
+Clean MC-GAN epoch 1400,FRD_v1,6.938825731546179,0.21527644306972793,20,400

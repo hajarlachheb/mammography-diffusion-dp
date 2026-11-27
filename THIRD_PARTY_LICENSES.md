@@ -1,24 +1,23 @@
 # Third-party licenses
 
-**What this repository does and does not distribute:**
-- It distributes original code under Apache-2.0 (`LICENSE`, `NOTICE`).
-- It does **not** vendor or copy third-party source files.
-- It does **not** distribute model weights, datasets or images.
+**What this repository distributes:**
+- Our code, under Apache-2.0 (`LICENSE`, `NOTICE`).
+- Vendored third-party code: the mammo_dp conditional DCGAN (`generation/mcgan_clean/vendor/gan_compare`, Apache-2.0).
+- The CC-NET weights (linked from `generation/README.md`), a derivative of Stable Diffusion 2.1-base under CreativeML
+  Open RAIL++-M.
+- No datasets or images.
 
 ## Code this work builds on
 
 | Project | License | Relationship | What is in this repository |
 |---|---|---|---|
-| [RichardObi/mammo_dp](https://github.com/RichardObi/mammo_dp) | Apache-2.0 (LICENSE file, verified 2026-10-27) | Reference study. Its classifier recipe and reference head are re-implemented in `train_classifier.py` | No copied files. MCGAN file names and hashes only (`configs/experiments/mcgan_pool_name_mapping.csv`) |
-| [RichardObi/ccnet](https://github.com/RichardObi/ccnet) | Apache-2.0 (LICENSE file, verified 2026-10-27) | CC-NET training approach followed by `src/mammo_diffusion_dp/generation/` | One adapted class (`Stage1Wrapper`) in both generation scripts, which carry a modification notice; attribution in `NOTICE` |
+| [RichardObi/mammo_dp](https://github.com/RichardObi/mammo_dp) | Apache-2.0 (LICENSE file, verified 2026-10-27) | Reference study. Its classifier recipe and reference head are re-implemented in the classifier trainers | `gan_compare` DCGAN code at commit `20caed79` (vendored for the clean MC-GAN); MCGAN file names and hashes in `legacy/` |
+| [RichardObi/ccnet](https://github.com/RichardObi/ccnet) | Apache-2.0 (LICENSE file, verified 2026-10-27) | CC-NET training approach | One adapted class (`Stage1Wrapper`) in `generation/ccnet/*.py` and in `legacy/src/.../generation/`; all carry a modification notice; attribution in `NOTICE` |
 
-**Copied-code check (done 2026-10-27).** A line-level comparison of both generation scripts against every Python file
-of ccnet found:
-- one adapted class, `Stage1Wrapper`;
-- otherwise only short generic lines (longest identical block: 6 lines).
-
-ccnet's files carry no copyright headers. Apache-2.0 obligations are met by `LICENSE`, `NOTICE` and the per-file
-modification notices. Both upstream projects are Apache-2.0, compatible with this repository's Apache-2.0 license.
+**Copied-code check (2026-10-27).** A line-level comparison of the `legacy/` generation scripts against every Python
+file of ccnet found one adapted class, `Stage1Wrapper`, and otherwise only short generic lines (longest identical
+block: 6 lines). The executed scripts in `generation/ccnet/` contain the same `Stage1Wrapper` class and carry the same
+notice. ccnet's files have no copyright headers to retain.
 
 ## Python dependencies (installed by the user, not redistributed)
 
@@ -26,28 +25,31 @@ modification notices. Both upstream projects are Apache-2.0, compatible with thi
 |---|---|
 | PyTorch, torchvision | BSD-3-Clause |
 | Opacus | Apache-2.0 |
-| NumPy, SciPy | BSD-3-Clause |
-| scikit-learn | BSD-3-Clause |
+| NumPy, SciPy, scikit-learn | BSD-3-Clause |
 | matplotlib | Matplotlib License (PSF-style) |
 | Pillow | MIT-CMU (HPND) |
 | PyYAML | MIT |
-| diffusers, transformers, accelerate (optional) | Apache-2.0 |
-| pytorch-fid (optional) | Apache-2.0 |
-| frd-score (optional) | Apache-2.0 (package metadata, verified) |
-| pytest (dev) | MIT |
+| diffusers, transformers, accelerate | Apache-2.0 |
+| pytorch-fid | Apache-2.0 |
+| frd-score | Apache-2.0 (package metadata, verified) |
+| PyTorch-FWD | Apache-2.0 (check the version you install) |
+| pytest | MIT |
 
-**Compatibility shim.** `fid_imagenet.py` contains a small shim that adapts pytorch-fid's call to `scipy.linalg.sqrtm`
-to newer SciPy. It wraps, and does not copy, pytorch-fid code.
-
-## Model weights downloaded at run time (not redistributed)
+## Model weights
 
 | Weights | Obtained via | Terms |
 |---|---|---|
-| Swin-T ImageNet-1k (`Swin_T_Weights.IMAGENET1K_V1`) | torchvision | torchvision model weights. Trained on ImageNet, whose terms restrict use to non-commercial research and education |
-| Stable Diffusion 2.1-base (CC-NET initialisation), repository `Manojb/stable-diffusion-2-1-base` | Hugging Face | CreativeML Open RAIL++-M (declared on the repository; use restrictions apply). **Provenance:** a third-party upload under the `Manojb` namespace. It carries Stability AI's original SD 2.1-base model card, but nothing on the page establishes that its weights are identical to `stabilityai/stable-diffusion-2-1-base` (checked 2026-10-27). The reported generator was initialised from this upload, so it is kept for reproducibility. Users substituting the official weights should expect possibly different results |
-| InceptionV3 FID weights `pt_inception-2015-12-05` | pytorch-fid | Distributed with pytorch-fid (Apache-2.0); originally from TensorFlow (Apache-2.0) |
-| FRDv1 feature extractor | frd-score / PyRadiomics | BSD-3-Clause (PyRadiomics) |
+| **CC-NET (ours)** | link in `generation/README.md` | CreativeML Open RAIL++-M, inherited from Stable Diffusion 2.1; its use restrictions apply to the weights and their outputs |
+| Stable Diffusion 2.1-base, repository `Manojb/stable-diffusion-2-1-base` (CC-NET initialisation) | Hugging Face | CreativeML Open RAIL++-M. A third-party upload carrying Stability AI's SD 2.1-base model card; identity with `stabilityai/stable-diffusion-2-1-base` is not established (checked 2026-10-27). Kept because the reported generator was initialised from it |
+| SDXL base 1.0, PixArt-α XL-2-512 (comparison pools) | Hugging Face | CreativeML Open RAIL++-M (SDXL); PixArt-α model license |
+| Swin-T ImageNet-1k (`Swin_T_Weights.IMAGENET1K_V1`) | torchvision | ImageNet terms restrict use to non-commercial research and education |
+| DINOv3 ViT-S/16 (LVD-1689M) | Meta | DINOv3 License |
+| DINOv2 ViT-L/14, RAD-DINO ViT-B/14 (image distances) | Hugging Face / torch hub | Their respective model licenses |
+| InceptionV3 FID weights `pt_inception-2015-12-05` | pytorch-fid | Apache-2.0 |
+| FRDv1 feature extractor | frd-score / PyRadiomics | BSD-3-Clause |
 
 ## Data
 
-The datasets are not covered by this repository's license; see `DATA_REDISTRIBUTION_AUDIT.md`.
+CBIS-DDSM (TCIA, CC BY 3.0 plus the TCIA Data Usage Policy), BCDR (on request from the BCDR team) and VinDr-Mammo
+(PhysioNet credentialed access) are not redistributed and are not covered by this repository's license. See
+`experiments/README.md`, section 01.

@@ -2,7 +2,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below, and cite Osuala et al. (2024)."
 type: software
-title: "Revisiting Privacy-Preserving Mammography Classification with Conditional Diffusion"
+title: "Understanding the Utility of Synthetic Images for Breast Mass Classification under Differential Privacy"
 version: 0.1.0
 license: Apache-2.0
 authors:

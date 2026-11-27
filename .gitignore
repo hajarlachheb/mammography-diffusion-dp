@@ -11,7 +11,7 @@ id_ed25519*
 credentials*
 secrets*
 
-# ---- datasets and medical images (never commit; see DATA_REDISTRIBUTION_AUDIT.md)
+# ---- datasets and medical images (never commit; see experiments/README.md)
 /data/
 /datasets/
 *.dcm
@@ -24,7 +24,7 @@ secrets*
 *.tif
 *.tiff
 # tracked publication figures are re-included explicitly
-!figures/publication/*.png
+!legacy/figures/publication/*.png
 
 # ---- model weights and checkpoints
 *.pth
@@ -65,3 +65,7 @@ env/
 *.zip
 config/dp_config.yaml
 config/base_config.yaml
+
+# ---- local workspace for the MDP_* paths and regenerated tables
+mdp_workspace/
+/results/

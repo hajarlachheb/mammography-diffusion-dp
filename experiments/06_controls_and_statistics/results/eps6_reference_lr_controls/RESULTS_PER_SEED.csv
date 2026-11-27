@@ -1,0 +1,55 @@
+arm,privacy,description,seed,dataset,n_test,selected_epoch_1based,eps_selected,eps_full_run,auroc,auprc_mal,auprc_ben
+A,DP eps6,"Real-only, bs128, q 1/9 (accepted)",42,CBIS-DDSM,402,299,5.9856,5.9975,0.5309,0.4451,0.6336
+A,DP eps6,"Real-only, bs128, q 1/9 (accepted)",42,BCDR,1106,299,5.9856,5.9975,0.5499,0.4815,0.6193
+A,DP eps6,"Real-only, bs128, q 1/9 (accepted)",43,CBIS-DDSM,402,300,5.9975,5.9975,0.5433,0.4418,0.6688
+A,DP eps6,"Real-only, bs128, q 1/9 (accepted)",43,BCDR,1106,300,5.9975,5.9975,0.5444,0.4718,0.5901
+A,DP eps6,"Real-only, bs128, q 1/9 (accepted)",44,CBIS-DDSM,402,294,5.9258,5.9975,0.6379,0.5335,0.7288
+A,DP eps6,"Real-only, bs128, q 1/9 (accepted)",44,BCDR,1106,294,5.9258,5.9975,0.524,0.4739,0.5676
+M1,DP eps6,"Real-only, bs34, q 1/33 (accepted)",42,CBIS-DDSM,402,294,5.9205,5.9921,0.5617,0.4857,0.6647
+M1,DP eps6,"Real-only, bs34, q 1/33 (accepted)",42,BCDR,1106,294,5.9205,5.9921,0.582,0.5165,0.6416
+M1,DP eps6,"Real-only, bs34, q 1/33 (accepted)",43,CBIS-DDSM,402,289,5.8608,5.9921,0.5797,0.4871,0.6898
+M1,DP eps6,"Real-only, bs34, q 1/33 (accepted)",43,BCDR,1106,289,5.8608,5.9921,0.5765,0.5067,0.6153
+M1,DP eps6,"Real-only, bs34, q 1/33 (accepted)",44,CBIS-DDSM,402,273,5.6654,5.9921,0.6373,0.5511,0.7279
+M1,DP eps6,"Real-only, bs34, q 1/33 (accepted)",44,BCDR,1106,273,5.6654,5.9921,0.5479,0.4998,0.5948
+C,DP eps6,"Real + CC-NET, bs128, q 1/33 (accepted)",42,CBIS-DDSM,402,191,4.5911,5.9921,0.6006,0.5327,0.6856
+C,DP eps6,"Real + CC-NET, bs128, q 1/33 (accepted)",42,BCDR,1106,191,4.5911,5.9921,0.6318,0.5682,0.6786
+C,DP eps6,"Real + CC-NET, bs128, q 1/33 (accepted)",43,CBIS-DDSM,402,294,5.9205,5.9921,0.6225,0.5735,0.701
+C,DP eps6,"Real + CC-NET, bs128, q 1/33 (accepted)",43,BCDR,1106,294,5.9205,5.9921,0.6384,0.5808,0.685
+C,DP eps6,"Real + CC-NET, bs128, q 1/33 (accepted)",44,CBIS-DDSM,402,189,4.5628,5.9921,0.6358,0.5898,0.7172
+C,DP eps6,"Real + CC-NET, bs128, q 1/33 (accepted)",44,BCDR,1106,189,4.5628,5.9921,0.6213,0.5735,0.6627
+CPERM,DP eps6,Real + CC-NET with permuted synthetic labels,42,CBIS-DDSM,402,227,5.0801,5.9921,0.5491,0.4585,0.6624
+CPERM,DP eps6,Real + CC-NET with permuted synthetic labels,42,BCDR,1106,227,5.0801,5.9921,0.5733,0.4953,0.6442
+CPERM,DP eps6,Real + CC-NET with permuted synthetic labels,43,CBIS-DDSM,402,289,5.8608,5.9921,0.5801,0.4824,0.6886
+CPERM,DP eps6,Real + CC-NET with permuted synthetic labels,43,BCDR,1106,289,5.8608,5.9921,0.5839,0.5146,0.6213
+CPERM,DP eps6,Real + CC-NET with permuted synthetic labels,44,CBIS-DDSM,402,221,5.0009,5.9921,0.6301,0.5209,0.7242
+CPERM,DP eps6,Real + CC-NET with permuted synthetic labels,44,BCDR,1106,221,5.0009,5.9921,0.5395,0.4843,0.5931
+SYNONLY_NP,non-DP,"CC-NET only, non-private head",42,CBIS-DDSM,402,278,,,0.73,0.6449,0.8073
+SYNONLY_NP,non-DP,"CC-NET only, non-private head",42,BCDR,1106,278,,,0.6917,0.6639,0.7193
+SYNONLY_NP,non-DP,"CC-NET only, non-private head",43,CBIS-DDSM,402,299,,,0.7339,0.6486,0.8106
+SYNONLY_NP,non-DP,"CC-NET only, non-private head",43,BCDR,1106,299,,,0.694,0.6685,0.7209
+SYNONLY_NP,non-DP,"CC-NET only, non-private head",44,CBIS-DDSM,402,300,,,0.7317,0.6463,0.808
+SYNONLY_NP,non-DP,"CC-NET only, non-private head",44,BCDR,1106,300,,,0.689,0.6627,0.717
+SYNPRE_DPFT,DP eps6 (fine-tune stage only),non-DP CC-NET head pretraining -> Real-only DP fine-tune (A schedule),42,CBIS-DDSM,402,297,5.9616,5.9975,0.732,0.6476,0.8085
+SYNPRE_DPFT,DP eps6 (fine-tune stage only),non-DP CC-NET head pretraining -> Real-only DP fine-tune (A schedule),42,BCDR,1106,297,5.9616,5.9975,0.694,0.6673,0.7221
+SYNPRE_DPFT,DP eps6 (fine-tune stage only),non-DP CC-NET head pretraining -> Real-only DP fine-tune (A schedule),43,CBIS-DDSM,402,277,5.7192,5.9975,0.7347,0.6517,0.8104
+SYNPRE_DPFT,DP eps6 (fine-tune stage only),non-DP CC-NET head pretraining -> Real-only DP fine-tune (A schedule),43,BCDR,1106,277,5.7192,5.9975,0.6959,0.6708,0.7233
+SYNPRE_DPFT,DP eps6 (fine-tune stage only),non-DP CC-NET head pretraining -> Real-only DP fine-tune (A schedule),44,CBIS-DDSM,402,264,5.5586,5.9975,0.7334,0.6501,0.8085
+SYNPRE_DPFT,DP eps6 (fine-tune stage only),non-DP CC-NET head pretraining -> Real-only DP fine-tune (A schedule),44,BCDR,1106,264,5.5586,5.9975,0.6912,0.6653,0.72
+A_INF,non-DP,"Real-only, bs128, 300 ep (2,700 updates)",42,CBIS-DDSM,402,300,,,0.7827,0.7048,0.8444
+A_INF,non-DP,"Real-only, bs128, 300 ep (2,700 updates)",42,BCDR,1106,300,,,0.6984,0.6546,0.7345
+A_INF,non-DP,"Real-only, bs128, 300 ep (2,700 updates)",43,CBIS-DDSM,402,290,,,0.7861,0.7104,0.8471
+A_INF,non-DP,"Real-only, bs128, 300 ep (2,700 updates)",43,BCDR,1106,290,,,0.6989,0.6566,0.7348
+A_INF,non-DP,"Real-only, bs128, 300 ep (2,700 updates)",44,CBIS-DDSM,402,292,,,0.7844,0.7109,0.8449
+A_INF,non-DP,"Real-only, bs128, 300 ep (2,700 updates)",44,BCDR,1106,292,,,0.6921,0.6517,0.7292
+M1_INF,non-DP,"Real-only, bs34, 300 ep (9,900 updates)",42,CBIS-DDSM,402,300,,,0.7885,0.7097,0.8492
+M1_INF,non-DP,"Real-only, bs34, 300 ep (9,900 updates)",42,BCDR,1106,300,,,0.7097,0.6614,0.7443
+M1_INF,non-DP,"Real-only, bs34, 300 ep (9,900 updates)",43,CBIS-DDSM,402,295,,,0.7928,0.7147,0.8516
+M1_INF,non-DP,"Real-only, bs34, 300 ep (9,900 updates)",43,BCDR,1106,295,,,0.7081,0.6605,0.7439
+M1_INF,non-DP,"Real-only, bs34, 300 ep (9,900 updates)",44,CBIS-DDSM,402,294,,,0.7886,0.7116,0.8494
+M1_INF,non-DP,"Real-only, bs34, 300 ep (9,900 updates)",44,BCDR,1106,294,,,0.7035,0.6583,0.7384
+C_INF,non-DP,"Real + CC-NET, bs128, 300 ep (9,900 updates)",42,CBIS-DDSM,402,291,,,0.7689,0.6894,0.8355
+C_INF,non-DP,"Real + CC-NET, bs128, 300 ep (9,900 updates)",42,BCDR,1106,291,,,0.701,0.6639,0.7336
+C_INF,non-DP,"Real + CC-NET, bs128, 300 ep (9,900 updates)",43,CBIS-DDSM,402,297,,,0.7698,0.6924,0.8367
+C_INF,non-DP,"Real + CC-NET, bs128, 300 ep (9,900 updates)",43,BCDR,1106,297,,,0.7039,0.6698,0.737
+C_INF,non-DP,"Real + CC-NET, bs128, 300 ep (9,900 updates)",44,CBIS-DDSM,402,293,,,0.7654,0.6867,0.8323
+C_INF,non-DP,"Real + CC-NET, bs128, 300 ep (9,900 updates)",44,BCDR,1106,293,,,0.6951,0.6608,0.7289

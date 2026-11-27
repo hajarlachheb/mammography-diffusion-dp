@@ -1,0 +1,201 @@
+{
+ "backbone": "swin_t",
+ "eps": 1,
+ "seeds_used_for_selection": [
+  42,
+  43,
+  44
+ ],
+ "rule": "highest seed-mean validation benign AUPRC at the selected checkpoint; test metrics not used",
+ "candidates": {
+  "Real": [
+   "1e-5",
+   "1e-4",
+   "1e-3",
+   "1e-2"
+  ],
+  "Real, matched schedule": [
+   "1e-5",
+   "1e-4",
+   "1e-3",
+   "1e-2"
+  ],
+  "Mixed": [
+   "1e-5",
+   "1e-4",
+   "1e-3",
+   "1e-2"
+  ],
+  "Mixed, shuffled labels": [
+   "1e-5",
+   "1e-4",
+   "1e-3",
+   "1e-2"
+  ]
+ },
+ "val_means": {
+  "Real@1e-5": 0.5164,
+  "Real@1e-4": 0.5822,
+  "Real@1e-3": 0.5964,
+  "Real@1e-2": 0.5491,
+  "Real, matched schedule@1e-5": 0.5321,
+  "Real, matched schedule@1e-4": 0.5772,
+  "Real, matched schedule@1e-3": 0.6525,
+  "Real, matched schedule@1e-2": 0.5293,
+  "Mixed@1e-5": 0.5601,
+  "Mixed@1e-4": 0.5632,
+  "Mixed@1e-3": 0.6708,
+  "Mixed@1e-2": 0.5262,
+  "Mixed, shuffled labels@1e-5": 0.5403,
+  "Mixed, shuffled labels@1e-4": 0.5924,
+  "Mixed, shuffled labels@1e-3": 0.6737,
+  "Mixed, shuffled labels@1e-2": 0.5188
+ },
+ "best_lr": {
+  "Real": "1e-3",
+  "Real, matched schedule": "1e-3",
+  "Mixed": "1e-3",
+  "Mixed, shuffled labels": "1e-3"
+ },
+ "best_at_grid_edge": {
+  "Real": false,
+  "Real, matched schedule": false,
+  "Mixed": false,
+  "Mixed, shuffled labels": false
+ },
+ "launcher_decisions_match_this_selection": true,
+ "launcher_decisions": {
+  "DECISION_A1_best_lr.json": {
+   "rule": "best lr per arm = highest seed-mean VALIDATION benign AUPRC at the selected checkpoint, seeds 42-44; no test metric is read",
+   "candidates": [
+    "1e-5",
+    "1e-4",
+    "1e-3",
+    "1e-2"
+   ],
+   "val_means": {
+    "Real@1e-5": 0.5164481824430408,
+    "Real@1e-4": 0.5821597090871191,
+    "Real@1e-3": 0.5963616559781241,
+    "Real@1e-2": 0.5490526818007057,
+    "RealMatched@1e-5": 0.5320582263146575,
+    "RealMatched@1e-4": 0.5772026549522219,
+    "RealMatched@1e-3": 0.6525485266896353,
+    "RealMatched@1e-2": 0.5293084935140353,
+    "Mixed@1e-5": 0.5601310324939096,
+    "Mixed@1e-4": 0.5632029719879711,
+    "Mixed@1e-3": 0.6708247087950522,
+    "Mixed@1e-2": 0.5262339775969432
+   },
+   "val_sources": {
+    "Real@1e-5": [
+     "$MDP_LEGACY_RESULTS/CLEAN_RICHARD_STAGE2_v1/CLEAN_RICHARD_S2_real_swin_refmlp_head_dp_eps1_seed42",
+     "$MDP_LEGACY_RESULTS/CLEAN_RICHARD_STAGE2_v1/CLEAN_RICHARD_S2_real_swin_refmlp_head_dp_eps1_seed43",
+     "$MDP_LEGACY_RESULTS/CLEAN_RICHARD_STAGE2_v1/CLEAN_RICHARD_S2_real_swin_refmlp_head_dp_eps1_seed44"
+    ],
+    "Real@1e-4": [
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/Real_eps1_lr1e-4_seed42",
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/Real_eps1_lr1e-4_seed43",
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/Real_eps1_lr1e-4_seed44"
+    ],
+    "Real@1e-3": [
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/Real_eps1_lr1e-3_seed42",
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/Real_eps1_lr1e-3_seed43",
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/Real_eps1_lr1e-3_seed44"
+    ],
+    "Real@1e-2": [
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/Real_eps1_lr1e-2_seed42",
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/Real_eps1_lr1e-2_seed43",
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/Real_eps1_lr1e-2_seed44"
+    ],
+    "RealMatched@1e-5": [
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/RealMatched_eps1_lr1e-5_seed42",
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/RealMatched_eps1_lr1e-5_seed43",
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/RealMatched_eps1_lr1e-5_seed44"
+    ],
+    "RealMatched@1e-4": [
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/RealMatched_eps1_lr1e-4_seed42",
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/RealMatched_eps1_lr1e-4_seed43",
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/RealMatched_eps1_lr1e-4_seed44"
+    ],
+    "RealMatched@1e-3": [
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/RealMatched_eps1_lr1e-3_seed42",
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/RealMatched_eps1_lr1e-3_seed43",
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/RealMatched_eps1_lr1e-3_seed44"
+    ],
+    "RealMatched@1e-2": [
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/RealMatched_eps1_lr1e-2_seed42",
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/RealMatched_eps1_lr1e-2_seed43",
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/RealMatched_eps1_lr1e-2_seed44"
+    ],
+    "Mixed@1e-5": [
+     "$MDP_LEGACY_RESULTS/CLEAN_RICHARD_STAGE2_v1/CLEAN_RICHARD_S2_realsyn_swin_refmlp_head_dp_eps1_seed42",
+     "$MDP_LEGACY_RESULTS/CLEAN_RICHARD_STAGE2_v1/CLEAN_RICHARD_S2_realsyn_swin_refmlp_head_dp_eps1_seed43",
+     "$MDP_LEGACY_RESULTS/CLEAN_RICHARD_STAGE2_v1/CLEAN_RICHARD_S2_realsyn_swin_refmlp_head_dp_eps1_seed44"
+    ],
+    "Mixed@1e-4": [
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/Mixed_eps1_lr1e-4_seed42",
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/Mixed_eps1_lr1e-4_seed43",
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/Mixed_eps1_lr1e-4_seed44"
+    ],
+    "Mixed@1e-3": [
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/Mixed_eps1_lr1e-3_seed42",
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/Mixed_eps1_lr1e-3_seed43",
+     "$MDP_RESULTS/paper_final/lr_tuning_extension/swin_runs/Mixed_eps1_lr1e-3_seed44"
+    ],
+    "Mixed@1e-2": [
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/Mixed_eps1_lr1e-2_seed42",
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/Mixed_eps1_lr1e-2_seed43",
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/Mixed_eps1_lr1e-2_seed44"
+    ]
+   },
+   "best_lr": {
+    "Real": "1e-3",
+    "RealMatched": "1e-3",
+    "Mixed": "1e-3"
+   },
+   "decided_at": "2026-11-13T02:55:02.319621"
+  },
+  "DECISION_A3_shuffled_best_lr.json": {
+   "rule": "best lr per arm = highest seed-mean VALIDATION benign AUPRC at the selected checkpoint, seeds 42-44; no test metric is read",
+   "candidates": [
+    "1e-5",
+    "1e-4",
+    "1e-3",
+    "1e-2"
+   ],
+   "val_means": {
+    "MixedShuffled@1e-5": 0.5402885004062506,
+    "MixedShuffled@1e-4": 0.5924047861806389,
+    "MixedShuffled@1e-3": 0.6737355881692476,
+    "MixedShuffled@1e-2": 0.5187723447288743
+   },
+   "val_sources": {
+    "MixedShuffled@1e-5": [
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/MixedShuffled_eps1_lr1e-5_seed42",
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/MixedShuffled_eps1_lr1e-5_seed43",
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/MixedShuffled_eps1_lr1e-5_seed44"
+    ],
+    "MixedShuffled@1e-4": [
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/MixedShuffled_eps1_lr1e-4_seed42",
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/MixedShuffled_eps1_lr1e-4_seed43",
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/MixedShuffled_eps1_lr1e-4_seed44"
+    ],
+    "MixedShuffled@1e-3": [
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/MixedShuffled_eps1_lr1e-3_seed42",
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/MixedShuffled_eps1_lr1e-3_seed43",
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/MixedShuffled_eps1_lr1e-3_seed44"
+    ],
+    "MixedShuffled@1e-2": [
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/MixedShuffled_eps1_lr1e-2_seed42",
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/MixedShuffled_eps1_lr1e-2_seed43",
+     "$MDP_RESULTS/paper_final/eps1_followup/swin_runs/MixedShuffled_eps1_lr1e-2_seed44"
+    ]
+   },
+   "best_lr": {
+    "MixedShuffled": "1e-3"
+   },
+   "decided_at": "2026-11-13T06:35:36.367708"
+  }
+ }
+}

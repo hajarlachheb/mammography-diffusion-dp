@@ -1,0 +1,4 @@
+split,evidence,images,patients,duplicate_file_hash_excess,duplicate_decoded_pixel_excess,sorted_file_hash_list_digest
+train,"current accepted folder; reconstructed candidate membership, NOT historical loader manifest",1104,578,0,0,fe4bce5935fde6a69a1e69ab8d84982f00b0cf0869c2b3184382316d690abc7e
+val,"current accepted folder; reconstructed candidate membership, NOT historical loader manifest",192,102,0,0,84a4506f9f957230d750a5b5a4aa61ced04634d9e6c71a9d8c69c9f9a1fcf9ec
+test,"current accepted folder; reconstructed candidate membership, NOT historical loader manifest",402,212,0,0,0575dc20b0765f9f7e8896576ba593359402def197d1b8f02f8ed2b662118261
