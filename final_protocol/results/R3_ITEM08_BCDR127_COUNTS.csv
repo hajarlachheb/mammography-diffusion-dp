@@ -1,0 +1,5 @@
+backbone_loader,subset,images,images_malignant,images_benign,groups,groups_benign_only,groups_malignant_only,groups_both
+swin,all,1106,486,620,394,195,164,35
+swin,bcdr127,389,148,241,127,64,44,19
+dino,all,1106,486,620,394,195,164,35
+dino,bcdr127,389,148,241,127,64,44,19

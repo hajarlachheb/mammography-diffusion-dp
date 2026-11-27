@@ -30,7 +30,8 @@ Read, at minimum:
   git config user.email "<id>+<username>@users.noreply.github.com"
   git commit --amend --reset-author --no-edit
   ```
-- [x] **A2, license.** The author confirmed Apache-2.0 and that no CC-NET source was copied verbatim.
+- [x] **A2, license.** The author confirmed Apache-2.0. The one class adapted from CC-NET (`Stage1Wrapper`) is
+  attributed in both generation scripts and in `NOTICE`.
 - [x] **A3, data terms.** The author confirmed the CBIS-DDSM terms (TCIA) and the appropriateness of pointing to
   `mammo_dp/dataset16062024`.
 - [x] **A4, base model.** The author chose to keep `Manojb/stable-diffusion-2-1-base`; its mirror provenance is

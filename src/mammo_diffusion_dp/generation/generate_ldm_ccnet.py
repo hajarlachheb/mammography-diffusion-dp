@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Modified for public release (Apache-2.0 section 4(b)). Stage1Wrapper is adapted from
+# https://github.com/RichardObi/ccnet (src/python/training/train_aekl.py, train_controlnet.py; Apache-2.0).
+# The rest of the file is project code; see NOTICE.
 """
 Generate synthetic images using ccnet-style LDM (pretrained UNet fine-tuned).
 

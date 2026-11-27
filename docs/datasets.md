@@ -25,8 +25,16 @@ We use the processed mass-patch dataset of Osuala et al. (2024), folder `dataset
 - zero exact-duplicate overlap (SHA-256) between all four splits.
 
 **Original sources:**
-- **CBIS-DDSM:** The Cancer Imaging Archive (TCIA), Curated Breast Imaging Subset of DDSM.
+- **CBIS-DDSM:** The Cancer Imaging Archive (TCIA), Curated Breast Imaging Subset of DDSM. License CC BY 3.0, plus the
+  TCIA Data Usage Policy. Please cite:
+  - the dataset: Sawyer-Lee, R., Gimenez, F., Hoogi, A., & Rubin, D. (2016). *Curated Breast Imaging Subset of Digital
+    Database for Screening Mammography (CBIS-DDSM)* [Data set]. The Cancer Imaging Archive.
+    https://doi.org/10.7937/K9/TCIA.2016.7O02S9CY
+  - the paper: Lee, R. S., et al. (2017). A curated mammography data set for use in computer-aided detection and
+    diagnosis research. *Scientific Data* 4. https://doi.org/10.1038/sdata.2017.177
 - **BCDR:** Breast Cancer Digital Repository. The mammo_dp README states it is available on request from the BCDR team.
+  Request access from BCDR and follow its terms, even though mammo_dp's `dataset16062024/bcdr/` folder is publicly
+  downloadable.
 
 **Our data-handling choice.** We do not redistribute any of these images and do not grant any right to them; see
 `DATA_REDISTRIBUTION_AUDIT.md`. Download the patch dataset yourself, or rebuild it from the original sources following

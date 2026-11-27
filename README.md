@@ -11,6 +11,11 @@ synthetic patches from a conditional GAN (MCGAN) to the DP training set improves
 We reproduce their Real-only DP protocol. We then replace the GAN with **CC-NET**, a class-conditional latent diffusion
 model, and add a control for an optimisation confound that adding synthetic records introduces.
 
+> **Final manuscript protocol → [`final_protocol/`](final_protocol/README.md).** The final results use learning rate
+> 1e-3 shared by all arms, Swin-T **and** DINOv3, ε ∈ {0.1, 1, 6, 60}, 10 seeds at ε = 0.1 and 1, a synthetic-pretraining
+> route and additional controls. The sections below document the earlier learning-rate-1e-5, Swin-T-only protocol
+> (historical; its numbers are **not** the final manuscript numbers).
+
 ## What was done
 
 All classifiers share one protocol, matching the public mammo_dp classifier code:

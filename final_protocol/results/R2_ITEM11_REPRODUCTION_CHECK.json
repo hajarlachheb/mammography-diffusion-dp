@@ -1,0 +1,230 @@
+{
+ "all_reproduce": true,
+ "n_checked": 28,
+ "checks": [
+  {
+   "family": "F1_eps0.1",
+   "backbone": "swin",
+   "contrast": "Mixed minus Real",
+   "epsilon": 0.1,
+   "dataset": "cbis_ddsm",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F1_eps0.1",
+   "backbone": "swin",
+   "contrast": "Pretrain minus Mixed",
+   "epsilon": 0.1,
+   "dataset": "cbis_ddsm",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F1_eps0.1",
+   "backbone": "dino",
+   "contrast": "Mixed minus Real",
+   "epsilon": 0.1,
+   "dataset": "cbis_ddsm",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F1_eps0.1",
+   "backbone": "dino",
+   "contrast": "Pretrain minus Mixed",
+   "epsilon": 0.1,
+   "dataset": "cbis_ddsm",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F1_eps0.1",
+   "backbone": "swin",
+   "contrast": "Mixed minus Real",
+   "epsilon": 0.1,
+   "dataset": "bcdr",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F1_eps0.1",
+   "backbone": "swin",
+   "contrast": "Pretrain minus Mixed",
+   "epsilon": 0.1,
+   "dataset": "bcdr",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F1_eps0.1",
+   "backbone": "dino",
+   "contrast": "Mixed minus Real",
+   "epsilon": 0.1,
+   "dataset": "bcdr",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F1_eps0.1",
+   "backbone": "dino",
+   "contrast": "Pretrain minus Mixed",
+   "epsilon": 0.1,
+   "dataset": "bcdr",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F2_eps1",
+   "backbone": "swin",
+   "contrast": "Mixed minus Real",
+   "epsilon": 1,
+   "dataset": "cbis_ddsm",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F2_eps1",
+   "backbone": "swin",
+   "contrast": "Pretrain minus Real",
+   "epsilon": 1,
+   "dataset": "cbis_ddsm",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F2_eps1",
+   "backbone": "swin",
+   "contrast": "Pretrain minus Mixed",
+   "epsilon": 1,
+   "dataset": "cbis_ddsm",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F2_eps1",
+   "backbone": "dino",
+   "contrast": "Mixed minus Real",
+   "epsilon": 1,
+   "dataset": "cbis_ddsm",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F2_eps1",
+   "backbone": "dino",
+   "contrast": "Pretrain minus Real",
+   "epsilon": 1,
+   "dataset": "cbis_ddsm",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F2_eps1",
+   "backbone": "dino",
+   "contrast": "Pretrain minus Mixed",
+   "epsilon": 1,
+   "dataset": "cbis_ddsm",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F2_eps1",
+   "backbone": "swin",
+   "contrast": "Mixed minus Real",
+   "epsilon": 1,
+   "dataset": "bcdr",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F2_eps1",
+   "backbone": "swin",
+   "contrast": "Pretrain minus Real",
+   "epsilon": 1,
+   "dataset": "bcdr",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F2_eps1",
+   "backbone": "swin",
+   "contrast": "Pretrain minus Mixed",
+   "epsilon": 1,
+   "dataset": "bcdr",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F2_eps1",
+   "backbone": "dino",
+   "contrast": "Mixed minus Real",
+   "epsilon": 1,
+   "dataset": "bcdr",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F2_eps1",
+   "backbone": "dino",
+   "contrast": "Pretrain minus Real",
+   "epsilon": 1,
+   "dataset": "bcdr",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F2_eps1",
+   "backbone": "dino",
+   "contrast": "Pretrain minus Mixed",
+   "epsilon": 1,
+   "dataset": "bcdr",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F3_VinDr_vs_CCNET",
+   "backbone": "swin",
+   "contrast": "VinDr Pretrain minus CC-NET Pretrain",
+   "epsilon": 0.1,
+   "dataset": "cbis_ddsm",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F3_VinDr_vs_CCNET",
+   "backbone": "swin",
+   "contrast": "VinDr Pretrain minus CC-NET Pretrain",
+   "epsilon": 1,
+   "dataset": "cbis_ddsm",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F3_VinDr_vs_CCNET",
+   "backbone": "dino",
+   "contrast": "VinDr Pretrain minus CC-NET Pretrain",
+   "epsilon": 0.1,
+   "dataset": "cbis_ddsm",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F3_VinDr_vs_CCNET",
+   "backbone": "dino",
+   "contrast": "VinDr Pretrain minus CC-NET Pretrain",
+   "epsilon": 1,
+   "dataset": "cbis_ddsm",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F3_VinDr_vs_CCNET",
+   "backbone": "swin",
+   "contrast": "VinDr Pretrain minus CC-NET Pretrain",
+   "epsilon": 0.1,
+   "dataset": "bcdr",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F3_VinDr_vs_CCNET",
+   "backbone": "swin",
+   "contrast": "VinDr Pretrain minus CC-NET Pretrain",
+   "epsilon": 1,
+   "dataset": "bcdr",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F3_VinDr_vs_CCNET",
+   "backbone": "dino",
+   "contrast": "VinDr Pretrain minus CC-NET Pretrain",
+   "epsilon": 0.1,
+   "dataset": "bcdr",
+   "reproduces_B1000_ci": true
+  },
+  {
+   "family": "F3_VinDr_vs_CCNET",
+   "backbone": "dino",
+   "contrast": "VinDr Pretrain minus CC-NET Pretrain",
+   "epsilon": 1,
+   "dataset": "bcdr",
+   "reproduces_B1000_ci": true
+  }
+ ]
+}

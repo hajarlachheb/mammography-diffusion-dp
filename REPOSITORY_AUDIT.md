@@ -111,7 +111,7 @@ deferred until available.
 | # | Action |
 |---|---|
 | A1 | **Confirmed.** `CITATION.cff` and `NOTICE` identify Hajar Lachheb and the confirmed affiliation; the commit uses the GitHub noreply address and `date-released` is set. |
-| A2 | **Confirmed.** Apache-2.0 is approved; the author confirmed no CC-NET source was copied verbatim. |
+| A2 | **Confirmed.** Apache-2.0 is approved. A line-level comparison against all ccnet sources (2026-10-27) found one adapted class (`Stage1Wrapper`), now attributed by modification notices in both generation scripts and in `NOTICE`; no other block longer than 6 lines matches, and ccnet has no per-file copyright headers to retain. |
 | A3 | **Confirmed.** The author confirmed the CBIS-DDSM terms and the appropriateness of pointing to `mammo_dp/dataset16062024`. |
 | A4 | **Confirmed.** Keep `Manojb/stable-diffusion-2-1-base`; its third-party mirror provenance is documented in `THIRD_PARTY_LICENSES.md`. |
 | A5 | **Deferred.** Add manuscript details only when they exist; do not state acceptance or a DOI until confirmed. |
