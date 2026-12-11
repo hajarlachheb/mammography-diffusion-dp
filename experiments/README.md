@@ -92,6 +92,7 @@ treats it as exploratory.
 |---|---|---|
 | Table 2: ε = 0.1 controls (matched schedule, shuffled labels, Real + VinDr) | `03_privacy_budgets/results/R2_SUMMARY.csv`, `R2_CONTRASTS.csv` | `classification/r2_driver.py`, `make_permuted_pool.py`, `r2_analyze.py` |
 | Gradient-to-noise ratios at ε = 0.1 | `results/R2_ITEM13_GRADIENT_TO_NOISE.csv` | `classification/item13_14.py` |
+| DINOv3 gradient-to-noise ratios at ε = 0.1 (Real, Mixed, Shuffled labels; seeds 42–51; seed 42 reproduces the paper run bit for bit) | `results/gradient_to_noise_dinov3_eps01/` | `code/dinov3_gradient_to_noise_eps01/` (paper trainer `train_dino.py` plus the logging-only diff `DINO_DIAG_LOGGING_ONLY.diff`) |
 | Schedule matching and shuffled labels at ε = 1 and 6; checkpoint selection by validation AUROC | `results/eps1_6_controls/CONTRASTS.csv` | `code/eps1_6_controls/` (trainer: `classification/trainer_variants/train_classifier_instrumented.py`) |
 | Gradient-to-noise ratios at ε = 1 and 6 | `results/gradient_to_noise_eps1_6/` | `code/eps1_6_controls/` |
 | Shuffled labels at ε = 6, reference rate 10⁻⁵ (seeds 42–44) | `results/eps6_reference_lr_controls/` | `code/eps6_reference_lr_controls/analyze_results.py` |
@@ -111,6 +112,22 @@ treats it as exploratory.
 | Paper item | Result | Code |
 |---|---|---|
 | CC-NET vs training patches: DINOv3 cosine and 1 − SSIM, thresholds from test-to-train distances, pre-stated removal rule | `results/ITEM15_NN_TABLE.csv`, `results/ITEM15_REMOVAL_RULES.json` | `classification/q4_memorisation.py`, `q4_ssim_followup.py`, `item15_nn_table.py` |
+
+## 09 · Membership inference (paper §2.5, §3.6, appendix A.5)
+
+| Paper item | Result | Code |
+|---|---|---|
+| Offline LiRA: 16 shadows per configuration on half of the 1,296-patch pool, margin score; members = training, non-members = validation | `results/lira/LIRA_SUMMARY.csv`, `LIRA_PER_RUN.csv`, `LIRA_SHADOW_CHECK_PER_SHADOW.csv`, `LIRA_INFO.json` | `code/lira_features.py`, `lira_shadow.py`, `lira_score.py`, `test_features.py`, `extra_targets.py`; launcher `code/lira/run_shadows.sh` |
+| Loss attack (Yeom et al.) | `results/loss_attack/` | `code/mia_loss_attack.py` |
+| Positive control (attack on a deliberately overfitted head) and the synthetic-route attack | `results/positive_control/` | `code/positive_control.py`, `code/syn_attack.py` |
+| Membership risk over training (epochs 5–300, all budgets) and the early non-private study (epochs 1–5) | `results/ckpt_study/`, `results/ckpt_early/` | `code/ckpt_run.py`, `ckpt_score.py`, `ckpt_groups.py`, `early_match.py`; launchers `code/ckpt_study/`, `code/ckpt_early/` |
+| Hard patches (lowest out-of-training margin) | `results/ckpt_study/CKPT_GROUPS_SUMMARY.csv` | `code/ckpt_groups.py` |
+| Clinical subgroups from CBIS-DDSM metadata (density, subtlety, margins, shape, BI-RADS, pathology; bootstrap, Holm over 17 groups) | `results/meta/META_GROUPS_SUMMARY.csv`, `META_GROUPS_KEY.csv` | `code/meta_map.py`, `code/meta_groups.py` |
+| ε = 6 minus ε = 1 AUROC gain (paired patient bootstrap) | printed by the script | `code/eps_gain.py` |
+| Figure: membership risk against accuracy over training | `../figures/FIG_MIA_VS_AUROC.pdf` | `code/fig_mia_vs_auroc.py` |
+
+The patch-to-metadata table built by `meta_map.py` is not released, because it lists image names and patient IDs.
+`meta_groups.py` needs it; rebuild it from the CBIS-DDSM `mass_case_description_train_set.csv`.
 
 ## Figures
 

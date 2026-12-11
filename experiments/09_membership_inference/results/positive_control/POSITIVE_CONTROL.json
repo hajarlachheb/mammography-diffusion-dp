@@ -1,0 +1,142 @@
+{
+ "dino/paper_last": [
+  {
+   "seed": 42,
+   "train_acc": 1.0,
+   "val_acc": 0.734375,
+   "loss_member": 0.055731263011693954,
+   "loss_val": 0.6150320172309875,
+   "lira_offline_auroc": 0.7493536760265701,
+   "lira_online_auroc": 0.8664279513888888,
+   "loss_attack_auroc": 0.7566661005434783,
+   "lira_offline_tpr@1%": 0.13496376811594202
+  },
+  {
+   "seed": 43,
+   "train_acc": 1.0,
+   "val_acc": 0.7083333134651184,
+   "loss_member": 0.061201129108667374,
+   "loss_val": 0.6697917580604553,
+   "lira_offline_auroc": 0.7403051403985508,
+   "lira_online_auroc": 0.8479534646739131,
+   "loss_attack_auroc": 0.7461692330917874,
+   "lira_offline_tpr@1%": 0.10416666666666667
+  },
+  {
+   "seed": 44,
+   "train_acc": 1.0,
+   "val_acc": 0.6979166865348816,
+   "loss_member": 0.06459817290306091,
+   "loss_val": 0.6694571375846863,
+   "lira_offline_auroc": 0.7401636096014492,
+   "lira_online_auroc": 0.8308659797705314,
+   "loss_attack_auroc": 0.719528419384058,
+   "lira_offline_tpr@1%": 0.10054347826086957
+  }
+ ],
+ "dino/overfit": [
+  {
+   "seed": 42,
+   "train_acc": 1.0,
+   "val_acc": 0.734375,
+   "loss_member": 0.0001631982158869505,
+   "loss_val": 1.82826566696167,
+   "lira_offline_auroc": 0.7534863753019324,
+   "lira_online_auroc": 0.7969599184782609,
+   "loss_attack_auroc": 0.6772649645229468,
+   "lira_offline_tpr@1%": 0.1068840579710145
+  },
+  {
+   "seed": 43,
+   "train_acc": 1.0,
+   "val_acc": 0.7604166865348816,
+   "loss_member": 0.00013736468099523336,
+   "loss_val": 1.8477200269699097,
+   "lira_offline_auroc": 0.7564821105072463,
+   "lira_online_auroc": 0.786363979468599,
+   "loss_attack_auroc": 0.6823388435990339,
+   "lira_offline_tpr@1%": 0.10054347826086957
+  },
+  {
+   "seed": 44,
+   "train_acc": 1.0,
+   "val_acc": 0.7604166865348816,
+   "loss_member": 0.00015185460506472737,
+   "loss_val": 1.9076404571533203,
+   "lira_offline_auroc": 0.7570104921497585,
+   "lira_online_auroc": 0.791081672705314,
+   "loss_attack_auroc": 0.6887148060084541,
+   "lira_offline_tpr@1%": 0.10054347826086957
+  }
+ ],
+ "swin/paper_last": [
+  {
+   "seed": 42,
+   "train_acc": 1.0,
+   "val_acc": 0.6666666865348816,
+   "loss_member": 0.06281863898038864,
+   "loss_val": 0.7453422546386719,
+   "lira_offline_auroc": 0.8078577898550725,
+   "lira_online_auroc": 0.9029759208937198,
+   "loss_attack_auroc": 0.7818255585748792,
+   "lira_offline_tpr@1%": 0.13405797101449277
+  },
+  {
+   "seed": 43,
+   "train_acc": 1.0,
+   "val_acc": 0.703125,
+   "loss_member": 0.06768161058425903,
+   "loss_val": 0.7066696286201477,
+   "lira_offline_auroc": 0.7890672176932367,
+   "lira_online_auroc": 0.8672441123188406,
+   "loss_attack_auroc": 0.7738432216183575,
+   "lira_offline_tpr@1%": 0.2210144927536232
+  },
+  {
+   "seed": 44,
+   "train_acc": 1.0,
+   "val_acc": 0.6927083134651184,
+   "loss_member": 0.06327170133590698,
+   "loss_val": 0.7459859848022461,
+   "lira_offline_auroc": 0.8073341259057971,
+   "lira_online_auroc": 0.8914081370772947,
+   "loss_attack_auroc": 0.7904164779589372,
+   "lira_offline_tpr@1%": 0.21557971014492755
+  }
+ ],
+ "swin/overfit": [
+  {
+   "seed": 42,
+   "train_acc": 1.0,
+   "val_acc": 0.6927083134651184,
+   "loss_member": 0.00014258865849114954,
+   "loss_val": 2.509202480316162,
+   "lira_offline_auroc": 0.8059659948671497,
+   "lira_online_auroc": 0.8080889568236715,
+   "loss_attack_auroc": 0.6919086843297102,
+   "lira_offline_tpr@1%": 0.0661231884057971
+  },
+  {
+   "seed": 43,
+   "train_acc": 1.0,
+   "val_acc": 0.7083333134651184,
+   "loss_member": 0.0001707926276139915,
+   "loss_val": 2.445695161819458,
+   "lira_offline_auroc": 0.8024230072463768,
+   "lira_online_auroc": 0.8052724939613527,
+   "loss_attack_auroc": 0.6822633605072463,
+   "lira_offline_tpr@1%": 0.05253623188405797
+  },
+  {
+   "seed": 44,
+   "train_acc": 1.0,
+   "val_acc": 0.6822916865348816,
+   "loss_member": 0.00012879600399173796,
+   "loss_val": 2.4805479049682617,
+   "lira_offline_auroc": 0.7957144474637681,
+   "lira_online_auroc": 0.8054942255434783,
+   "loss_attack_auroc": 0.6891110922403382,
+   "lira_offline_tpr@1%": 0.09329710144927536
+  }
+ ]
+}

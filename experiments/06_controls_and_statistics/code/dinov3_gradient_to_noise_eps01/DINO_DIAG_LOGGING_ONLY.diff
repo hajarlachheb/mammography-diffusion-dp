@@ -1,0 +1,23 @@
+69a70,71
+> _DIAG = []
+> 
+168a171,187
+>             # [diagnostic, logging only: no RNG use, no tensor modification]
+>             if pe is not None:
+>                 _sq = None
+>                 for _p in head.parameters():
+>                     if getattr(_p, 'grad_sample', None) is not None:
+>                         _g = _p.grad_sample.reshape(_p.grad_sample.shape[0], -1).pow(2).sum(1)
+>                         _sq = _g if _sq is None else _sq + _g
+>                 if _sq is not None and len(_sq):
+>                     _n = _sq.sqrt(); _f = torch.clamp(args.max_grad_norm / (_n + 1e-6), max=1.0)
+>                     _clipped_sum = None
+>                     for _p in head.parameters():
+>                         if getattr(_p, 'grad_sample', None) is not None:
+>                             _c = torch.einsum('i,i...->...', _f, _p.grad_sample)
+>                             _clipped_sum = _c.pow(2).sum() if _clipped_sum is None else _clipped_sum + _c.pow(2).sum()
+>                     _DIAG.append({'epoch': epoch, 'batch_n': int(len(_n)), 'median_norm': float(_n.median()), 'mean_norm': float(_n.mean()),
+>                                   'frac_clipped': float((_n > args.max_grad_norm).float().mean()), 'clipped_sum_norm': float(_clipped_sum.sqrt()),
+>                                   'noise_norm_expected': float(opt.noise_multiplier * args.max_grad_norm * np.sqrt(sum(p.numel() for p in head.parameters())))})
+221a241
+>     json.dump(_DIAG, open(out/'GRADIENT_DIAGNOSTICS.json','x'))

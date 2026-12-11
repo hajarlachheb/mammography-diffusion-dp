@@ -1,0 +1,2449 @@
+backbone,epsilon,strategy,epoch,group,n_members,n_nonmembers,mia_auroc_mean
+swin,inf,Real,5,density fatty (1-2),729,128,0.4681927297668038
+swin,inf,Real,5,density dense (3-4),375,64,0.51825
+swin,inf,Real,5,subtle (1-3),336,54,0.4749412110523222
+swin,inf,Real,5,obvious (4-5),761,136,0.48575468295070984
+swin,inf,Real,5,margin circumscribed,243,46,0.4130732987415757
+swin,inf,Real,5,margin ill-defined,216,52,0.45551400759734095
+swin,inf,Real,5,margin spiculated,260,44,0.5093822843822844
+swin,inf,Real,5,margin obscured,167,25,0.49548902195608785
+swin,inf,Real,5,shape oval/round,354,65,0.4996957844415471
+swin,inf,Real,5,shape irregular,316,69,0.48177704396746773
+swin,inf,Real,5,shape lobulated,255,35,0.48119514472455643
+swin,inf,Real,5,BI-RADS 0,106,23,0.4036095159967186
+swin,inf,Real,5,BI-RADS 2-3,297,46,0.4580100522129508
+swin,inf,Real,5,BI-RADS 4,436,86,0.5046227153118554
+swin,inf,Real,5,BI-RADS 5,245,37,0.43177054605626036
+swin,inf,Real,5,benign,573,90,0.5002326934264106
+swin,inf,Real,5,malignant,517,102,0.515884754933566
+swin,inf,Real,15,density fatty (1-2),729,128,0.5945859053497943
+swin,inf,Real,15,density dense (3-4),375,64,0.525861111111111
+swin,inf,Real,15,subtle (1-3),336,54,0.6507017930629042
+swin,inf,Real,15,obvious (4-5),761,136,0.5416054726752725
+swin,inf,Real,15,margin circumscribed,243,46,0.5517981749865808
+swin,inf,Real,15,margin ill-defined,216,52,0.6378501899335233
+swin,inf,Real,15,margin spiculated,260,44,0.5428613053613054
+swin,inf,Real,15,margin obscured,167,25,0.5445109780439121
+swin,inf,Real,15,shape oval/round,354,65,0.5239171374764595
+swin,inf,Real,15,shape irregular,316,69,0.6021983733871461
+swin,inf,Real,15,shape lobulated,255,35,0.5320261437908497
+swin,inf,Real,15,BI-RADS 0,106,23,0.5898277276456112
+swin,inf,Real,15,BI-RADS 2-3,297,46,0.5456253354804079
+swin,inf,Real,15,BI-RADS 4,436,86,0.608295996017353
+swin,inf,Real,15,BI-RADS 5,245,37,0.5676043390329104
+swin,inf,Real,15,benign,573,90,0.5480964384978346
+swin,inf,Real,15,malignant,517,102,0.6076029380159542
+swin,inf,Real,50,density fatty (1-2),729,128,0.5764103223593965
+swin,inf,Real,50,density dense (3-4),375,64,0.6354305555555556
+swin,inf,Real,50,subtle (1-3),336,54,0.5530753968253967
+swin,inf,Real,50,obvious (4-5),761,136,0.6078817860915721
+swin,inf,Real,50,margin circumscribed,243,46,0.601866762092205
+swin,inf,Real,50,margin ill-defined,216,52,0.5738663342830009
+swin,inf,Real,50,margin spiculated,260,44,0.6738344988344989
+swin,inf,Real,50,margin obscured,167,25,0.5826746506986028
+swin,inf,Real,50,shape oval/round,354,65,0.6445748225409242
+swin,inf,Real,50,shape irregular,316,69,0.6004402861860209
+swin,inf,Real,50,shape lobulated,255,35,0.5955555555555555
+swin,inf,Real,50,BI-RADS 0,106,23,0.6699480448455017
+swin,inf,Real,50,BI-RADS 2-3,297,46,0.584614258527302
+swin,inf,Real,50,BI-RADS 4,436,86,0.6012730246781879
+swin,inf,Real,50,BI-RADS 5,245,37,0.6202610774039345
+swin,inf,Real,50,benign,573,90,0.6822829810613406
+swin,inf,Real,50,malignant,517,102,0.680199997471587
+swin,inf,Real,100,density fatty (1-2),729,128,0.7277413408779149
+swin,inf,Real,100,density dense (3-4),375,64,0.7733333333333333
+swin,inf,Real,100,subtle (1-3),336,54,0.8103505291005292
+swin,inf,Real,100,obvious (4-5),761,136,0.7125267321120301
+swin,inf,Real,100,margin circumscribed,243,46,0.6901950259438182
+swin,inf,Real,100,margin ill-defined,216,52,0.7966820987654321
+swin,inf,Real,100,margin spiculated,260,44,0.7351689976689976
+swin,inf,Real,100,margin obscured,167,25,0.7176047904191618
+swin,inf,Real,100,shape oval/round,354,65,0.6947848761408083
+swin,inf,Real,100,shape irregular,316,69,0.7782975600807193
+swin,inf,Real,100,shape lobulated,255,35,0.7674696545284782
+swin,inf,Real,100,BI-RADS 0,106,23,0.7763193874760733
+swin,inf,Real,100,BI-RADS 2-3,297,46,0.6911384375152491
+swin,inf,Real,100,BI-RADS 4,436,86,0.7854526705070763
+swin,inf,Real,100,BI-RADS 5,245,37,0.6943188086045229
+swin,inf,Real,100,benign,573,90,0.7354340378773188
+swin,inf,Real,100,malignant,517,102,0.7556352005663646
+swin,inf,Real,200,density fatty (1-2),729,128,0.7704225251486054
+swin,inf,Real,200,density dense (3-4),375,64,0.7715138888888889
+swin,inf,Real,200,subtle (1-3),336,54,0.8232473544973544
+swin,inf,Real,200,obvious (4-5),761,136,0.7449692097601194
+swin,inf,Real,200,margin circumscribed,243,46,0.7133058984910837
+swin,inf,Real,200,margin ill-defined,216,52,0.8399513295346628
+swin,inf,Real,200,margin spiculated,260,44,0.7319347319347319
+swin,inf,Real,200,margin obscured,167,25,0.8083033932135729
+swin,inf,Real,200,shape oval/round,354,65,0.7435897435897436
+swin,inf,Real,200,shape irregular,316,69,0.7984161927475082
+swin,inf,Real,200,shape lobulated,255,35,0.8028384687208217
+swin,inf,Real,200,BI-RADS 0,106,23,0.8048947224500956
+swin,inf,Real,200,BI-RADS 2-3,297,46,0.7272727272727272
+swin,inf,Real,200,BI-RADS 4,436,86,0.8188517886352322
+swin,inf,Real,200,BI-RADS 5,245,37,0.7566464423607281
+swin,inf,Real,200,benign,573,90,0.769698144916295
+swin,inf,Real,200,malignant,517,102,0.7934476176028116
+swin,inf,Real,300,density fatty (1-2),729,128,0.7899734224965708
+swin,inf,Real,300,density dense (3-4),375,64,0.7959027777777777
+swin,inf,Real,300,subtle (1-3),336,54,0.84239050558495
+swin,inf,Real,300,obvious (4-5),761,136,0.7698622813119992
+swin,inf,Real,300,margin circumscribed,243,46,0.721357428281744
+swin,inf,Real,300,margin ill-defined,216,52,0.8733974358974358
+swin,inf,Real,300,margin spiculated,260,44,0.7638694638694639
+swin,inf,Real,300,margin obscured,167,25,0.8211576846307386
+swin,inf,Real,300,shape oval/round,354,65,0.7584528465884398
+swin,inf,Real,300,shape irregular,316,69,0.8194062251574635
+swin,inf,Real,300,shape lobulated,255,35,0.832829131652661
+swin,inf,Real,300,BI-RADS 0,106,23,0.8061252392671588
+swin,inf,Real,300,BI-RADS 2-3,297,46,0.7482311033035671
+swin,inf,Real,300,BI-RADS 4,436,86,0.8335911386103406
+swin,inf,Real,300,BI-RADS 5,245,37,0.7774958632101489
+swin,inf,Real,300,benign,573,90,0.7803115506431387
+swin,inf,Real,300,malignant,517,102,0.8112033981871279
+swin,inf,Mixed,5,density fatty (1-2),729,128,0.5462391403749428
+swin,inf,Mixed,5,density dense (3-4),375,64,0.5190972222222222
+swin,inf,Mixed,5,subtle (1-3),336,54,0.5570252792475014
+swin,inf,Mixed,5,obvious (4-5),761,136,0.5294922831156116
+swin,inf,Mixed,5,margin circumscribed,243,46,0.5535575833482436
+swin,inf,Mixed,5,margin ill-defined,216,52,0.5443376068376068
+swin,inf,Mixed,5,margin spiculated,260,44,0.540472027972028
+swin,inf,Mixed,5,margin obscured,167,25,0.49548902195608785
+swin,inf,Mixed,5,shape oval/round,354,65,0.509387222946545
+swin,inf,Mixed,5,shape irregular,316,69,0.549501620497768
+swin,inf,Mixed,5,shape lobulated,255,35,0.55406162464986
+swin,inf,Mixed,5,BI-RADS 0,106,23,0.6111566858080394
+swin,inf,Mixed,5,BI-RADS 2-3,297,46,0.5423559264138974
+swin,inf,Mixed,5,BI-RADS 4,436,86,0.5298520731100206
+swin,inf,Mixed,5,BI-RADS 5,245,37,0.5075197646626218
+swin,inf,Mixed,5,benign,573,90,0.5295779199793161
+swin,inf,Mixed,5,malignant,517,102,0.5568324041415406
+swin,inf,Mixed,15,density fatty (1-2),729,128,0.47451917581161407
+swin,inf,Mixed,15,density dense (3-4),375,64,0.564375
+swin,inf,Mixed,15,subtle (1-3),336,54,0.4547141387419165
+swin,inf,Mixed,15,obvious (4-5),761,136,0.5167285048053386
+swin,inf,Mixed,15,margin circumscribed,243,46,0.46982167352537724
+swin,inf,Mixed,15,margin ill-defined,216,52,0.46150878442545107
+swin,inf,Mixed,15,margin spiculated,260,44,0.62252331002331
+swin,inf,Mixed,15,margin obscured,167,25,0.5225548902195609
+swin,inf,Mixed,15,shape oval/round,354,65,0.5580327393886716
+swin,inf,Mixed,15,shape irregular,316,69,0.5094478077416987
+swin,inf,Mixed,15,shape lobulated,255,35,0.4810084033613445
+swin,inf,Mixed,15,BI-RADS 0,106,23,0.5559201531309818
+swin,inf,Mixed,15,BI-RADS 2-3,297,46,0.4916068901576148
+swin,inf,Mixed,15,BI-RADS 4,436,86,0.48364269966574214
+swin,inf,Mixed,15,BI-RADS 5,245,37,0.5173009744438316
+swin,inf,Mixed,15,benign,573,90,0.5496477280072394
+swin,inf,Mixed,15,malignant,517,102,0.5617375254421563
+swin,inf,Mixed,50,density fatty (1-2),729,128,0.6280685585276635
+swin,inf,Mixed,50,density dense (3-4),375,64,0.5799305555555556
+swin,inf,Mixed,50,subtle (1-3),336,54,0.6378968253968255
+swin,inf,Mixed,50,obvious (4-5),761,136,0.597820205611811
+swin,inf,Mixed,50,margin circumscribed,243,46,0.6067275004473073
+swin,inf,Mixed,50,margin ill-defined,216,52,0.6912689933523266
+swin,inf,Mixed,50,margin spiculated,260,44,0.6323426573426573
+swin,inf,Mixed,50,margin obscured,167,25,0.5421157684630739
+swin,inf,Mixed,50,shape oval/round,354,65,0.5932203389830509
+swin,inf,Mixed,50,shape irregular,316,69,0.6445300556472818
+swin,inf,Mixed,50,shape lobulated,255,35,0.5878244631185808
+swin,inf,Mixed,50,BI-RADS 0,106,23,0.69469510527755
+swin,inf,Mixed,50,BI-RADS 2-3,297,46,0.5726589567169277
+swin,inf,Mixed,50,BI-RADS 4,436,86,0.633080861958609
+swin,inf,Mixed,50,BI-RADS 5,245,37,0.5846295274866704
+swin,inf,Mixed,50,benign,573,90,0.6106974339086032
+swin,inf,Mixed,50,malignant,517,102,0.6448401410854477
+swin,inf,Mixed,100,density fatty (1-2),729,128,0.5827939243255601
+swin,inf,Mixed,100,density dense (3-4),375,64,0.6338055555555556
+swin,inf,Mixed,100,subtle (1-3),336,54,0.5755254262198707
+swin,inf,Mixed,100,obvious (4-5),761,136,0.6056852438741595
+swin,inf,Mixed,100,margin circumscribed,243,46,0.6005248404604283
+swin,inf,Mixed,100,margin ill-defined,216,52,0.5915242165242166
+swin,inf,Mixed,100,margin spiculated,260,44,0.716520979020979
+swin,inf,Mixed,100,margin obscured,167,25,0.5819560878243513
+swin,inf,Mixed,100,shape oval/round,354,65,0.634144574822541
+swin,inf,Mixed,100,shape irregular,316,69,0.635235125053507
+swin,inf,Mixed,100,shape lobulated,255,35,0.6025770308123249
+swin,inf,Mixed,100,BI-RADS 0,106,23,0.6562756357670221
+swin,inf,Mixed,100,BI-RADS 2-3,297,46,0.592299809691114
+swin,inf,Mixed,100,BI-RADS 4,436,86,0.5957613256525142
+swin,inf,Mixed,100,BI-RADS 5,245,37,0.6404118404118404
+swin,inf,Mixed,100,benign,573,90,0.672580957921272
+swin,inf,Mixed,100,malignant,517,102,0.6857309009999875
+swin,inf,Mixed,200,density fatty (1-2),729,128,0.6956732967535437
+swin,inf,Mixed,200,density dense (3-4),375,64,0.6335972222222223
+swin,inf,Mixed,200,subtle (1-3),336,54,0.7055041152263374
+swin,inf,Mixed,200,obvious (4-5),761,136,0.6624571642060241
+swin,inf,Mixed,200,margin circumscribed,243,46,0.6377706208624083
+swin,inf,Mixed,200,margin ill-defined,216,52,0.7575973409306743
+swin,inf,Mixed,200,margin spiculated,260,44,0.6972027972027971
+swin,inf,Mixed,200,margin obscured,167,25,0.7279840319361277
+swin,inf,Mixed,200,shape oval/round,354,65,0.6295089091699261
+swin,inf,Mixed,200,shape irregular,316,69,0.7433651317801014
+swin,inf,Mixed,200,shape lobulated,255,35,0.6677124183006535
+swin,inf,Mixed,200,BI-RADS 0,106,23,0.716844407984687
+swin,inf,Mixed,200,BI-RADS 2-3,297,46,0.6825989362221246
+swin,inf,Mixed,200,BI-RADS 4,436,86,0.6964831804281347
+swin,inf,Mixed,200,BI-RADS 5,245,37,0.7695899981614267
+swin,inf,Mixed,200,benign,573,90,0.6916876737121065
+swin,inf,Mixed,200,malignant,517,102,0.7709257784351652
+swin,inf,Mixed,300,density fatty (1-2),729,128,0.7142239654778235
+swin,inf,Mixed,300,density dense (3-4),375,64,0.7271805555555556
+swin,inf,Mixed,300,subtle (1-3),336,54,0.7721560846560847
+swin,inf,Mixed,300,obvious (4-5),761,136,0.6946001133699209
+swin,inf,Mixed,300,margin circumscribed,243,46,0.6564084213037513
+swin,inf,Mixed,300,margin ill-defined,216,52,0.7917260208926876
+swin,inf,Mixed,300,margin spiculated,260,44,0.7305361305361305
+swin,inf,Mixed,300,margin obscured,167,25,0.739241516966068
+swin,inf,Mixed,300,shape oval/round,354,65,0.6942778502100536
+swin,inf,Mixed,300,shape irregular,316,69,0.7470953341894454
+swin,inf,Mixed,300,shape lobulated,255,35,0.7220168067226891
+swin,inf,Mixed,300,BI-RADS 0,106,23,0.760322668854252
+swin,inf,Mixed,300,BI-RADS 2-3,297,46,0.6945542380324988
+swin,inf,Mixed,300,BI-RADS 4,436,86,0.7452706066424865
+swin,inf,Mixed,300,BI-RADS 5,245,37,0.7329288472145614
+swin,inf,Mixed,300,benign,573,90,0.7126430095016483
+swin,inf,Mixed,300,malignant,517,102,0.7979987610776097
+swin,inf,Pretrain,5,density fatty (1-2),729,128,0.557227366255144
+swin,inf,Pretrain,5,density dense (3-4),375,64,0.5902222222222222
+swin,inf,Pretrain,5,subtle (1-3),336,54,0.5957524985302763
+swin,inf,Pretrain,5,obvious (4-5),761,136,0.5527266754270697
+swin,inf,Pretrain,5,margin circumscribed,243,46,0.5473847438420707
+swin,inf,Pretrain,5,margin ill-defined,216,52,0.5681386514719847
+swin,inf,Pretrain,5,margin spiculated,260,44,0.5795454545454546
+swin,inf,Pretrain,5,margin obscured,167,25,0.5224750499001996
+swin,inf,Pretrain,5,shape oval/round,354,65,0.5545994495147037
+swin,inf,Pretrain,5,shape irregular,316,69,0.5854124625450988
+swin,inf,Pretrain,5,shape lobulated,255,35,0.5291876750700281
+swin,inf,Pretrain,5,BI-RADS 0,106,23,0.5317199890620729
+swin,inf,Pretrain,5,BI-RADS 2-3,297,46,0.5877860732933197
+swin,inf,Pretrain,5,BI-RADS 4,436,86,0.5856713605006756
+swin,inf,Pretrain,5,BI-RADS 5,245,37,0.5105350248207391
+swin,inf,Pretrain,5,benign,573,90,0.5893348846228427
+swin,inf,Pretrain,5,malignant,517,102,0.5684314989696717
+swin,inf,Pretrain,15,density fatty (1-2),729,128,0.6007658893461363
+swin,inf,Pretrain,15,density dense (3-4),375,64,0.6344722222222222
+swin,inf,Pretrain,15,subtle (1-3),336,54,0.6476521164021164
+swin,inf,Pretrain,15,obvious (4-5),761,136,0.5929085826183298
+swin,inf,Pretrain,15,margin circumscribed,243,46,0.6297190910717481
+swin,inf,Pretrain,15,margin ill-defined,216,52,0.6542319563152897
+swin,inf,Pretrain,15,margin spiculated,260,44,0.6268939393939394
+swin,inf,Pretrain,15,margin obscured,167,25,0.5636726546906187
+swin,inf,Pretrain,15,shape oval/round,354,65,0.6454440098507895
+swin,inf,Pretrain,15,shape irregular,316,69,0.6212774414480523
+swin,inf,Pretrain,15,shape lobulated,255,35,0.5649299719887955
+swin,inf,Pretrain,15,BI-RADS 0,106,23,0.6302980585179109
+swin,inf,Pretrain,15,BI-RADS 2-3,297,46,0.6388278924510807
+swin,inf,Pretrain,15,BI-RADS 4,436,86,0.6170969347841547
+swin,inf,Pretrain,15,BI-RADS 5,245,37,0.5952932524361095
+swin,inf,Pretrain,15,benign,573,90,0.6600284403076724
+swin,inf,Pretrain,15,malignant,517,102,0.655819774718398
+swin,inf,Pretrain,50,density fatty (1-2),729,128,0.7007101623228166
+swin,inf,Pretrain,50,density dense (3-4),375,64,0.7100694444444445
+swin,inf,Pretrain,50,subtle (1-3),336,54,0.6997721928277484
+swin,inf,Pretrain,50,obvious (4-5),761,136,0.6996663317100822
+swin,inf,Pretrain,50,margin circumscribed,243,46,0.7001252460189659
+swin,inf,Pretrain,50,margin ill-defined,216,52,0.7296118233618234
+swin,inf,Pretrain,50,margin spiculated,260,44,0.7125291375291375
+swin,inf,Pretrain,50,margin obscured,167,25,0.6783233532934133
+swin,inf,Pretrain,50,shape oval/round,354,65,0.7101405186150949
+swin,inf,Pretrain,50,shape irregular,316,69,0.7230936219653886
+swin,inf,Pretrain,50,shape lobulated,255,35,0.6861251167133521
+swin,inf,Pretrain,50,BI-RADS 0,106,23,0.7696199070276183
+swin,inf,Pretrain,50,BI-RADS 2-3,297,46,0.6565412579905333
+swin,inf,Pretrain,50,BI-RADS 4,436,86,0.7171609416115498
+swin,inf,Pretrain,50,BI-RADS 5,245,37,0.7085493656922228
+swin,inf,Pretrain,50,benign,573,90,0.7151121453041173
+swin,inf,Pretrain,50,malignant,517,102,0.7399653607413307
+swin,inf,Pretrain,100,density fatty (1-2),729,128,0.7577910665294926
+swin,inf,Pretrain,100,density dense (3-4),375,64,0.7859444444444444
+swin,inf,Pretrain,100,subtle (1-3),336,54,0.7900867136978248
+swin,inf,Pretrain,100,obvious (4-5),761,136,0.7548568704748654
+swin,inf,Pretrain,100,margin circumscribed,243,46,0.7527583944653188
+swin,inf,Pretrain,100,margin ill-defined,216,52,0.8060007122507122
+swin,inf,Pretrain,100,margin spiculated,260,44,0.7714160839160839
+swin,inf,Pretrain,100,margin obscured,167,25,0.7334131736526945
+swin,inf,Pretrain,100,shape oval/round,354,65,0.7495291902071562
+swin,inf,Pretrain,100,shape irregular,316,69,0.790588882773803
+swin,inf,Pretrain,100,shape lobulated,255,35,0.7876750700280112
+swin,inf,Pretrain,100,BI-RADS 0,106,23,0.838255400601586
+swin,inf,Pretrain,100,BI-RADS 2-3,297,46,0.7224174108232079
+swin,inf,Pretrain,100,BI-RADS 4,436,86,0.7884129862740914
+swin,inf,Pretrain,100,BI-RADS 5,245,37,0.7583747012318441
+swin,inf,Pretrain,100,benign,573,90,0.7892961023851076
+swin,inf,Pretrain,100,malignant,517,102,0.7983527389034273
+swin,inf,Pretrain,200,density fatty (1-2),729,128,0.8084883687700045
+swin,inf,Pretrain,200,density dense (3-4),375,64,0.8026527777777778
+swin,inf,Pretrain,200,subtle (1-3),336,54,0.8490042621987067
+swin,inf,Pretrain,200,obvious (4-5),761,136,0.7853540233438974
+swin,inf,Pretrain,200,margin circumscribed,243,46,0.7456909405379615
+swin,inf,Pretrain,200,margin ill-defined,216,52,0.8987713675213675
+swin,inf,Pretrain,200,margin spiculated,260,44,0.7431818181818182
+swin,inf,Pretrain,200,margin obscured,167,25,0.8324151696606786
+swin,inf,Pretrain,200,shape oval/round,354,65,0.7856149500217297
+swin,inf,Pretrain,200,shape irregular,316,69,0.8170824925090198
+swin,inf,Pretrain,200,shape lobulated,255,35,0.8536321195144724
+swin,inf,Pretrain,200,BI-RADS 0,106,23,0.8561662564943943
+swin,inf,Pretrain,200,BI-RADS 2-3,297,46,0.7659688674181427
+swin,inf,Pretrain,200,BI-RADS 4,436,86,0.8450945878671504
+swin,inf,Pretrain,200,BI-RADS 5,245,37,0.78716675859533
+swin,inf,Pretrain,200,benign,573,90,0.803296490207485
+swin,inf,Pretrain,200,malignant,517,102,0.8146293978584341
+swin,inf,Pretrain,300,density fatty (1-2),729,128,0.816043667123914
+swin,inf,Pretrain,300,density dense (3-4),375,64,0.8044861111111111
+swin,inf,Pretrain,300,subtle (1-3),336,54,0.8537624926513816
+swin,inf,Pretrain,300,obvious (4-5),761,136,0.7931965164515216
+swin,inf,Pretrain,300,margin circumscribed,243,46,0.7675195324148625
+swin,inf,Pretrain,300,margin ill-defined,216,52,0.9149453941120608
+swin,inf,Pretrain,300,margin spiculated,260,44,0.7381118881118881
+swin,inf,Pretrain,300,margin obscured,167,25,0.8302594810379241
+swin,inf,Pretrain,300,shape oval/round,354,65,0.7977545994495148
+swin,inf,Pretrain,300,shape irregular,316,69,0.8076193970525286
+swin,inf,Pretrain,300,shape lobulated,255,35,0.8704761904761905
+swin,inf,Pretrain,300,BI-RADS 0,106,23,0.8579436696745967
+swin,inf,Pretrain,300,BI-RADS 2-3,297,46,0.7639681842580394
+swin,inf,Pretrain,300,BI-RADS 4,436,86,0.8533710262427991
+swin,inf,Pretrain,300,BI-RADS 5,245,37,0.796506710792425
+swin,inf,Pretrain,300,benign,573,90,0.8122293322991402
+swin,inf,Pretrain,300,malignant,517,102,0.8258681938281437
+swin,6,Real,5,density fatty (1-2),729,128,0.491105109739369
+swin,6,Real,5,density dense (3-4),375,64,0.5436388888888889
+swin,6,Real,5,subtle (1-3),336,54,0.5458737507348618
+swin,6,Real,5,obvious (4-5),761,136,0.49720762155059134
+swin,6,Real,5,margin circumscribed,243,46,0.5057255322955806
+swin,6,Real,5,margin ill-defined,216,52,0.4863782051282051
+swin,6,Real,5,margin spiculated,260,44,0.5233974358974359
+swin,6,Real,5,margin obscured,167,25,0.5015568862275449
+swin,6,Real,5,shape oval/round,354,65,0.4882514848616544
+swin,6,Real,5,shape irregular,316,69,0.5105179477771663
+swin,6,Real,5,shape lobulated,255,35,0.5391970121381886
+swin,6,Real,5,BI-RADS 0,106,23,0.41728192507519823
+swin,6,Real,5,BI-RADS 2-3,297,46,0.5070023910603622
+swin,6,Real,5,BI-RADS 4,436,86,0.5432401678401252
+swin,6,Real,5,BI-RADS 5,245,37,0.5009009009009009
+swin,6,Real,5,benign,573,90,0.48796457888953526
+swin,6,Real,5,malignant,517,102,0.5236785881341576
+swin,6,Real,15,density fatty (1-2),729,128,0.5312321387745772
+swin,6,Real,15,density dense (3-4),375,64,0.5245555555555556
+swin,6,Real,15,subtle (1-3),336,54,0.5999595825984715
+swin,6,Real,15,obvious (4-5),761,136,0.5032819303805622
+swin,6,Real,15,margin circumscribed,243,46,0.5208743364943043
+swin,6,Real,15,margin ill-defined,216,52,0.5535078347578347
+swin,6,Real,15,margin spiculated,260,44,0.4553613053613054
+swin,6,Real,15,margin obscured,167,25,0.57812375249501
+swin,6,Real,15,shape oval/round,354,65,0.45241199478487615
+swin,6,Real,15,shape irregular,316,69,0.5530942334739803
+swin,6,Real,15,shape lobulated,255,35,0.5861437908496732
+swin,6,Real,15,BI-RADS 0,106,23,0.4565217391304348
+swin,6,Real,15,BI-RADS 2-3,297,46,0.544381008149124
+swin,6,Real,15,BI-RADS 4,436,86,0.578186117630325
+swin,6,Real,15,BI-RADS 5,245,37,0.47927927927927927
+swin,6,Real,15,benign,573,90,0.4872406437851464
+swin,6,Real,15,malignant,517,102,0.5210300754731293
+swin,6,Real,50,density fatty (1-2),729,128,0.4985139460448102
+swin,6,Real,50,density dense (3-4),375,64,0.5948333333333333
+swin,6,Real,50,subtle (1-3),336,54,0.6200213109935332
+swin,6,Real,50,obvious (4-5),761,136,0.5016908866043132
+swin,6,Real,50,margin circumscribed,243,46,0.5257648953301127
+swin,6,Real,50,margin ill-defined,216,52,0.5219313865147198
+swin,6,Real,50,margin spiculated,260,44,0.5164335664335664
+swin,6,Real,50,margin obscured,167,25,0.5281437125748503
+swin,6,Real,50,shape oval/round,354,65,0.46491380559177164
+swin,6,Real,50,shape irregular,316,69,0.5365070629242341
+swin,6,Real,50,shape lobulated,255,35,0.5902147525676938
+swin,6,Real,50,BI-RADS 0,106,23,0.4708777686628383
+swin,6,Real,50,BI-RADS 2-3,297,46,0.5173961840628507
+swin,6,Real,50,BI-RADS 4,436,86,0.5792617879240453
+swin,6,Real,50,BI-RADS 5,245,37,0.44375804375804373
+swin,6,Real,50,benign,573,90,0.5190162239027859
+swin,6,Real,50,malignant,517,102,0.5286785249238316
+swin,6,Real,100,density fatty (1-2),729,128,0.512710048010974
+swin,6,Real,100,density dense (3-4),375,64,0.5740277777777777
+swin,6,Real,100,subtle (1-3),336,54,0.6703960905349794
+swin,6,Real,100,obvious (4-5),761,136,0.4843729870397568
+swin,6,Real,100,margin circumscribed,243,46,0.48252519830619667
+swin,6,Real,100,margin ill-defined,216,52,0.5657941595441596
+swin,6,Real,100,margin spiculated,260,44,0.5092365967365967
+swin,6,Real,100,margin obscured,167,25,0.4969261477045908
+swin,6,Real,100,shape oval/round,354,65,0.45126756482688685
+swin,6,Real,100,shape irregular,316,69,0.5448541552008805
+swin,6,Real,100,shape lobulated,255,35,0.5934267040149392
+swin,6,Real,100,BI-RADS 0,106,23,0.45214656822532134
+swin,6,Real,100,BI-RADS 2-3,297,46,0.47848045674132633
+swin,6,Real,100,BI-RADS 4,436,86,0.6134876609060522
+swin,6,Real,100,BI-RADS 5,245,37,0.4260341974627689
+swin,6,Real,100,benign,573,90,0.5060823476181242
+swin,6,Real,100,malignant,517,102,0.5470411246381209
+swin,6,Real,200,density fatty (1-2),729,128,0.5406021376314586
+swin,6,Real,200,density dense (3-4),375,64,0.49979166666666663
+swin,6,Real,200,subtle (1-3),336,54,0.6016130217519106
+swin,6,Real,200,obvious (4-5),761,136,0.4959901831954858
+swin,6,Real,200,margin circumscribed,243,46,0.4799009960040556
+swin,6,Real,200,margin ill-defined,216,52,0.5564458689458689
+swin,6,Real,200,margin spiculated,260,44,0.5023310023310024
+swin,6,Real,200,margin obscured,167,25,0.5124151696606787
+swin,6,Real,200,shape oval/round,354,65,0.4860350572214979
+swin,6,Real,200,shape irregular,316,69,0.5023848835076132
+swin,6,Real,200,shape lobulated,255,35,0.5507376283846871
+swin,6,Real,200,BI-RADS 0,106,23,0.48550724637681153
+swin,6,Real,200,BI-RADS 2-3,297,46,0.4685502366661787
+swin,6,Real,200,BI-RADS 4,436,86,0.5941967143161937
+swin,6,Real,200,BI-RADS 5,245,37,0.4662989520132377
+swin,6,Real,200,benign,573,90,0.49426022881520265
+swin,6,Real,200,malignant,517,102,0.5441713758359565
+swin,6,Real,300,density fatty (1-2),729,128,0.5443208447645176
+swin,6,Real,300,density dense (3-4),375,64,0.49537499999999995
+swin,6,Real,300,subtle (1-3),336,54,0.5729166666666666
+swin,6,Real,300,obvious (4-5),761,136,0.5067023524258586
+swin,6,Real,300,margin circumscribed,243,46,0.49415518578159484
+swin,6,Real,300,margin ill-defined,216,52,0.5386692782526116
+swin,6,Real,300,margin spiculated,260,44,0.5125291375291375
+swin,6,Real,300,margin obscured,167,25,0.5342115768463074
+swin,6,Real,300,shape oval/round,354,65,0.5224684919600174
+swin,6,Real,300,shape irregular,316,69,0.5020332660673882
+swin,6,Real,300,shape lobulated,255,35,0.5317273576097106
+swin,6,Real,300,BI-RADS 0,106,23,0.4461307082307903
+swin,6,Real,300,BI-RADS 2-3,297,46,0.5300834431269213
+swin,6,Real,300,BI-RADS 4,436,86,0.5579795178152337
+swin,6,Real,300,BI-RADS 5,245,37,0.5059385916528774
+swin,6,Real,300,benign,573,90,0.5056363518841703
+swin,6,Real,300,malignant,517,102,0.5413458742620194
+swin,6,Mixed,5,density fatty (1-2),729,128,0.5123206732967536
+swin,6,Mixed,5,density dense (3-4),375,64,0.5505
+swin,6,Mixed,5,subtle (1-3),336,54,0.5922251616696061
+swin,6,Mixed,5,obvious (4-5),761,136,0.500863157352297
+swin,6,Mixed,5,margin circumscribed,243,46,0.5455955149997017
+swin,6,Mixed,5,margin ill-defined,216,52,0.5198539886039887
+swin,6,Mixed,5,margin spiculated,260,44,0.49417249417249415
+swin,6,Mixed,5,margin obscured,167,25,0.5325349301397205
+swin,6,Mixed,5,shape oval/round,354,65,0.4746197305519339
+swin,6,Mixed,5,shape irregular,316,69,0.5225493793187794
+swin,6,Mixed,5,shape lobulated,255,35,0.573781512605042
+swin,6,Mixed,5,BI-RADS 0,106,23,0.43136450642603225
+swin,6,Mixed,5,BI-RADS 2-3,297,46,0.5528961108671253
+swin,6,Mixed,5,BI-RADS 4,436,86,0.5614554441362635
+swin,6,Mixed,5,BI-RADS 5,245,37,0.5014157014157014
+swin,6,Mixed,5,benign,573,90,0.49249563699825477
+swin,6,Mixed,5,malignant,517,102,0.5172248138455898
+swin,6,Mixed,15,density fatty (1-2),729,128,0.4962955818472794
+swin,6,Mixed,15,density dense (3-4),375,64,0.5067777777777778
+swin,6,Mixed,15,subtle (1-3),336,54,0.5119782480893592
+swin,6,Mixed,15,obvious (4-5),761,136,0.49270181134214525
+swin,6,Mixed,15,margin circumscribed,243,46,0.4543448440388859
+swin,6,Mixed,15,margin ill-defined,216,52,0.45863010446343777
+swin,6,Mixed,15,margin spiculated,260,44,0.5184149184149184
+swin,6,Mixed,15,margin obscured,167,25,0.5259081836327346
+swin,6,Mixed,15,shape oval/round,354,65,0.48735332464146025
+swin,6,Mixed,15,shape irregular,316,69,0.4923561426038036
+swin,6,Mixed,15,shape lobulated,255,35,0.5251167133520074
+swin,6,Mixed,15,BI-RADS 0,106,23,0.4704675963904841
+swin,6,Mixed,15,BI-RADS 2-3,297,46,0.4520324013077637
+swin,6,Mixed,15,BI-RADS 4,436,86,0.5125613398762535
+swin,6,Mixed,15,BI-RADS 5,245,37,0.5374149659863946
+swin,6,Mixed,15,benign,573,90,0.465115377157262
+swin,6,Mixed,15,malignant,517,102,0.5228568538956524
+swin,6,Mixed,50,density fatty (1-2),729,128,0.5213370198902606
+swin,6,Mixed,50,density dense (3-4),375,64,0.4915277777777778
+swin,6,Mixed,50,subtle (1-3),336,54,0.5372391240446796
+swin,6,Mixed,50,obvious (4-5),761,136,0.4980321300662183
+swin,6,Mixed,50,margin circumscribed,243,46,0.4768593069720284
+swin,6,Mixed,50,margin ill-defined,216,52,0.5092295821462488
+swin,6,Mixed,50,margin spiculated,260,44,0.4803613053613054
+swin,6,Mixed,50,margin obscured,167,25,0.5517764471057884
+swin,6,Mixed,50,shape oval/round,354,65,0.47873388381862964
+swin,6,Mixed,50,shape irregular,316,69,0.5283281355103039
+swin,6,Mixed,50,shape lobulated,255,35,0.5004295051353874
+swin,6,Mixed,50,BI-RADS 0,106,23,0.5162701668033908
+swin,6,Mixed,50,BI-RADS 2-3,297,46,0.5058556580295711
+swin,6,Mixed,50,BI-RADS 4,436,86,0.5206866510205533
+swin,6,Mixed,50,BI-RADS 5,245,37,0.4867806582092296
+swin,6,Mixed,50,benign,573,90,0.5017581281106587
+swin,6,Mixed,50,malignant,517,102,0.505278062224245
+swin,6,Mixed,100,density fatty (1-2),729,128,0.5326538923182441
+swin,6,Mixed,100,density dense (3-4),375,64,0.47880555555555554
+swin,6,Mixed,100,subtle (1-3),336,54,0.531139770723104
+swin,6,Mixed,100,obvious (4-5),761,136,0.5052208136868414
+swin,6,Mixed,100,margin circumscribed,243,46,0.4356474026361305
+swin,6,Mixed,100,margin ill-defined,216,52,0.5562084520417854
+swin,6,Mixed,100,margin spiculated,260,44,0.4951631701631702
+swin,6,Mixed,100,margin obscured,167,25,0.5413173652694611
+swin,6,Mixed,100,shape oval/round,354,65,0.4722729248152977
+swin,6,Mixed,100,shape irregular,316,69,0.5250107014003547
+swin,6,Mixed,100,shape lobulated,255,35,0.5146965452847806
+swin,6,Mixed,100,BI-RADS 0,106,23,0.528165162701668
+swin,6,Mixed,100,BI-RADS 2-3,297,46,0.498975259844825
+swin,6,Mixed,100,BI-RADS 4,436,86,0.5209800156461134
+swin,6,Mixed,100,BI-RADS 5,245,37,0.5132561132561132
+swin,6,Mixed,100,benign,573,90,0.4937237411932001
+swin,6,Mixed,100,malignant,517,102,0.5179580536276407
+swin,6,Mixed,200,density fatty (1-2),729,128,0.5285851051668953
+swin,6,Mixed,200,density dense (3-4),375,64,0.5278194444444445
+swin,6,Mixed,200,subtle (1-3),336,54,0.5532591122868901
+swin,6,Mixed,200,obvious (4-5),761,136,0.5152469660663214
+swin,6,Mixed,200,margin circumscribed,243,46,0.4539869982704121
+swin,6,Mixed,200,margin ill-defined,216,52,0.5800688509021842
+swin,6,Mixed,200,margin spiculated,260,44,0.5154137529137529
+swin,6,Mixed,200,margin obscured,167,25,0.5304590818363273
+swin,6,Mixed,200,shape oval/round,354,65,0.5382152687237434
+swin,6,Mixed,200,shape irregular,316,69,0.5460465969546872
+swin,6,Mixed,200,shape lobulated,255,35,0.46610644257703077
+swin,6,Mixed,200,BI-RADS 0,106,23,0.5589280831282472
+swin,6,Mixed,200,BI-RADS 2-3,297,46,0.5126384619138241
+swin,6,Mixed,200,BI-RADS 4,436,86,0.543480193442856
+swin,6,Mixed,200,BI-RADS 5,245,37,0.4874057731200589
+swin,6,Mixed,200,benign,573,90,0.5205093400555879
+swin,6,Mixed,200,malignant,517,102,0.5419084461637653
+swin,6,Mixed,300,density fatty (1-2),729,128,0.5306677240512117
+swin,6,Mixed,300,density dense (3-4),375,64,0.5448333333333334
+swin,6,Mixed,300,subtle (1-3),336,54,0.5604423868312757
+swin,6,Mixed,300,obvious (4-5),761,136,0.5241168740820902
+swin,6,Mixed,300,margin circumscribed,243,46,0.4945130315500686
+swin,6,Mixed,300,margin ill-defined,216,52,0.5848765432098765
+swin,6,Mixed,300,margin spiculated,260,44,0.5265151515151515
+swin,6,Mixed,300,margin obscured,167,25,0.5668662674650699
+swin,6,Mixed,300,shape oval/round,354,65,0.5260466463856295
+swin,6,Mixed,300,shape irregular,316,69,0.5682902219776187
+swin,6,Mixed,300,shape lobulated,255,35,0.49624649859943987
+swin,6,Mixed,300,BI-RADS 0,106,23,0.5354115395132623
+swin,6,Mixed,300,BI-RADS 2-3,297,46,0.552871712292002
+swin,6,Mixed,300,BI-RADS 4,436,86,0.5433735153971978
+swin,6,Mixed,300,BI-RADS 5,245,37,0.49380400808972236
+swin,6,Mixed,300,benign,573,90,0.5308060241742616
+swin,6,Mixed,300,malignant,517,102,0.5367757676894098
+swin,6,Pretrain,5,density fatty (1-2),729,128,0.47633030406950155
+swin,6,Pretrain,5,density dense (3-4),375,64,0.5373611111111111
+swin,6,Pretrain,5,subtle (1-3),336,54,0.48991402116402116
+swin,6,Pretrain,5,obvious (4-5),761,136,0.49745883898894644
+swin,6,Pretrain,5,margin circumscribed,243,46,0.5220671557225502
+swin,6,Pretrain,5,margin ill-defined,216,52,0.47346866096866097
+swin,6,Pretrain,5,margin spiculated,260,44,0.4983974358974359
+swin,6,Pretrain,5,margin obscured,167,25,0.4622754491017964
+swin,6,Pretrain,5,shape oval/round,354,65,0.5192380124583514
+swin,6,Pretrain,5,shape irregular,316,69,0.4858435761022442
+swin,6,Pretrain,5,shape lobulated,255,35,0.5276563958916901
+swin,6,Pretrain,5,BI-RADS 0,106,23,0.5304894722450096
+swin,6,Pretrain,5,BI-RADS 2-3,297,46,0.5214951446835505
+swin,6,Pretrain,5,BI-RADS 4,436,86,0.4859362776473935
+swin,6,Pretrain,5,BI-RADS 5,245,37,0.4435006435006435
+swin,6,Pretrain,5,benign,573,90,0.5319501001874475
+swin,6,Pretrain,5,malignant,517,102,0.5040012136382599
+swin,6,Pretrain,15,density fatty (1-2),729,128,0.5201653235025149
+swin,6,Pretrain,15,density dense (3-4),375,64,0.5464027777777778
+swin,6,Pretrain,15,subtle (1-3),336,54,0.6166409465020576
+swin,6,Pretrain,15,obvious (4-5),761,136,0.495304166344593
+swin,6,Pretrain,15,margin circumscribed,243,46,0.5352179877139619
+swin,6,Pretrain,15,margin ill-defined,216,52,0.5465337132003799
+swin,6,Pretrain,15,margin spiculated,260,44,0.45407925407925404
+swin,6,Pretrain,15,margin obscured,167,25,0.5456287425149701
+swin,6,Pretrain,15,shape oval/round,354,65,0.48186295813414465
+swin,6,Pretrain,15,shape irregular,316,69,0.5304378401516541
+swin,6,Pretrain,15,shape lobulated,255,35,0.5714285714285715
+swin,6,Pretrain,15,BI-RADS 0,106,23,0.4991796554552912
+swin,6,Pretrain,15,BI-RADS 2-3,297,46,0.5551163812033377
+swin,6,Pretrain,15,BI-RADS 4,436,86,0.5639001493492639
+swin,6,Pretrain,15,BI-RADS 5,245,37,0.4143776429490715
+swin,6,Pretrain,15,benign,573,90,0.5361385818628401
+swin,6,Pretrain,15,malignant,517,102,0.5081857372220325
+swin,6,Pretrain,50,density fatty (1-2),729,128,0.5255915637860081
+swin,6,Pretrain,50,density dense (3-4),375,64,0.5792916666666666
+swin,6,Pretrain,50,subtle (1-3),336,54,0.6395318930041153
+swin,6,Pretrain,50,obvious (4-5),761,136,0.5066379376980753
+swin,6,Pretrain,50,margin circumscribed,243,46,0.5721059223474683
+swin,6,Pretrain,50,margin ill-defined,216,52,0.5655270655270656
+swin,6,Pretrain,50,margin spiculated,260,44,0.48158508158508156
+swin,6,Pretrain,50,margin obscured,167,25,0.5298203592814371
+swin,6,Pretrain,50,shape oval/round,354,65,0.5267709691438505
+swin,6,Pretrain,50,shape irregular,316,69,0.5142787256160949
+swin,6,Pretrain,50,shape lobulated,255,35,0.5911111111111111
+swin,6,Pretrain,50,BI-RADS 0,106,23,0.5633032540333606
+swin,6,Pretrain,50,BI-RADS 2-3,297,46,0.5302542331527839
+swin,6,Pretrain,50,BI-RADS 4,436,86,0.5949434606358012
+swin,6,Pretrain,50,BI-RADS 5,245,37,0.42879205736348597
+swin,6,Pretrain,50,benign,573,90,0.561508629047896
+swin,6,Pretrain,50,malignant,517,102,0.5212197064512458
+swin,6,Pretrain,100,density fatty (1-2),729,128,0.5393339906264288
+swin,6,Pretrain,100,density dense (3-4),375,64,0.586763888888889
+swin,6,Pretrain,100,subtle (1-3),336,54,0.6271678424456203
+swin,6,Pretrain,100,obvious (4-5),761,136,0.5255694261936049
+swin,6,Pretrain,100,margin circumscribed,243,46,0.5785173256992903
+swin,6,Pretrain,100,margin ill-defined,216,52,0.5647851377018043
+swin,6,Pretrain,100,margin spiculated,260,44,0.5053321678321678
+swin,6,Pretrain,100,margin obscured,167,25,0.519441117764471
+swin,6,Pretrain,100,shape oval/round,354,65,0.548109517601043
+swin,6,Pretrain,100,shape irregular,316,69,0.5336941234024338
+swin,6,Pretrain,100,shape lobulated,255,35,0.6019421101774043
+swin,6,Pretrain,100,BI-RADS 0,106,23,0.5720535958435876
+swin,6,Pretrain,100,BI-RADS 2-3,297,46,0.5371590299126531
+swin,6,Pretrain,100,BI-RADS 4,436,86,0.6078248346490293
+swin,6,Pretrain,100,BI-RADS 5,245,37,0.46317337745909176
+swin,6,Pretrain,100,benign,573,90,0.5755736539331653
+swin,6,Pretrain,100,malignant,517,102,0.5362195168202678
+swin,6,Pretrain,200,density fatty (1-2),729,128,0.5644218678555099
+swin,6,Pretrain,200,density dense (3-4),375,64,0.5703055555555556
+swin,6,Pretrain,200,subtle (1-3),336,54,0.6255878894767783
+swin,6,Pretrain,200,obvious (4-5),761,136,0.5404943186210095
+swin,6,Pretrain,200,margin circumscribed,243,46,0.6041032981451661
+swin,6,Pretrain,200,margin ill-defined,216,52,0.596005460588794
+swin,6,Pretrain,200,margin spiculated,260,44,0.5125582750582751
+swin,6,Pretrain,200,margin obscured,167,25,0.5044311377245508
+swin,6,Pretrain,200,shape oval/round,354,65,0.5902506156743446
+swin,6,Pretrain,200,shape irregular,316,69,0.5408640616400661
+swin,6,Pretrain,200,shape lobulated,255,35,0.5388982259570495
+swin,6,Pretrain,200,BI-RADS 0,106,23,0.5840853158326497
+swin,6,Pretrain,200,BI-RADS 2-3,297,46,0.5540184453227931
+swin,6,Pretrain,200,BI-RADS 4,436,86,0.6094250053339022
+swin,6,Pretrain,200,BI-RADS 5,245,37,0.49281117852546424
+swin,6,Pretrain,200,benign,573,90,0.5874216275612437
+swin,6,Pretrain,200,malignant,517,102,0.5401764832303005
+swin,6,Pretrain,300,density fatty (1-2),729,128,0.5661151120256058
+swin,6,Pretrain,300,density dense (3-4),375,64,0.5440555555555555
+swin,6,Pretrain,300,subtle (1-3),336,54,0.5975345385067606
+swin,6,Pretrain,300,obvious (4-5),761,136,0.5406424724949113
+swin,6,Pretrain,300,margin circumscribed,243,46,0.5933381046102464
+swin,6,Pretrain,300,margin ill-defined,216,52,0.582977207977208
+swin,6,Pretrain,300,margin spiculated,260,44,0.5022727272727273
+swin,6,Pretrain,300,margin obscured,167,25,0.5054690618762475
+swin,6,Pretrain,300,shape oval/round,354,65,0.5885412139649427
+swin,6,Pretrain,300,shape irregular,316,69,0.5405277319146333
+swin,6,Pretrain,300,shape lobulated,255,35,0.5328851540616246
+swin,6,Pretrain,300,BI-RADS 0,106,23,0.600765654908395
+swin,6,Pretrain,300,BI-RADS 2-3,297,46,0.5111745474064314
+swin,6,Pretrain,300,BI-RADS 4,436,86,0.6168124599957329
+swin,6,Pretrain,300,BI-RADS 5,245,37,0.48144879573451
+swin,6,Pretrain,300,benign,573,90,0.56862516967229
+swin,6,Pretrain,300,malignant,517,102,0.5386151881771406
+swin,1,Real,5,density fatty (1-2),729,128,0.4592085333790581
+swin,1,Real,5,density dense (3-4),375,64,0.5189305555555556
+swin,1,Real,5,subtle (1-3),336,54,0.43546075837742504
+swin,1,Real,5,obvious (4-5),761,136,0.49342969776609724
+swin,1,Real,5,margin circumscribed,243,46,0.4638575773841474
+swin,1,Real,5,margin ill-defined,216,52,0.4344432573599241
+swin,1,Real,5,margin spiculated,260,44,0.5774475524475524
+swin,1,Real,5,margin obscured,167,25,0.4363273453093813
+swin,1,Real,5,shape oval/round,354,65,0.5303056642039693
+swin,1,Real,5,shape irregular,316,69,0.47728245581850426
+swin,1,Real,5,shape lobulated,255,35,0.46913165266106444
+swin,1,Real,5,BI-RADS 0,106,23,0.411402789171452
+swin,1,Real,5,BI-RADS 2-3,297,46,0.4645976674962182
+swin,1,Real,5,BI-RADS 4,436,86,0.4734993954910746
+swin,1,Real,5,BI-RADS 5,245,37,0.5333701047986762
+swin,1,Real,5,benign,573,90,0.477648503651994
+swin,1,Real,5,malignant,517,102,0.5245066434052666
+swin,1,Real,15,density fatty (1-2),729,128,0.46566358024691357
+swin,1,Real,15,density dense (3-4),375,64,0.5205555555555555
+swin,1,Real,15,subtle (1-3),336,54,0.4921369782480894
+swin,1,Real,15,obvious (4-5),761,136,0.4800765246966066
+swin,1,Real,15,margin circumscribed,243,46,0.44933500328025283
+swin,1,Real,15,margin ill-defined,216,52,0.45106244064577394
+swin,1,Real,15,margin spiculated,260,44,0.543997668997669
+swin,1,Real,15,margin obscured,167,25,0.4621157684630739
+swin,1,Real,15,shape oval/round,354,65,0.47747356221932497
+swin,1,Real,15,shape irregular,316,69,0.484085488901119
+swin,1,Real,15,shape lobulated,255,35,0.5008029878618114
+swin,1,Real,15,BI-RADS 0,106,23,0.3865190046486191
+swin,1,Real,15,BI-RADS 2-3,297,46,0.4319767725564827
+swin,1,Real,15,BI-RADS 4,436,86,0.5178952421591636
+swin,1,Real,15,BI-RADS 5,245,37,0.5183305754734326
+swin,1,Real,15,benign,573,90,0.4467390601771055
+swin,1,Real,15,malignant,517,102,0.5245698537313056
+swin,1,Real,50,density fatty (1-2),729,128,0.532725337219936
+swin,1,Real,50,density dense (3-4),375,64,0.5212361111111111
+swin,1,Real,50,subtle (1-3),336,54,0.599867724867725
+swin,1,Real,50,obvious (4-5),761,136,0.5041386462600809
+swin,1,Real,50,margin circumscribed,243,46,0.5088566827697263
+swin,1,Real,50,margin ill-defined,216,52,0.5525581671415004
+swin,1,Real,50,margin spiculated,260,44,0.4695221445221445
+swin,1,Real,50,margin obscured,167,25,0.5672654690618762
+swin,1,Real,50,shape oval/round,354,65,0.45070259307547444
+swin,1,Real,50,shape irregular,316,69,0.5572677796123036
+swin,1,Real,50,shape lobulated,255,35,0.5700093370681606
+swin,1,Real,50,BI-RADS 0,106,23,0.485233798195242
+swin,1,Real,50,BI-RADS 2-3,297,46,0.51754257551359
+swin,1,Real,50,BI-RADS 4,436,86,0.5725944100704075
+swin,1,Real,50,BI-RADS 5,245,37,0.5045780474351903
+swin,1,Real,50,benign,573,90,0.48389890763363713
+swin,1,Real,50,malignant,517,102,0.5204106142779484
+swin,1,Real,100,density fatty (1-2),729,128,0.535972508001829
+swin,1,Real,100,density dense (3-4),375,64,0.5337361111111111
+swin,1,Real,100,subtle (1-3),336,54,0.6145833333333334
+swin,1,Real,100,obvious (4-5),761,136,0.5076943392337224
+swin,1,Real,100,margin circumscribed,243,46,0.538617522514463
+swin,1,Real,100,margin ill-defined,216,52,0.5718186134852802
+swin,1,Real,100,margin spiculated,260,44,0.4423076923076923
+swin,1,Real,100,margin obscured,167,25,0.5860279441117764
+swin,1,Real,100,shape oval/round,354,65,0.4583369549471244
+swin,1,Real,100,shape irregular,316,69,0.5706598177704397
+swin,1,Real,100,shape lobulated,255,35,0.5770308123249299
+swin,1,Real,100,BI-RADS 0,106,23,0.4706043204812688
+swin,1,Real,100,BI-RADS 2-3,297,46,0.5491631288732738
+swin,1,Real,100,BI-RADS 4,436,86,0.5864714458431122
+swin,1,Real,100,BI-RADS 5,245,37,0.4646810075381504
+swin,1,Real,100,benign,573,90,0.5110141555167733
+swin,1,Real,100,malignant,517,102,0.5205686400930456
+swin,1,Real,200,density fatty (1-2),729,128,0.4934127800640146
+swin,1,Real,200,density dense (3-4),375,64,0.586763888888889
+swin,1,Real,200,subtle (1-3),336,54,0.5963403880070547
+swin,1,Real,200,obvious (4-5),761,136,0.5003091906933602
+swin,1,Real,200,margin circumscribed,243,46,0.5272260988847141
+swin,1,Real,200,margin ill-defined,216,52,0.5111585944919278
+swin,1,Real,200,margin spiculated,260,44,0.5167540792540793
+swin,1,Real,200,margin obscured,167,25,0.519121756487026
+swin,1,Real,200,shape oval/round,354,65,0.4793133420252064
+swin,1,Real,200,shape irregular,316,69,0.5293218369718095
+swin,1,Real,200,shape lobulated,255,35,0.5738188608776844
+swin,1,Real,200,BI-RADS 0,106,23,0.4734755263877495
+swin,1,Real,200,BI-RADS 2-3,297,46,0.5280095642414483
+swin,1,Real,200,BI-RADS 4,436,86,0.5570460849157243
+swin,1,Real,200,BI-RADS 5,245,37,0.45162713734142307
+swin,1,Real,200,benign,573,90,0.5228879839700084
+swin,1,Real,200,malignant,517,102,0.5265167317733025
+swin,1,Real,300,density fatty (1-2),729,128,0.5129779663923183
+swin,1,Real,300,density dense (3-4),375,64,0.5838333333333333
+swin,1,Real,300,subtle (1-3),336,54,0.6271494708994709
+swin,1,Real,300,obvious (4-5),761,136,0.50425781350648
+swin,1,Real,300,margin circumscribed,243,46,0.5386771634758752
+swin,1,Real,300,margin ill-defined,216,52,0.5262345679012346
+swin,1,Real,300,margin spiculated,260,44,0.5107226107226107
+swin,1,Real,300,margin obscured,167,25,0.538443113772455
+swin,1,Real,300,shape oval/round,354,65,0.48586121975952484
+swin,1,Real,300,shape irregular,316,69,0.5338775759799425
+swin,1,Real,300,shape lobulated,255,35,0.5859570494864613
+swin,1,Real,300,BI-RADS 0,106,23,0.470467596390484
+swin,1,Real,300,BI-RADS 2-3,297,46,0.555262772654077
+swin,1,Real,300,BI-RADS 4,436,86,0.569127373586516
+swin,1,Real,300,BI-RADS 5,245,37,0.45842985842985845
+swin,1,Real,300,benign,573,90,0.5249369788636805
+swin,1,Real,300,malignant,517,102,0.5311879748675744
+swin,1,Mixed,5,density fatty (1-2),729,128,0.48114569044353
+swin,1,Mixed,5,density dense (3-4),375,64,0.5064861111111111
+swin,1,Mixed,5,subtle (1-3),336,54,0.4584435626102292
+swin,1,Mixed,5,obvious (4-5),761,136,0.49753291592589727
+swin,1,Mixed,5,margin circumscribed,243,46,0.46534860141945483
+swin,1,Mixed,5,margin ill-defined,216,52,0.45346628679962014
+swin,1,Mixed,5,margin spiculated,260,44,0.5898601398601399
+swin,1,Mixed,5,margin obscured,167,25,0.4825548902195609
+swin,1,Mixed,5,shape oval/round,354,65,0.5239026510212951
+swin,1,Mixed,5,shape irregular,316,69,0.5012230171833915
+swin,1,Mixed,5,shape lobulated,255,35,0.47734827264239027
+swin,1,Mixed,5,BI-RADS 0,106,23,0.39786710418375715
+swin,1,Mixed,5,BI-RADS 2-3,297,46,0.5108573659298298
+swin,1,Mixed,5,BI-RADS 4,436,86,0.47541960031292224
+swin,1,Mixed,5,BI-RADS 5,245,37,0.5921309064166208
+swin,1,Mixed,5,benign,573,90,0.4636804343610626
+swin,1,Mixed,5,malignant,517,102,0.5300501889988749
+swin,1,Mixed,15,density fatty (1-2),729,128,0.5033543381344306
+swin,1,Mixed,15,density dense (3-4),375,64,0.5252361111111111
+swin,1,Mixed,15,subtle (1-3),336,54,0.5679012345679012
+swin,1,Mixed,15,obvious (4-5),761,136,0.4893973358068589
+swin,1,Mixed,15,margin circumscribed,243,46,0.4700005964096141
+swin,1,Mixed,15,margin ill-defined,216,52,0.5136514719848052
+swin,1,Mixed,15,margin spiculated,260,44,0.5088869463869464
+swin,1,Mixed,15,margin obscured,167,25,0.544191616766467
+swin,1,Mixed,15,shape oval/round,354,65,0.4432565551209619
+swin,1,Mixed,15,shape irregular,316,69,0.5464440775392895
+swin,1,Mixed,15,shape lobulated,255,35,0.5500653594771242
+swin,1,Mixed,15,BI-RADS 0,106,23,0.4196062346185398
+swin,1,Mixed,15,BI-RADS 2-3,297,46,0.5134680134680135
+swin,1,Mixed,15,BI-RADS 4,436,86,0.5453470592418747
+swin,1,Mixed,15,BI-RADS 5,245,37,0.5349145063430778
+swin,1,Mixed,15,benign,573,90,0.46029345226552904
+swin,1,Mixed,15,malignant,517,102,0.5241463445468452
+swin,1,Mixed,50,density fatty (1-2),729,128,0.5072552297668039
+swin,1,Mixed,50,density dense (3-4),375,64,0.47323611111111114
+swin,1,Mixed,50,subtle (1-3),336,54,0.5286044973544973
+swin,1,Mixed,50,obvious (4-5),761,136,0.4818125016103682
+swin,1,Mixed,50,margin circumscribed,243,46,0.42634341265581205
+swin,1,Mixed,50,margin ill-defined,216,52,0.4830246913580247
+swin,1,Mixed,50,margin spiculated,260,44,0.4828962703962703
+swin,1,Mixed,50,margin obscured,167,25,0.5495409181636727
+swin,1,Mixed,50,shape oval/round,354,65,0.45242648124004053
+swin,1,Mixed,50,shape irregular,316,69,0.5211123341282945
+swin,1,Mixed,50,shape lobulated,255,35,0.47947712418300653
+swin,1,Mixed,50,BI-RADS 0,106,23,0.4945310363686081
+swin,1,Mixed,50,BI-RADS 2-3,297,46,0.46218220855902015
+swin,1,Mixed,50,BI-RADS 4,436,86,0.514712680463694
+swin,1,Mixed,50,BI-RADS 5,245,37,0.5093215664644236
+swin,1,Mixed,50,benign,573,90,0.46592334044341027
+swin,1,Mixed,50,malignant,517,102,0.5011377858686995
+swin,1,Mixed,100,density fatty (1-2),729,128,0.5324752800640146
+swin,1,Mixed,100,density dense (3-4),375,64,0.4800277777777778
+swin,1,Mixed,100,subtle (1-3),336,54,0.573045267489712
+swin,1,Mixed,100,obvious (4-5),761,136,0.4895776970446523
+swin,1,Mixed,100,margin circumscribed,243,46,0.426939822269935
+swin,1,Mixed,100,margin ill-defined,216,52,0.5604522792022792
+swin,1,Mixed,100,margin spiculated,260,44,0.4694638694638695
+swin,1,Mixed,100,margin obscured,167,25,0.5528942115768464
+swin,1,Mixed,100,shape oval/round,354,65,0.459148196436332
+swin,1,Mixed,100,shape irregular,316,69,0.5261725677245765
+swin,1,Mixed,100,shape lobulated,255,35,0.5262371615312792
+swin,1,Mixed,100,BI-RADS 0,106,23,0.5448455017774132
+swin,1,Mixed,100,BI-RADS 2-3,297,46,0.4890206411945542
+swin,1,Mixed,100,BI-RADS 4,436,86,0.5406354455586374
+swin,1,Mixed,100,BI-RADS 5,245,37,0.4965250965250965
+swin,1,Mixed,100,benign,573,90,0.48261263008208904
+swin,1,Mixed,100,malignant,517,102,0.5059733758106725
+swin,1,Mixed,200,density fatty (1-2),729,128,0.5109667924096937
+swin,1,Mixed,200,density dense (3-4),375,64,0.5274027777777778
+swin,1,Mixed,200,subtle (1-3),336,54,0.5460758377425045
+swin,1,Mixed,200,obvious (4-5),761,136,0.49993558527221654
+swin,1,Mixed,200,margin circumscribed,243,46,0.4550307150951274
+swin,1,Mixed,200,margin ill-defined,216,52,0.55054012345679
+swin,1,Mixed,200,margin spiculated,260,44,0.510576923076923
+swin,1,Mixed,200,margin obscured,167,25,0.5078642714570858
+swin,1,Mixed,200,shape oval/round,354,65,0.4965087643053745
+swin,1,Mixed,200,shape irregular,316,69,0.5479575613037363
+swin,1,Mixed,200,shape lobulated,255,35,0.47002801120448173
+swin,1,Mixed,200,BI-RADS 0,106,23,0.4764834563850151
+swin,1,Mixed,200,BI-RADS 2-3,297,46,0.5187625042697507
+swin,1,Mixed,200,BI-RADS 4,436,86,0.5323767868572647
+swin,1,Mixed,200,BI-RADS 5,245,37,0.48483177054605625
+swin,1,Mixed,200,benign,573,90,0.5012604227263914
+swin,1,Mixed,200,malignant,517,102,0.5299932997054398
+swin,1,Mixed,300,density fatty (1-2),729,128,0.4950310070873343
+swin,1,Mixed,300,density dense (3-4),375,64,0.526236111111111
+swin,1,Mixed,300,subtle (1-3),336,54,0.5077527924750147
+swin,1,Mixed,300,obvious (4-5),761,136,0.5024606426013244
+swin,1,Mixed,300,margin circumscribed,243,46,0.46770441939524066
+swin,1,Mixed,300,margin ill-defined,216,52,0.5186965811965812
+swin,1,Mixed,300,margin spiculated,260,44,0.5147435897435898
+swin,1,Mixed,300,margin obscured,167,25,0.5135329341317366
+swin,1,Mixed,300,shape oval/round,354,65,0.5001014051861509
+swin,1,Mixed,300,shape irregular,316,69,0.5193236714975845
+swin,1,Mixed,300,shape lobulated,255,35,0.4842950513538749
+swin,1,Mixed,300,BI-RADS 0,106,23,0.5049220672682527
+swin,1,Mixed,300,BI-RADS 2-3,297,46,0.5450641682525741
+swin,1,Mixed,300,BI-RADS 4,436,86,0.493563757911955
+swin,1,Mixed,300,BI-RADS 5,245,37,0.47733039161610585
+swin,1,Mixed,300,benign,573,90,0.516314394673906
+swin,1,Mixed,300,malignant,517,102,0.5059417706476529
+swin,1,Pretrain,5,density fatty (1-2),729,128,0.4924554183813443
+swin,1,Pretrain,5,density dense (3-4),375,64,0.5118888888888888
+swin,1,Pretrain,5,subtle (1-3),336,54,0.48240005878894765
+swin,1,Pretrain,5,obvious (4-5),761,136,0.5038262348303316
+swin,1,Pretrain,5,margin circumscribed,243,46,0.5274944832110693
+swin,1,Pretrain,5,margin ill-defined,216,52,0.49492521367521364
+swin,1,Pretrain,5,margin spiculated,260,44,0.4967365967365967
+swin,1,Pretrain,5,margin obscured,167,25,0.47201596806387225
+swin,1,Pretrain,5,shape oval/round,354,65,0.5279733449224975
+swin,1,Pretrain,5,shape irregular,316,69,0.4759524246315661
+swin,1,Pretrain,5,shape lobulated,255,35,0.49759103641456576
+swin,1,Pretrain,5,BI-RADS 0,106,23,0.5520918785890073
+swin,1,Pretrain,5,BI-RADS 2-3,297,46,0.5065876152832675
+swin,1,Pretrain,5,BI-RADS 4,436,86,0.48660301543275725
+swin,1,Pretrain,5,BI-RADS 5,245,37,0.4683213826070969
+swin,1,Pretrain,5,benign,573,90,0.5185443733436753
+swin,1,Pretrain,5,malignant,517,102,0.5043931176597009
+swin,1,Pretrain,15,density fatty (1-2),729,128,0.4736082533150434
+swin,1,Pretrain,15,density dense (3-4),375,64,0.514263888888889
+swin,1,Pretrain,15,subtle (1-3),336,54,0.4583517048794827
+swin,1,Pretrain,15,obvious (4-5),761,136,0.4950432866970704
+swin,1,Pretrain,15,margin circumscribed,243,46,0.5089759646925508
+swin,1,Pretrain,15,margin ill-defined,216,52,0.46768162393162394
+swin,1,Pretrain,15,margin spiculated,260,44,0.4838578088578089
+swin,1,Pretrain,15,margin obscured,167,25,0.44814371257485025
+swin,1,Pretrain,15,shape oval/round,354,65,0.5271476169781254
+swin,1,Pretrain,15,shape irregular,316,69,0.46184186387818754
+swin,1,Pretrain,15,shape lobulated,255,35,0.5078618113912232
+swin,1,Pretrain,15,BI-RADS 0,106,23,0.5151763740771124
+swin,1,Pretrain,15,BI-RADS 2-3,297,46,0.523154247791929
+swin,1,Pretrain,15,BI-RADS 4,436,86,0.4629115994594979
+swin,1,Pretrain,15,BI-RADS 5,245,37,0.4440889869461298
+swin,1,Pretrain,15,benign,573,90,0.5206580053002391
+swin,1,Pretrain,15,malignant,517,102,0.5039569664100327
+swin,1,Pretrain,50,density fatty (1-2),729,128,0.4965706447187929
+swin,1,Pretrain,50,density dense (3-4),375,64,0.5568055555555556
+swin,1,Pretrain,50,subtle (1-3),336,54,0.5714285714285713
+swin,1,Pretrain,50,obvious (4-5),761,136,0.49713354461364045
+swin,1,Pretrain,50,margin circumscribed,243,46,0.5375439852090417
+swin,1,Pretrain,50,margin ill-defined,216,52,0.5108618233618234
+swin,1,Pretrain,50,margin spiculated,260,44,0.47998251748251747
+swin,1,Pretrain,50,margin obscured,167,25,0.5267065868263473
+swin,1,Pretrain,50,shape oval/round,354,65,0.489787049109083
+swin,1,Pretrain,50,shape irregular,316,69,0.5001987402923012
+swin,1,Pretrain,50,shape lobulated,255,35,0.5702707749766573
+swin,1,Pretrain,50,BI-RADS 0,106,23,0.5099808586272901
+swin,1,Pretrain,50,BI-RADS 2-3,297,46,0.5377689942907334
+swin,1,Pretrain,50,BI-RADS 4,436,86,0.5397197923334044
+swin,1,Pretrain,50,BI-RADS 5,245,37,0.4304100018385733
+swin,1,Pretrain,50,benign,573,90,0.5299334238252214
+swin,1,Pretrain,50,malignant,517,102,0.50632735363649
+swin,1,Pretrain,100,density fatty (1-2),729,128,0.5073552526291724
+swin,1,Pretrain,100,density dense (3-4),375,64,0.5640277777777777
+swin,1,Pretrain,100,subtle (1-3),336,54,0.595734126984127
+swin,1,Pretrain,100,obvious (4-5),761,136,0.49970691298858566
+swin,1,Pretrain,100,margin circumscribed,243,46,0.5472058209578338
+swin,1,Pretrain,100,margin ill-defined,216,52,0.5203288224121557
+swin,1,Pretrain,100,margin spiculated,260,44,0.4629079254079254
+swin,1,Pretrain,100,margin obscured,167,25,0.5259081836327345
+swin,1,Pretrain,100,shape oval/round,354,65,0.4882080254961611
+swin,1,Pretrain,100,shape irregular,316,69,0.5189261909129824
+swin,1,Pretrain,100,shape lobulated,255,35,0.604967320261438
+swin,1,Pretrain,100,BI-RADS 0,106,23,0.5123051681706317
+swin,1,Pretrain,100,BI-RADS 2-3,297,46,0.5336700336700337
+swin,1,Pretrain,100,BI-RADS 4,436,86,0.5641668444634095
+swin,1,Pretrain,100,BI-RADS 5,245,37,0.43007905865048723
+swin,1,Pretrain,100,benign,573,90,0.5332493051515739
+swin,1,Pretrain,100,malignant,517,102,0.5155307771077484
+swin,1,Pretrain,200,density fatty (1-2),729,128,0.5246449188385917
+swin,1,Pretrain,200,density dense (3-4),375,64,0.5556666666666666
+swin,1,Pretrain,200,subtle (1-3),336,54,0.5996105232216343
+swin,1,Pretrain,200,obvious (4-5),761,136,0.5093594599469222
+swin,1,Pretrain,200,margin circumscribed,243,46,0.5840341146299278
+swin,1,Pretrain,200,margin ill-defined,216,52,0.5446343779677113
+swin,1,Pretrain,200,margin spiculated,260,44,0.4745920745920746
+swin,1,Pretrain,200,margin obscured,167,25,0.5058682634730539
+swin,1,Pretrain,200,shape oval/round,354,65,0.5162103433289874
+swin,1,Pretrain,200,shape irregular,316,69,0.532608695652174
+swin,1,Pretrain,200,shape lobulated,255,35,0.5583193277310924
+swin,1,Pretrain,200,BI-RADS 0,106,23,0.5609789444900192
+swin,1,Pretrain,200,BI-RADS 2-3,297,46,0.5202508173522666
+swin,1,Pretrain,200,BI-RADS 4,436,86,0.5791817793898015
+swin,1,Pretrain,200,BI-RADS 5,245,37,0.4416620702334988
+swin,1,Pretrain,200,benign,573,90,0.560254670027794
+swin,1,Pretrain,200,malignant,517,102,0.5024715237481195
+swin,1,Pretrain,300,density fatty (1-2),729,128,0.5324074074074074
+swin,1,Pretrain,300,density dense (3-4),375,64,0.5147916666666666
+swin,1,Pretrain,300,subtle (1-3),336,54,0.5605342445620224
+swin,1,Pretrain,300,obvious (4-5),761,136,0.5133048620236531
+swin,1,Pretrain,300,margin circumscribed,243,46,0.5697799248523886
+swin,1,Pretrain,300,margin ill-defined,216,52,0.5244539411206078
+swin,1,Pretrain,300,margin spiculated,260,44,0.48505244755244753
+swin,1,Pretrain,300,margin obscured,167,25,0.5031536926147705
+swin,1,Pretrain,300,shape oval/round,354,65,0.5232942199043894
+swin,1,Pretrain,300,shape irregular,316,69,0.5183452577508714
+swin,1,Pretrain,300,shape lobulated,255,35,0.5534640522875817
+swin,1,Pretrain,300,BI-RADS 0,106,23,0.5705496308449548
+swin,1,Pretrain,300,BI-RADS 2-3,297,46,0.4756258234519104
+swin,1,Pretrain,300,BI-RADS 4,436,86,0.5727010881160657
+swin,1,Pretrain,300,BI-RADS 5,245,37,0.47420481706195994
+swin,1,Pretrain,300,benign,573,90,0.5314200762717342
+swin,1,Pretrain,300,malignant,517,102,0.5113588955891835
+swin,0.1,Real,5,density fatty (1-2),729,128,0.4555684156378601
+swin,0.1,Real,5,density dense (3-4),375,64,0.5093055555555556
+swin,0.1,Real,5,subtle (1-3),336,54,0.41640946502057613
+swin,0.1,Real,5,obvious (4-5),761,136,0.4913780886861972
+swin,0.1,Real,5,margin circumscribed,243,46,0.4516311802946264
+swin,0.1,Real,5,margin ill-defined,216,52,0.4346213200379867
+swin,0.1,Real,5,margin spiculated,260,44,0.581002331002331
+swin,0.1,Real,5,margin obscured,167,25,0.4339321357285429
+swin,0.1,Real,5,shape oval/round,354,65,0.536969433579603
+swin,0.1,Real,5,shape irregular,316,69,0.47358282883874514
+swin,0.1,Real,5,shape lobulated,255,35,0.4489262371615313
+swin,0.1,Real,5,BI-RADS 0,106,23,0.418785890073831
+swin,0.1,Real,5,BI-RADS 2-3,297,46,0.46062069975113457
+swin,0.1,Real,5,BI-RADS 4,436,86,0.46049356375791195
+swin,0.1,Real,5,BI-RADS 5,245,37,0.5363118220261077
+swin,0.1,Real,5,benign,573,90,0.4754831620451167
+swin,0.1,Real,5,malignant,517,102,0.5237101932971769
+swin,0.1,Real,15,density fatty (1-2),729,128,0.4477059042066758
+swin,0.1,Real,15,density dense (3-4),375,64,0.5045555555555555
+swin,0.1,Real,15,subtle (1-3),336,54,0.4145171957671958
+swin,0.1,Real,15,obvious (4-5),761,136,0.4834840637963464
+swin,0.1,Real,15,margin circumscribed,243,46,0.407526689330232
+swin,0.1,Real,15,margin ill-defined,216,52,0.4215040360873694
+swin,0.1,Real,15,margin spiculated,260,44,0.5887529137529137
+swin,0.1,Real,15,margin obscured,167,25,0.4307385229540919
+swin,0.1,Real,15,shape oval/round,354,65,0.5304650152107779
+swin,0.1,Real,15,shape irregular,316,69,0.457270837155262
+swin,0.1,Real,15,shape lobulated,255,35,0.4477684407096172
+swin,0.1,Real,15,BI-RADS 0,106,23,0.4190593382554006
+swin,0.1,Real,15,BI-RADS 2-3,297,46,0.4239252427658225
+swin,0.1,Real,15,BI-RADS 4,436,86,0.4558530687717801
+swin,0.1,Real,15,BI-RADS 5,245,37,0.5365324508181651
+swin,0.1,Real,15,benign,573,90,0.44289315493503983
+swin,0.1,Real,15,malignant,517,102,0.5208657286254282
+swin,0.1,Real,50,density fatty (1-2),729,128,0.4658671982167353
+swin,0.1,Real,50,density dense (3-4),375,64,0.4953055555555556
+swin,0.1,Real,50,subtle (1-3),336,54,0.43689373897707234
+swin,0.1,Real,50,obvious (4-5),761,136,0.48846976372677847
+swin,0.1,Real,50,margin circumscribed,243,46,0.4467406214588179
+swin,0.1,Real,50,margin ill-defined,216,52,0.44073480531813863
+swin,0.1,Real,50,margin spiculated,260,44,0.5535839160839161
+swin,0.1,Real,50,margin obscured,167,25,0.44894211576846305
+swin,0.1,Real,50,shape oval/round,354,65,0.5161523975083296
+swin,0.1,Real,50,shape irregular,316,69,0.4866996881306182
+swin,0.1,Real,50,shape lobulated,255,35,0.45747899159663863
+swin,0.1,Real,50,BI-RADS 0,106,23,0.4498222586819798
+swin,0.1,Real,50,BI-RADS 2-3,297,46,0.4549358317474259
+swin,0.1,Real,50,BI-RADS 4,436,86,0.4614269966574212
+swin,0.1,Real,50,BI-RADS 5,245,37,0.5449163449163449
+swin,0.1,Real,50,benign,573,90,0.47194751470493185
+swin,0.1,Real,50,malignant,517,102,0.5212449905816614
+swin,0.1,Real,100,density fatty (1-2),729,128,0.4899977137631459
+swin,0.1,Real,100,density dense (3-4),375,64,0.5415277777777778
+swin,0.1,Real,100,subtle (1-3),336,54,0.5412624926513816
+swin,0.1,Real,100,obvious (4-5),761,136,0.4951624539434696
+swin,0.1,Real,100,margin circumscribed,243,46,0.47226695294328147
+swin,0.1,Real,100,margin ill-defined,216,52,0.5199726970560303
+swin,0.1,Real,100,margin spiculated,260,44,0.5175407925407925
+swin,0.1,Real,100,margin obscured,167,25,0.5012375249500999
+swin,0.1,Real,100,shape oval/round,354,65,0.4981602201941185
+swin,0.1,Real,100,shape irregular,316,69,0.5470555861309851
+swin,0.1,Real,100,shape lobulated,255,35,0.476078431372549
+swin,0.1,Real,100,BI-RADS 0,106,23,0.3949958982772765
+swin,0.1,Real,100,BI-RADS 2-3,297,46,0.4822134387351779
+swin,0.1,Real,100,BI-RADS 4,436,86,0.5436579901856198
+swin,0.1,Real,100,BI-RADS 5,245,37,0.5125206839492553
+swin,0.1,Real,100,benign,573,90,0.4896257514058561
+swin,0.1,Real,100,malignant,517,102,0.5240957762860141
+swin,0.1,Real,200,density fatty (1-2),729,128,0.4979602480566987
+swin,0.1,Real,200,density dense (3-4),375,64,0.5175833333333334
+swin,0.1,Real,200,subtle (1-3),336,54,0.5234053497942387
+swin,0.1,Real,200,obvious (4-5),761,136,0.49709489577697047
+swin,0.1,Real,200,margin circumscribed,243,46,0.5019681517266058
+swin,0.1,Real,200,margin ill-defined,216,52,0.5081612060778727
+swin,0.1,Real,200,margin spiculated,260,44,0.4986888111888112
+swin,0.1,Real,200,margin obscured,167,25,0.5094610778443114
+swin,0.1,Real,200,shape oval/round,354,65,0.500347674923946
+swin,0.1,Real,200,shape irregular,316,69,0.5300709349966367
+swin,0.1,Real,200,shape lobulated,255,35,0.49262371615312794
+swin,0.1,Real,200,BI-RADS 0,106,23,0.4666393218485097
+swin,0.1,Real,200,BI-RADS 2-3,297,46,0.4977309325135413
+swin,0.1,Real,200,BI-RADS 4,436,86,0.5259227650949435
+swin,0.1,Real,200,BI-RADS 5,245,37,0.4978488692774407
+swin,0.1,Real,200,benign,573,90,0.5002391571326998
+swin,0.1,Real,200,malignant,517,102,0.5114031428174107
+swin,0.1,Real,300,density fatty (1-2),729,128,0.510466678097851
+swin,0.1,Real,300,density dense (3-4),375,64,0.5224166666666666
+swin,0.1,Real,300,subtle (1-3),336,54,0.5506319811875368
+swin,0.1,Real,300,obvious (4-5),761,136,0.5016168096673623
+swin,0.1,Real,300,margin circumscribed,243,46,0.5363511659807956
+swin,0.1,Real,300,margin ill-defined,216,52,0.5248990978157645
+swin,0.1,Real,300,margin spiculated,260,44,0.48496503496503496
+swin,0.1,Real,300,margin obscured,167,25,0.5298203592814371
+swin,0.1,Real,300,shape oval/round,354,65,0.4996957844415471
+swin,0.1,Real,300,shape irregular,316,69,0.5332660673882468
+swin,0.1,Real,300,shape lobulated,255,35,0.5265359477124183
+swin,0.1,Real,300,BI-RADS 0,106,23,0.4703308722996992
+swin,0.1,Real,300,BI-RADS 2-3,297,46,0.558361391694725
+swin,0.1,Real,300,BI-RADS 4,436,86,0.5228557712822702
+swin,0.1,Real,300,BI-RADS 5,245,37,0.49420849420849416
+swin,0.1,Real,300,benign,573,90,0.5105035227199276
+swin,0.1,Real,300,malignant,517,102,0.5043046232032465
+swin,0.1,Mixed,5,density fatty (1-2),729,128,0.4794845964791952
+swin,0.1,Mixed,5,density dense (3-4),375,64,0.4937638888888889
+swin,0.1,Mixed,5,subtle (1-3),336,54,0.4300044091710758
+swin,0.1,Mixed,5,obvious (4-5),761,136,0.5010048697534204
+swin,0.1,Mixed,5,margin circumscribed,243,46,0.4467406214588179
+swin,0.1,Mixed,5,margin ill-defined,216,52,0.44195156695156695
+swin,0.1,Mixed,5,margin spiculated,260,44,0.5923951048951049
+swin,0.1,Mixed,5,margin obscured,167,25,0.4812774451097805
+swin,0.1,Mixed,5,shape oval/round,354,65,0.5285962624945676
+swin,0.1,Mixed,5,shape irregular,316,69,0.4956582889989604
+swin,0.1,Mixed,5,shape lobulated,255,35,0.4639028944911298
+swin,0.1,Mixed,5,BI-RADS 0,106,23,0.4019688269073011
+swin,0.1,Mixed,5,BI-RADS 2-3,297,46,0.49229005026106476
+swin,0.1,Mixed,5,BI-RADS 4,436,86,0.46154256454021764
+swin,0.1,Mixed,5,BI-RADS 5,245,37,0.6107004964147822
+swin,0.1,Mixed,5,benign,573,90,0.4592657229655484
+swin,0.1,Mixed,5,malignant,517,102,0.5272499715553532
+swin,0.1,Mixed,15,density fatty (1-2),729,128,0.49448802583447654
+swin,0.1,Mixed,15,density dense (3-4),375,64,0.5060833333333333
+swin,0.1,Mixed,15,subtle (1-3),336,54,0.5095715755437978
+swin,0.1,Mixed,15,obvious (4-5),761,136,0.4913426605859164
+swin,0.1,Mixed,15,margin circumscribed,243,46,0.44778433828353315
+swin,0.1,Mixed,15,margin ill-defined,216,52,0.46349715099715105
+swin,0.1,Mixed,15,margin spiculated,260,44,0.5557400932400932
+swin,0.1,Mixed,15,margin obscured,167,25,0.5034730538922155
+swin,0.1,Mixed,15,shape oval/round,354,65,0.4794147472113574
+swin,0.1,Mixed,15,shape irregular,316,69,0.5303614015776922
+swin,0.1,Mixed,15,shape lobulated,255,35,0.4946778711484594
+swin,0.1,Mixed,15,BI-RADS 0,106,23,0.3977303800929724
+swin,0.1,Mixed,15,BI-RADS 2-3,297,46,0.47362514029180697
+swin,0.1,Mixed,15,BI-RADS 4,436,86,0.5027736291871133
+swin,0.1,Mixed,15,BI-RADS 5,245,37,0.5968008825151682
+swin,0.1,Mixed,15,benign,573,90,0.4450326417167603
+swin,0.1,Mixed,15,malignant,517,102,0.5281918054133323
+swin,0.1,Mixed,50,density fatty (1-2),729,128,0.48084919410150895
+swin,0.1,Mixed,50,density dense (3-4),375,64,0.48187500000000005
+swin,0.1,Mixed,50,subtle (1-3),336,54,0.45414462081128754
+swin,0.1,Mixed,50,obvious (4-5),761,136,0.48673056607662774
+swin,0.1,Mixed,50,margin circumscribed,243,46,0.3980735969463827
+swin,0.1,Mixed,50,margin ill-defined,216,52,0.44830246913580246
+swin,0.1,Mixed,50,margin spiculated,260,44,0.5374125874125874
+swin,0.1,Mixed,50,margin obscured,167,25,0.49477045908183626
+swin,0.1,Mixed,50,shape oval/round,354,65,0.4937563378241345
+swin,0.1,Mixed,50,shape irregular,316,69,0.49302880205466887
+swin,0.1,Mixed,50,shape lobulated,255,35,0.453109243697479
+swin,0.1,Mixed,50,BI-RADS 0,106,23,0.44189226141646154
+swin,0.1,Mixed,50,BI-RADS 2-3,297,46,0.47011174547406426
+swin,0.1,Mixed,50,BI-RADS 4,436,86,0.4746550743190385
+swin,0.1,Mixed,50,BI-RADS 5,245,37,0.5339216767788196
+swin,0.1,Mixed,50,benign,573,90,0.4687738349169414
+swin,0.1,Mixed,50,malignant,517,102,0.49460183815628117
+swin,0.1,Mixed,100,density fatty (1-2),729,128,0.46025162894375854
+swin,0.1,Mixed,100,density dense (3-4),375,64,0.4897777777777778
+swin,0.1,Mixed,100,subtle (1-3),336,54,0.44552836566725457
+swin,0.1,Mixed,100,obvious (4-5),761,136,0.4751326943392337
+swin,0.1,Mixed,100,margin circumscribed,243,46,0.39938569809745333
+swin,0.1,Mixed,100,margin ill-defined,216,52,0.44607668566001896
+swin,0.1,Mixed,100,margin spiculated,260,44,0.5195804195804196
+swin,0.1,Mixed,100,margin obscured,167,25,0.45676646706586826
+swin,0.1,Mixed,100,shape oval/round,354,65,0.5076633347819789
+swin,0.1,Mixed,100,shape irregular,316,69,0.4643643368189323
+swin,0.1,Mixed,100,shape lobulated,255,35,0.47249299719887955
+swin,0.1,Mixed,100,BI-RADS 0,106,23,0.4640415641235986
+swin,0.1,Mixed,100,BI-RADS 2-3,297,46,0.47001415117357154
+swin,0.1,Mixed,100,BI-RADS 4,436,86,0.44818113932152764
+swin,0.1,Mixed,100,BI-RADS 5,245,37,0.4906416620702336
+swin,0.1,Mixed,100,benign,573,90,0.47259388533385044
+swin,0.1,Mixed,100,malignant,517,102,0.5008533394015247
+swin,0.1,Mixed,200,density fatty (1-2),729,128,0.5136031092821217
+swin,0.1,Mixed,200,density dense (3-4),375,64,0.49202777777777773
+swin,0.1,Mixed,200,subtle (1-3),336,54,0.5067056143445033
+swin,0.1,Mixed,200,obvious (4-5),761,136,0.5033560073175131
+swin,0.1,Mixed,200,margin circumscribed,243,46,0.44620385280610725
+swin,0.1,Mixed,200,margin ill-defined,216,52,0.5111882716049383
+swin,0.1,Mixed,200,margin spiculated,260,44,0.5192599067599067
+swin,0.1,Mixed,200,margin obscured,167,25,0.5116167664670659
+swin,0.1,Mixed,200,shape oval/round,354,65,0.500651890482399
+swin,0.1,Mixed,200,shape irregular,316,69,0.5258973888583135
+swin,0.1,Mixed,200,shape lobulated,255,35,0.47962651727357614
+swin,0.1,Mixed,200,BI-RADS 0,106,23,0.45159967186218214
+swin,0.1,Mixed,200,BI-RADS 2-3,297,46,0.5394524959742352
+swin,0.1,Mixed,200,BI-RADS 4,436,86,0.48882547471730325
+swin,0.1,Mixed,200,BI-RADS 5,245,37,0.5175216032358889
+swin,0.1,Mixed,200,benign,573,90,0.4866912287505656
+swin,0.1,Mixed,200,malignant,517,102,0.5290008975866298
+swin,0.1,Mixed,300,density fatty (1-2),729,128,0.4878222165066301
+swin,0.1,Mixed,300,density dense (3-4),375,64,0.5048888888888888
+swin,0.1,Mixed,300,subtle (1-3),336,54,0.4763190770135215
+swin,0.1,Mixed,300,obvious (4-5),761,136,0.49662788900054106
+swin,0.1,Mixed,300,margin circumscribed,243,46,0.47283354207669825
+swin,0.1,Mixed,300,margin ill-defined,216,52,0.4918684710351377
+swin,0.1,Mixed,300,margin spiculated,260,44,0.5246503496503497
+swin,0.1,Mixed,300,margin obscured,167,25,0.4678642714570858
+swin,0.1,Mixed,300,shape oval/round,354,65,0.5211067651745618
+swin,0.1,Mixed,300,shape irregular,316,69,0.5049226441631505
+swin,0.1,Mixed,300,shape lobulated,255,35,0.4679738562091503
+swin,0.1,Mixed,300,BI-RADS 0,106,23,0.512715340442986
+swin,0.1,Mixed,300,BI-RADS 2-3,297,46,0.5218367247352754
+swin,0.1,Mixed,300,BI-RADS 4,436,86,0.4745483962733803
+swin,0.1,Mixed,300,BI-RADS 5,245,37,0.4739106453392168
+swin,0.1,Mixed,300,benign,573,90,0.5194945381681856
+swin,0.1,Mixed,300,malignant,517,102,0.4944880595694112
+swin,0.1,Pretrain,5,density fatty (1-2),729,128,0.498167438271605
+swin,0.1,Pretrain,5,density dense (3-4),375,64,0.5048888888888888
+swin,0.1,Pretrain,5,subtle (1-3),336,54,0.4976116990005879
+swin,0.1,Pretrain,5,obvious (4-5),761,136,0.5009468964984154
+swin,0.1,Pretrain,5,margin circumscribed,243,46,0.5170573149639172
+swin,0.1,Pretrain,5,margin ill-defined,216,52,0.5111585944919278
+swin,0.1,Pretrain,5,margin spiculated,260,44,0.4947552447552448
+swin,0.1,Pretrain,5,margin obscured,167,25,0.4913373253493014
+swin,0.1,Pretrain,5,shape oval/round,354,65,0.5140373750543242
+swin,0.1,Pretrain,5,shape irregular,316,69,0.49328869320613955
+swin,0.1,Pretrain,5,shape lobulated,255,35,0.48851540616246497
+swin,0.1,Pretrain,5,BI-RADS 0,106,23,0.5620727372162976
+swin,0.1,Pretrain,5,BI-RADS 2-3,297,46,0.5097106328990387
+swin,0.1,Pretrain,5,BI-RADS 4,436,86,0.49303036768366404
+swin,0.1,Pretrain,5,BI-RADS 5,245,37,0.4740577312005884
+swin,0.1,Pretrain,5,benign,573,90,0.5102643655872278
+swin,0.1,Pretrain,5,malignant,517,102,0.5032363686931897
+swin,0.1,Pretrain,15,density fatty (1-2),729,128,0.49376643232738915
+swin,0.1,Pretrain,15,density dense (3-4),375,64,0.4978888888888889
+swin,0.1,Pretrain,15,subtle (1-3),336,54,0.4878196649029982
+swin,0.1,Pretrain,15,obvious (4-5),761,136,0.4972913606967097
+swin,0.1,Pretrain,15,margin circumscribed,243,46,0.511182680264806
+swin,0.1,Pretrain,15,margin ill-defined,216,52,0.5038283475783476
+swin,0.1,Pretrain,15,margin spiculated,260,44,0.4731351981351981
+swin,0.1,Pretrain,15,margin obscured,167,25,0.4842315369261477
+swin,0.1,Pretrain,15,shape oval/round,354,65,0.5129364044618282
+swin,0.1,Pretrain,15,shape irregular,316,69,0.4787806518681587
+swin,0.1,Pretrain,15,shape lobulated,255,35,0.4988982259570494
+swin,0.1,Pretrain,15,BI-RADS 0,106,23,0.538282745419743
+swin,0.1,Pretrain,15,BI-RADS 2-3,297,46,0.5169326111355098
+swin,0.1,Pretrain,15,BI-RADS 4,436,86,0.48307375008889836
+swin,0.1,Pretrain,15,BI-RADS 5,245,37,0.46523257951829383
+swin,0.1,Pretrain,15,benign,573,90,0.5080602417426152
+swin,0.1,Pretrain,15,malignant,517,102,0.5005309667387264
+swin,0.1,Pretrain,50,density fatty (1-2),729,128,0.46463834590763603
+swin,0.1,Pretrain,50,density dense (3-4),375,64,0.5238194444444445
+swin,0.1,Pretrain,50,subtle (1-3),336,54,0.4479534097589653
+swin,0.1,Pretrain,50,obvious (4-5),761,136,0.49660212310942775
+swin,0.1,Pretrain,50,margin circumscribed,243,46,0.49594441462396377
+swin,0.1,Pretrain,50,margin ill-defined,216,52,0.45569207027540354
+swin,0.1,Pretrain,50,margin spiculated,260,44,0.5110722610722611
+swin,0.1,Pretrain,50,margin obscured,167,25,0.47265469061876253
+swin,0.1,Pretrain,50,shape oval/round,354,65,0.525307837172244
+swin,0.1,Pretrain,50,shape irregular,316,69,0.4461719562159849
+swin,0.1,Pretrain,50,shape lobulated,255,35,0.4923996265172736
+swin,0.1,Pretrain,50,BI-RADS 0,106,23,0.5239267158873394
+swin,0.1,Pretrain,50,BI-RADS 2-3,297,46,0.5082711169667692
+swin,0.1,Pretrain,50,BI-RADS 4,436,86,0.46048467392077375
+swin,0.1,Pretrain,50,BI-RADS 5,245,37,0.4683213826070969
+swin,0.1,Pretrain,50,benign,573,90,0.5072134962187319
+swin,0.1,Pretrain,50,malignant,517,102,0.4999557527717728
+swin,0.1,Pretrain,100,density fatty (1-2),729,128,0.46038380201188844
+swin,0.1,Pretrain,100,density dense (3-4),375,64,0.5385833333333333
+swin,0.1,Pretrain,100,subtle (1-3),336,54,0.46378968253968256
+swin,0.1,Pretrain,100,obvious (4-5),761,136,0.49403519620726083
+swin,0.1,Pretrain,100,margin circumscribed,243,46,0.49370787857100257
+swin,0.1,Pretrain,100,margin ill-defined,216,52,0.4453347578347578
+swin,0.1,Pretrain,100,margin spiculated,260,44,0.5191724941724942
+swin,0.1,Pretrain,100,margin obscured,167,25,0.4359281437125748
+swin,0.1,Pretrain,100,shape oval/round,354,65,0.5132116471099522
+swin,0.1,Pretrain,100,shape irregular,316,69,0.4691188161193665
+swin,0.1,Pretrain,100,shape lobulated,255,35,0.5225396825396825
+swin,0.1,Pretrain,100,BI-RADS 0,106,23,0.4864643150123052
+swin,0.1,Pretrain,100,BI-RADS 2-3,297,46,0.5086614941687406
+swin,0.1,Pretrain,100,BI-RADS 4,436,86,0.4684677476708627
+swin,0.1,Pretrain,100,BI-RADS 5,245,37,0.46879941165655453
+swin,0.1,Pretrain,100,benign,573,90,0.4961217762264883
+swin,0.1,Pretrain,100,malignant,517,102,0.5117444785780205
+swin,0.1,Pretrain,200,density fatty (1-2),729,128,0.4759766518061271
+swin,0.1,Pretrain,200,density dense (3-4),375,64,0.5547916666666667
+swin,0.1,Pretrain,200,subtle (1-3),336,54,0.5186471193415638
+swin,0.1,Pretrain,200,obvious (4-5),761,136,0.494344386900621
+swin,0.1,Pretrain,200,margin circumscribed,243,46,0.5455060535575833
+swin,0.1,Pretrain,200,margin ill-defined,216,52,0.4860814339981007
+swin,0.1,Pretrain,200,margin spiculated,260,44,0.5062354312354312
+swin,0.1,Pretrain,200,margin obscured,167,25,0.4403992015968064
+swin,0.1,Pretrain,200,shape oval/round,354,65,0.5056352310589599
+swin,0.1,Pretrain,200,shape irregular,316,69,0.5146762062006971
+swin,0.1,Pretrain,200,shape lobulated,255,35,0.5153314659197012
+swin,0.1,Pretrain,200,BI-RADS 0,106,23,0.5118949958982774
+swin,0.1,Pretrain,200,BI-RADS 2-3,297,46,0.5164934367832918
+swin,0.1,Pretrain,200,BI-RADS 4,436,86,0.5081697603299907
+swin,0.1,Pretrain,200,BI-RADS 5,245,37,0.4475822761537047
+swin,0.1,Pretrain,200,benign,573,90,0.5243875638290997
+swin,0.1,Pretrain,200,malignant,517,102,0.5034133576060985
+swin,0.1,Pretrain,300,density fatty (1-2),729,128,0.4906192844078647
+swin,0.1,Pretrain,300,density dense (3-4),375,64,0.5285
+swin,0.1,Pretrain,300,subtle (1-3),336,54,0.5235890652557319
+swin,0.1,Pretrain,300,obvious (4-5),761,136,0.4951270258431888
+swin,0.1,Pretrain,300,margin circumscribed,243,46,0.5666189538975369
+swin,0.1,Pretrain,300,margin ill-defined,216,52,0.47987891737891736
+swin,0.1,Pretrain,300,margin spiculated,260,44,0.5011072261072261
+swin,0.1,Pretrain,300,margin obscured,167,25,0.4522155688622755
+swin,0.1,Pretrain,300,shape oval/round,354,65,0.5116036505867014
+swin,0.1,Pretrain,300,shape irregular,316,69,0.49567357671375284
+swin,0.1,Pretrain,300,shape lobulated,255,35,0.5413258636788049
+swin,0.1,Pretrain,300,BI-RADS 0,106,23,0.5116215477167076
+swin,0.1,Pretrain,300,BI-RADS 2-3,297,46,0.5045625335480408
+swin,0.1,Pretrain,300,BI-RADS 4,436,86,0.5145526633952066
+swin,0.1,Pretrain,300,BI-RADS 5,245,37,0.4657106085677514
+swin,0.1,Pretrain,300,benign,573,90,0.5201796910348393
+swin,0.1,Pretrain,300,malignant,517,102,0.5072565454292614
+dino,inf,Real,5,density fatty (1-2),729,128,0.5550411522633745
+dino,inf,Real,5,density dense (3-4),375,64,0.5424722222222224
+dino,inf,Real,5,subtle (1-3),336,54,0.5832414756025868
+dino,inf,Real,5,obvious (4-5),761,136,0.5364941640256627
+dino,inf,Real,5,margin circumscribed,243,46,0.5447605415399296
+dino,inf,Real,5,margin ill-defined,216,52,0.5889423076923077
+dino,inf,Real,5,margin spiculated,260,44,0.5252331002331002
+dino,inf,Real,5,margin obscured,167,25,0.6281037924151697
+dino,inf,Real,5,shape oval/round,354,65,0.5169201796320441
+dino,inf,Real,5,shape irregular,316,69,0.5480187121629059
+dino,inf,Real,5,shape lobulated,255,35,0.58296918767507
+dino,inf,Real,5,BI-RADS 0,106,23,0.5321301613344271
+dino,inf,Real,5,BI-RADS 2-3,297,46,0.5571902600888108
+dino,inf,Real,5,BI-RADS 4,436,86,0.5752880307232772
+dino,inf,Real,5,BI-RADS 5,245,37,0.5621989336275051
+dino,inf,Real,5,benign,573,90,0.5653609979962511
+dino,inf,Real,5,malignant,517,102,0.5505935449615049
+dino,inf,Real,15,density fatty (1-2),729,128,0.5407950388660265
+dino,inf,Real,15,density dense (3-4),375,64,0.5757361111111111
+dino,inf,Real,15,subtle (1-3),336,54,0.6105048500881834
+dino,inf,Real,15,obvious (4-5),761,136,0.5295792429981191
+dino,inf,Real,15,margin circumscribed,243,46,0.540048905588358
+dino,inf,Real,15,margin ill-defined,216,52,0.5351970560303894
+dino,inf,Real,15,margin spiculated,260,44,0.525
+dino,inf,Real,15,margin obscured,167,25,0.6491816367265469
+dino,inf,Real,15,shape oval/round,354,65,0.536969433579603
+dino,inf,Real,15,shape irregular,316,69,0.5148290833486211
+dino,inf,Real,15,shape lobulated,255,35,0.5822595704948647
+dino,inf,Real,15,BI-RADS 0,106,23,0.5056056877221766
+dino,inf,Real,15,BI-RADS 2-3,297,46,0.5540916410481628
+dino,inf,Real,15,BI-RADS 4,436,86,0.5793684659697035
+dino,inf,Real,15,BI-RADS 5,245,37,0.5344364772936202
+dino,inf,Real,15,benign,573,90,0.5917975567190227
+dino,inf,Real,15,malignant,517,102,0.5329325798662469
+dino,inf,Real,50,density fatty (1-2),729,128,0.6816236568358481
+dino,inf,Real,50,density dense (3-4),375,64,0.6504027777777778
+dino,inf,Real,50,subtle (1-3),336,54,0.7341086125808348
+dino,inf,Real,50,obvious (4-5),761,136,0.6446819200742058
+dino,inf,Real,50,margin circumscribed,243,46,0.6615077235045029
+dino,inf,Real,50,margin ill-defined,216,52,0.6814161918328585
+dino,inf,Real,50,margin spiculated,260,44,0.6587703962703962
+dino,inf,Real,50,margin obscured,167,25,0.7045908183632735
+dino,inf,Real,50,shape oval/round,354,65,0.6547298276111836
+dino,inf,Real,50,shape irregular,316,69,0.6569742554882896
+dino,inf,Real,50,shape lobulated,255,35,0.6609523809523811
+dino,inf,Real,50,BI-RADS 0,106,23,0.6270166803390756
+dino,inf,Real,50,BI-RADS 2-3,297,46,0.6390962767774361
+dino,inf,Real,50,BI-RADS 4,436,86,0.7170898229144442
+dino,inf,Real,50,BI-RADS 5,245,37,0.6441257584114727
+dino,inf,Real,50,benign,573,90,0.6599250210070454
+dino,inf,Real,50,malignant,517,102,0.6839294067078798
+dino,inf,Real,100,density fatty (1-2),729,128,0.7311492626886146
+dino,inf,Real,100,density dense (3-4),375,64,0.7274861111111112
+dino,inf,Real,100,subtle (1-3),336,54,0.7874044679600235
+dino,inf,Real,100,obvious (4-5),761,136,0.7031672721651079
+dino,inf,Real,100,margin circumscribed,243,46,0.7221625812608098
+dino,inf,Real,100,margin ill-defined,216,52,0.7713675213675213
+dino,inf,Real,100,margin spiculated,260,44,0.7375874125874127
+dino,inf,Real,100,margin obscured,167,25,0.7310179640718563
+dino,inf,Real,100,shape oval/round,354,65,0.6821961466029262
+dino,inf,Real,100,shape irregular,316,69,0.7649360973521677
+dino,inf,Real,100,shape lobulated,255,35,0.720373482726424
+dino,inf,Real,100,BI-RADS 0,106,23,0.7413180202351654
+dino,inf,Real,100,BI-RADS 2-3,297,46,0.6611281901136974
+dino,inf,Real,100,BI-RADS 4,436,86,0.7917200056894957
+dino,inf,Real,100,BI-RADS 5,245,37,0.7312005883434455
+dino,inf,Real,100,benign,573,90,0.7008984551741969
+dino,inf,Real,100,malignant,517,102,0.7817410652204145
+dino,inf,Real,200,density fatty (1-2),729,128,0.7344785951074533
+dino,inf,Real,200,density dense (3-4),375,64,0.6997777777777778
+dino,inf,Real,200,subtle (1-3),336,54,0.7420634920634921
+dino,inf,Real,200,obvious (4-5),761,136,0.7096119656798331
+dino,inf,Real,200,margin circumscribed,243,46,0.7429474563129957
+dino,inf,Real,200,margin ill-defined,216,52,0.7686372269705603
+dino,inf,Real,200,margin spiculated,260,44,0.7136655011655012
+dino,inf,Real,200,margin obscured,167,25,0.7026746506986027
+dino,inf,Real,200,shape oval/round,354,65,0.7148051571780386
+dino,inf,Real,200,shape irregular,316,69,0.7383813367577815
+dino,inf,Real,200,shape lobulated,255,35,0.7170868347338936
+dino,inf,Real,200,BI-RADS 0,106,23,0.7790538692917691
+dino,inf,Real,200,BI-RADS 2-3,297,46,0.6614453715902991
+dino,inf,Real,200,BI-RADS 4,436,86,0.7455817509423227
+dino,inf,Real,200,BI-RADS 5,245,37,0.7308696451553595
+dino,inf,Real,200,benign,573,90,0.6932001809837761
+dino,inf,Real,200,malignant,517,102,0.7652242070264599
+dino,inf,Real,300,density fatty (1-2),729,128,0.737725765889346
+dino,inf,Real,300,density dense (3-4),375,64,0.7137777777777777
+dino,inf,Real,300,subtle (1-3),336,54,0.7574221046443269
+dino,inf,Real,300,obvious (4-5),761,136,0.7132836051634847
+dino,inf,Real,300,margin circumscribed,243,46,0.7434245840042942
+dino,inf,Real,300,margin ill-defined,216,52,0.798136277302944
+dino,inf,Real,300,margin spiculated,260,44,0.681993006993007
+dino,inf,Real,300,margin obscured,167,25,0.7257485029940121
+dino,inf,Real,300,shape oval/round,354,65,0.7191366072722004
+dino,inf,Real,300,shape irregular,316,69,0.7331376505839907
+dino,inf,Real,300,shape lobulated,255,35,0.7406909430438842
+dino,inf,Real,300,BI-RADS 0,106,23,0.7960076565490839
+dino,inf,Real,300,BI-RADS 2-3,297,46,0.6766700824671839
+dino,inf,Real,300,BI-RADS 4,436,86,0.7617612545338169
+dino,inf,Real,300,BI-RADS 5,245,37,0.7196543482257768
+dino,inf,Real,300,benign,573,90,0.6876155387499191
+dino,inf,Real,300,malignant,517,102,0.763492244092995
+dino,inf,Mixed,5,density fatty (1-2),729,128,0.5271740683584819
+dino,inf,Mixed,5,density dense (3-4),375,64,0.5536249999999999
+dino,inf,Mixed,5,subtle (1-3),336,54,0.5680114638447972
+dino,inf,Mixed,5,obvious (4-5),761,136,0.5252924428641365
+dino,inf,Mixed,5,margin circumscribed,243,46,0.5555555555555556
+dino,inf,Mixed,5,margin ill-defined,216,52,0.5626483855650523
+dino,inf,Mixed,5,margin spiculated,260,44,0.4754662004662005
+dino,inf,Mixed,5,margin obscured,167,25,0.5842714570858284
+dino,inf,Mixed,5,shape oval/round,354,65,0.505157178038534
+dino,inf,Mixed,5,shape irregular,316,69,0.5459395829511404
+dino,inf,Mixed,5,shape lobulated,255,35,0.5543230625583567
+dino,inf,Mixed,5,BI-RADS 0,106,23,0.6380913316926442
+dino,inf,Mixed,5,BI-RADS 2-3,297,46,0.5661201385839068
+dino,inf,Mixed,5,BI-RADS 4,436,86,0.5488229855629044
+dino,inf,Mixed,5,BI-RADS 5,245,37,0.4512226512226512
+dino,inf,Mixed,5,benign,573,90,0.5437140456337665
+dino,inf,Mixed,5,malignant,517,102,0.5106003716767171
+dino,inf,Mixed,15,density fatty (1-2),729,128,0.5608317615454962
+dino,inf,Mixed,15,density dense (3-4),375,64,0.5364999999999999
+dino,inf,Mixed,15,subtle (1-3),336,54,0.5994268077601411
+dino,inf,Mixed,15,obvious (4-5),761,136,0.5377792378449409
+dino,inf,Mixed,15,margin circumscribed,243,46,0.6021947873799726
+dino,inf,Mixed,15,margin ill-defined,216,52,0.596480294396961
+dino,inf,Mixed,15,margin spiculated,260,44,0.511509324009324
+dino,inf,Mixed,15,margin obscured,167,25,0.5994411177644711
+dino,inf,Mixed,15,shape oval/round,354,65,0.5219904389395915
+dino,inf,Mixed,15,shape irregular,316,69,0.5492417293462973
+dino,inf,Mixed,15,shape lobulated,255,35,0.5906629318394024
+dino,inf,Mixed,15,BI-RADS 0,106,23,0.6520371889526935
+dino,inf,Mixed,15,BI-RADS 2-3,297,46,0.550334260479188
+dino,inf,Mixed,15,BI-RADS 4,436,86,0.5598019344285613
+dino,inf,Mixed,15,BI-RADS 5,245,37,0.5666850523993381
+dino,inf,Mixed,15,benign,573,90,0.5503910542304958
+dino,inf,Mixed,15,malignant,517,102,0.5491839546908382
+dino,inf,Mixed,50,density fatty (1-2),729,128,0.6150870198902606
+dino,inf,Mixed,50,density dense (3-4),375,64,0.5634722222222223
+dino,inf,Mixed,50,subtle (1-3),336,54,0.6624963256907702
+dino,inf,Mixed,50,obvious (4-5),761,136,0.5751945324779056
+dino,inf,Mixed,50,margin circumscribed,243,46,0.5869863422198366
+dino,inf,Mixed,50,margin ill-defined,216,52,0.6738485280151947
+dino,inf,Mixed,50,margin spiculated,260,44,0.5508449883449883
+dino,inf,Mixed,50,margin obscured,167,25,0.6229940119760479
+dino,inf,Mixed,50,shape oval/round,354,65,0.5498913515862669
+dino,inf,Mixed,50,shape irregular,316,69,0.5964196171956216
+dino,inf,Mixed,50,shape lobulated,255,35,0.6077310924369748
+dino,inf,Mixed,50,BI-RADS 0,106,23,0.6147115121684442
+dino,inf,Mixed,50,BI-RADS 2-3,297,46,0.5775386717415703
+dino,inf,Mixed,50,BI-RADS 4,436,86,0.6467978806628262
+dino,inf,Mixed,50,BI-RADS 5,245,37,0.5699577128148556
+dino,inf,Mixed,50,benign,573,90,0.5905629888177881
+dino,inf,Mixed,50,malignant,517,102,0.6091642330691142
+dino,inf,Mixed,100,density fatty (1-2),729,128,0.6360560985368084
+dino,inf,Mixed,100,density dense (3-4),375,64,0.5729305555555556
+dino,inf,Mixed,100,subtle (1-3),336,54,0.6802248677248678
+dino,inf,Mixed,100,obvious (4-5),761,136,0.5885122774471155
+dino,inf,Mixed,100,margin circumscribed,243,46,0.5981988429653486
+dino,inf,Mixed,100,margin ill-defined,216,52,0.7017746913580246
+dino,inf,Mixed,100,margin spiculated,260,44,0.569434731934732
+dino,inf,Mixed,100,margin obscured,167,25,0.6678642714570858
+dino,inf,Mixed,100,shape oval/round,354,65,0.5747501086484137
+dino,inf,Mixed,100,shape irregular,316,69,0.6002109704641351
+dino,inf,Mixed,100,shape lobulated,255,35,0.6307749766573296
+dino,inf,Mixed,100,BI-RADS 0,106,23,0.6609242548537053
+dino,inf,Mixed,100,BI-RADS 2-3,297,46,0.5691699604743083
+dino,inf,Mixed,100,BI-RADS 4,436,86,0.6543009032074533
+dino,inf,Mixed,100,BI-RADS 5,245,37,0.6227615370472513
+dino,inf,Mixed,100,benign,573,90,0.586529636093336
+dino,inf,Mixed,100,malignant,517,102,0.6370336658196484
+dino,inf,Mixed,200,density fatty (1-2),729,128,0.6360132315957934
+dino,inf,Mixed,200,density dense (3-4),375,64,0.6305
+dino,inf,Mixed,200,subtle (1-3),336,54,0.671112580834803
+dino,inf,Mixed,200,obvious (4-5),761,136,0.6205747082012832
+dino,inf,Mixed,200,margin circumscribed,243,46,0.6270352478081946
+dino,inf,Mixed,200,margin ill-defined,216,52,0.6701685660018993
+dino,inf,Mixed,200,margin spiculated,260,44,0.699125874125874
+dino,inf,Mixed,200,margin obscured,167,25,0.6372854291417166
+dino,inf,Mixed,200,shape oval/round,354,65,0.5937418513689701
+dino,inf,Mixed,200,shape irregular,316,69,0.6658869932122546
+dino,inf,Mixed,200,shape lobulated,255,35,0.6435480859010271
+dino,inf,Mixed,200,BI-RADS 0,106,23,0.6238720262510254
+dino,inf,Mixed,200,BI-RADS 2-3,297,46,0.6066217732884399
+dino,inf,Mixed,200,BI-RADS 4,436,86,0.6624084346774768
+dino,inf,Mixed,200,BI-RADS 5,245,37,0.741386284243427
+dino,inf,Mixed,200,benign,573,90,0.6357119772477539
+dino,inf,Mixed,200,malignant,517,102,0.7256671849913401
+dino,inf,Mixed,300,density fatty (1-2),729,128,0.7115912208504801
+dino,inf,Mixed,300,density dense (3-4),375,64,0.7379305555555554
+dino,inf,Mixed,300,subtle (1-3),336,54,0.7541887125220459
+dino,inf,Mixed,300,obvious (4-5),761,136,0.707312359897967
+dino,inf,Mixed,300,margin circumscribed,243,46,0.7113973877258902
+dino,inf,Mixed,300,margin ill-defined,216,52,0.7465574548907882
+dino,inf,Mixed,300,margin spiculated,260,44,0.7722027972027972
+dino,inf,Mixed,300,margin obscured,167,25,0.680558882235529
+dino,inf,Mixed,300,shape oval/round,354,65,0.685209329277126
+dino,inf,Mixed,300,shape irregular,316,69,0.7367761267045801
+dino,inf,Mixed,300,shape lobulated,255,35,0.7304948646125117
+dino,inf,Mixed,300,BI-RADS 0,106,23,0.6949685534591196
+dino,inf,Mixed,300,BI-RADS 2-3,297,46,0.6752549651100376
+dino,inf,Mixed,300,BI-RADS 4,436,86,0.7345405732166986
+dino,inf,Mixed,300,BI-RADS 5,245,37,0.7687810259238832
+dino,inf,Mixed,300,benign,573,90,0.6932971365781139
+dino,inf,Mixed,300,malignant,517,102,0.764326620396708
+dino,inf,Pretrain,5,density fatty (1-2),729,128,0.5504901120256059
+dino,inf,Pretrain,5,density dense (3-4),375,64,0.5735972222222222
+dino,inf,Pretrain,5,subtle (1-3),336,54,0.6186250734861846
+dino,inf,Pretrain,5,obvious (4-5),761,136,0.5361108963953519
+dino,inf,Pretrain,5,margin circumscribed,243,46,0.5245124351404544
+dino,inf,Pretrain,5,margin ill-defined,216,52,0.5659128679962012
+dino,inf,Pretrain,5,margin spiculated,260,44,0.5827214452214452
+dino,inf,Pretrain,5,margin obscured,167,25,0.6059081836327346
+dino,inf,Pretrain,5,shape oval/round,354,65,0.5539040996668115
+dino,inf,Pretrain,5,shape irregular,316,69,0.5344279337124687
+dino,inf,Pretrain,5,shape lobulated,255,35,0.6100840336134454
+dino,inf,Pretrain,5,BI-RADS 0,106,23,0.5831282471971561
+dino,inf,Pretrain,5,BI-RADS 2-3,297,46,0.520982774605963
+dino,inf,Pretrain,5,BI-RADS 4,436,86,0.5875737856482469
+dino,inf,Pretrain,5,BI-RADS 5,245,37,0.516786173929031
+dino,inf,Pretrain,5,benign,573,90,0.5603193070906859
+dino,inf,Pretrain,5,malignant,517,102,0.5791456492332587
+dino,inf,Pretrain,15,density fatty (1-2),729,128,0.588791723822588
+dino,inf,Pretrain,15,density dense (3-4),375,64,0.5600694444444444
+dino,inf,Pretrain,15,subtle (1-3),336,54,0.6497097295708406
+dino,inf,Pretrain,15,obvious (4-5),761,136,0.5511646182783232
+dino,inf,Pretrain,15,margin circumscribed,243,46,0.6232480467585138
+dino,inf,Pretrain,15,margin ill-defined,216,52,0.6305496201329535
+dino,inf,Pretrain,15,margin spiculated,260,44,0.536013986013986
+dino,inf,Pretrain,15,margin obscured,167,25,0.6035928143712574
+dino,inf,Pretrain,15,shape oval/round,354,65,0.5688686078516586
+dino,inf,Pretrain,15,shape irregular,316,69,0.5436617134470739
+dino,inf,Pretrain,15,shape lobulated,255,35,0.5999253034547153
+dino,inf,Pretrain,15,BI-RADS 0,106,23,0.567131528575335
+dino,inf,Pretrain,15,BI-RADS 2-3,297,46,0.5848826428536573
+dino,inf,Pretrain,15,BI-RADS 4,436,86,0.6242710333546689
+dino,inf,Pretrain,15,BI-RADS 5,245,37,0.536201507630079
+dino,inf,Pretrain,15,benign,573,90,0.6067998190162239
+dino,inf,Pretrain,15,malignant,517,102,0.5836399034146217
+dino,inf,Pretrain,50,density fatty (1-2),729,128,0.6656985882487426
+dino,inf,Pretrain,50,density dense (3-4),375,64,0.6618611111111111
+dino,inf,Pretrain,50,subtle (1-3),336,54,0.7443966784244562
+dino,inf,Pretrain,50,obvious (4-5),761,136,0.6296217567184561
+dino,inf,Pretrain,50,margin circumscribed,243,46,0.6512792986222938
+dino,inf,Pretrain,50,margin ill-defined,216,52,0.6820987654320986
+dino,inf,Pretrain,50,margin spiculated,260,44,0.6606643356643356
+dino,inf,Pretrain,50,margin obscured,167,25,0.6954091816367266
+dino,inf,Pretrain,50,shape oval/round,354,65,0.6541069100391135
+dino,inf,Pretrain,50,shape irregular,316,69,0.63231517152816
+dino,inf,Pretrain,50,shape lobulated,255,35,0.6600560224089637
+dino,inf,Pretrain,50,BI-RADS 0,106,23,0.6822532130161334
+dino,inf,Pretrain,50,BI-RADS 2-3,297,46,0.632313472893183
+dino,inf,Pretrain,50,BI-RADS 4,436,86,0.712093734442785
+dino,inf,Pretrain,50,BI-RADS 5,245,37,0.6006251149108291
+dino,inf,Pretrain,50,benign,573,90,0.6727813328162369
+dino,inf,Pretrain,50,malignant,517,102,0.6646060100377998
+dino,inf,Pretrain,100,density fatty (1-2),729,128,0.6922189357567444
+dino,inf,Pretrain,100,density dense (3-4),375,64,0.7122638888888888
+dino,inf,Pretrain,100,subtle (1-3),336,54,0.7119892710170488
+dino,inf,Pretrain,100,obvious (4-5),761,136,0.69042281827317
+dino,inf,Pretrain,100,margin circumscribed,243,46,0.672928967614958
+dino,inf,Pretrain,100,margin ill-defined,216,52,0.7075914055080722
+dino,inf,Pretrain,100,margin spiculated,260,44,0.7364219114219114
+dino,inf,Pretrain,100,margin obscured,167,25,0.66938123752495
+dino,inf,Pretrain,100,shape oval/round,354,65,0.7297696653628858
+dino,inf,Pretrain,100,shape irregular,316,69,0.7051764202287042
+dino,inf,Pretrain,100,shape lobulated,255,35,0.6574416433239963
+dino,inf,Pretrain,100,BI-RADS 0,106,23,0.7001640689089418
+dino,inf,Pretrain,100,BI-RADS 2-3,297,46,0.6611281901136974
+dino,inf,Pretrain,100,BI-RADS 4,436,86,0.7289044164710902
+dino,inf,Pretrain,100,BI-RADS 5,245,37,0.7121529692958264
+dino,inf,Pretrain,100,benign,573,90,0.7052937754508434
+dino,inf,Pretrain,100,malignant,517,102,0.7661344357214195
+dino,inf,Pretrain,200,density fatty (1-2),729,128,0.759609339277549
+dino,inf,Pretrain,200,density dense (3-4),375,64,0.7468888888888889
+dino,inf,Pretrain,200,subtle (1-3),336,54,0.7835831863609641
+dino,inf,Pretrain,200,obvious (4-5),761,136,0.7401445466491459
+dino,inf,Pretrain,200,margin circumscribed,243,46,0.7589312339714915
+dino,inf,Pretrain,200,margin ill-defined,216,52,0.8115503323836656
+dino,inf,Pretrain,200,margin spiculated,260,44,0.7301282051282051
+dino,inf,Pretrain,200,margin obscured,167,25,0.722874251497006
+dino,inf,Pretrain,200,shape oval/round,354,65,0.7560191221208171
+dino,inf,Pretrain,200,shape irregular,316,69,0.7553048370329604
+dino,inf,Pretrain,200,shape lobulated,255,35,0.7532773109243697
+dino,inf,Pretrain,200,BI-RADS 0,106,23,0.7753623188405797
+dino,inf,Pretrain,200,BI-RADS 2-3,297,46,0.7143658810325477
+dino,inf,Pretrain,200,BI-RADS 4,436,86,0.7825990327857193
+dino,inf,Pretrain,200,BI-RADS 5,245,37,0.7550652693509837
+dino,inf,Pretrain,200,benign,573,90,0.7179561760713593
+dino,inf,Pretrain,200,malignant,517,102,0.7911404407023932
+dino,inf,Pretrain,300,density fatty (1-2),729,128,0.7708583390489254
+dino,inf,Pretrain,300,density dense (3-4),375,64,0.743875
+dino,inf,Pretrain,300,subtle (1-3),336,54,0.7953409758965315
+dino,inf,Pretrain,300,obvious (4-5),761,136,0.745052948906238
+dino,inf,Pretrain,300,margin circumscribed,243,46,0.778642571718256
+dino,inf,Pretrain,300,margin ill-defined,216,52,0.8369242640075973
+dino,inf,Pretrain,300,margin spiculated,260,44,0.7077797202797202
+dino,inf,Pretrain,300,margin obscured,167,25,0.7385229540918163
+dino,inf,Pretrain,300,shape oval/round,354,65,0.7519629146747789
+dino,inf,Pretrain,300,shape irregular,316,69,0.7755763468476733
+dino,inf,Pretrain,300,shape lobulated,255,35,0.7634733893557423
+dino,inf,Pretrain,300,BI-RADS 0,106,23,0.8061252392671588
+dino,inf,Pretrain,300,BI-RADS 2-3,297,46,0.736983360171766
+dino,inf,Pretrain,300,BI-RADS 4,436,86,0.7927512267975251
+dino,inf,Pretrain,300,BI-RADS 5,245,37,0.737598823313109
+dino,inf,Pretrain,300,benign,573,90,0.7184150992178915
+dino,inf,Pretrain,300,malignant,517,102,0.8003817903692747
+dino,6,Real,5,density fatty (1-2),729,128,0.5254593907178783
+dino,6,Real,5,density dense (3-4),375,64,0.5309861111111112
+dino,6,Real,5,subtle (1-3),336,54,0.5659171075837742
+dino,6,Real,5,obvious (4-5),761,136,0.5117460256112958
+dino,6,Real,5,margin circumscribed,243,46,0.5172362378481541
+dino,6,Real,5,margin ill-defined,216,52,0.5300629154795821
+dino,6,Real,5,margin spiculated,260,44,0.5094988344988345
+dino,6,Real,5,margin obscured,167,25,0.5227944111776447
+dino,6,Real,5,shape oval/round,354,65,0.4755178907721281
+dino,6,Real,5,shape irregular,316,69,0.5889133492325568
+dino,6,Real,5,shape lobulated,255,35,0.5266479925303454
+dino,6,Real,5,BI-RADS 0,106,23,0.5162701668033908
+dino,6,Real,5,BI-RADS 2-3,297,46,0.5443322109988776
+dino,6,Real,5,BI-RADS 4,436,86,0.5343681103762179
+dino,6,Real,5,BI-RADS 5,245,37,0.496378010663725
+dino,6,Real,5,benign,573,90,0.5051838924439274
+dino,6,Real,5,malignant,517,102,0.5438490031731584
+dino,6,Real,15,density fatty (1-2),729,128,0.5553662265660723
+dino,6,Real,15,density dense (3-4),375,64,0.5445277777777778
+dino,6,Real,15,subtle (1-3),336,54,0.6098618459729571
+dino,6,Real,15,obvious (4-5),761,136,0.530709721470717
+dino,6,Real,15,margin circumscribed,243,46,0.5456551559611141
+dino,6,Real,15,margin ill-defined,216,52,0.5716999050332383
+dino,6,Real,15,margin spiculated,260,44,0.49472610722610727
+dino,6,Real,15,margin obscured,167,25,0.5837924151696607
+dino,6,Real,15,shape oval/round,354,65,0.4573084166304506
+dino,6,Real,15,shape irregular,316,69,0.6148871766648321
+dino,6,Real,15,shape lobulated,255,35,0.5773669467787115
+dino,6,Real,15,BI-RADS 0,106,23,0.4915231063713426
+dino,6,Real,15,BI-RADS 2-3,297,46,0.5916898453130337
+dino,6,Real,15,BI-RADS 4,436,86,0.5797951781523363
+dino,6,Real,15,BI-RADS 5,245,37,0.4766685052399338
+dino,6,Real,15,benign,573,90,0.5203283562794907
+dino,6,Real,15,malignant,517,102,0.5559348175117887
+dino,6,Real,50,density fatty (1-2),729,128,0.5286458333333334
+dino,6,Real,50,density dense (3-4),375,64,0.56375
+dino,6,Real,50,subtle (1-3),336,54,0.6128012933568489
+dino,6,Real,50,obvious (4-5),761,136,0.5162711602380768
+dino,6,Real,50,margin circumscribed,243,46,0.47778374187391903
+dino,6,Real,50,margin ill-defined,216,52,0.542022792022792
+dino,6,Real,50,margin spiculated,260,44,0.5445221445221445
+dino,6,Real,50,margin obscured,167,25,0.5857884231536926
+dino,6,Real,50,shape oval/round,354,65,0.44851513834564677
+dino,6,Real,50,shape irregular,316,69,0.5832874701889561
+dino,6,Real,50,shape lobulated,255,35,0.5839028944911299
+dino,6,Real,50,BI-RADS 0,106,23,0.45734208367514356
+dino,6,Real,50,BI-RADS 2-3,297,46,0.5678524374176548
+dino,6,Real,50,BI-RADS 4,436,86,0.577119337173743
+dino,6,Real,50,BI-RADS 5,245,37,0.43379297665011946
+dino,6,Real,50,benign,573,90,0.5062374765690647
+dino,6,Real,50,malignant,517,102,0.5549360943603747
+dino,6,Real,100,density fatty (1-2),729,128,0.534122085048011
+dino,6,Real,100,density dense (3-4),375,64,0.5277222222222222
+dino,6,Real,100,subtle (1-3),336,54,0.6336346266901823
+dino,6,Real,100,obvious (4-5),761,136,0.4944635541470202
+dino,6,Real,100,margin circumscribed,243,46,0.430548100435379
+dino,6,Real,100,margin ill-defined,216,52,0.5559710351377019
+dino,6,Real,100,margin spiculated,260,44,0.5527389277389277
+dino,6,Real,100,margin obscured,167,25,0.5326946107784432
+dino,6,Real,100,shape oval/round,354,65,0.42653918586121975
+dino,6,Real,100,shape irregular,316,69,0.5791139240506329
+dino,6,Real,100,shape lobulated,255,35,0.5793464052287581
+dino,6,Real,100,BI-RADS 0,106,23,0.5097074104457205
+dino,6,Real,100,BI-RADS 2-3,297,46,0.4950958864002342
+dino,6,Real,100,BI-RADS 4,436,86,0.5927121115141171
+dino,6,Real,100,BI-RADS 5,245,37,0.4347122632836919
+dino,6,Real,100,benign,573,90,0.4838407342770345
+dino,6,Real,100,malignant,517,102,0.5615415734314357
+dino,6,Real,200,density fatty (1-2),729,128,0.5309963705989941
+dino,6,Real,200,density dense (3-4),375,64,0.5043194444444444
+dino,6,Real,200,subtle (1-3),336,54,0.5898184891240447
+dino,6,Real,200,obvious (4-5),761,136,0.49217361057432174
+dino,6,Real,200,margin circumscribed,243,46,0.5141647283354208
+dino,6,Real,200,margin ill-defined,216,52,0.5208333333333334
+dino,6,Real,200,margin spiculated,260,44,0.5218822843822845
+dino,6,Real,200,margin obscured,167,25,0.505309381237525
+dino,6,Real,200,shape oval/round,354,65,0.4687672026655078
+dino,6,Real,200,shape irregular,316,69,0.5125970769889316
+dino,6,Real,200,shape lobulated,255,35,0.5845751633986928
+dino,6,Real,200,BI-RADS 0,106,23,0.5988515176374077
+dino,6,Real,200,BI-RADS 2-3,297,46,0.4781632752647245
+dino,6,Real,200,BI-RADS 4,436,86,0.5620510632245218
+dino,6,Real,200,BI-RADS 5,245,37,0.4340871483728626
+dino,6,Real,200,benign,573,90,0.5187835304763752
+dino,6,Real,200,malignant,517,102,0.5196963375937094
+dino,6,Real,300,density fatty (1-2),729,128,0.5585169467306813
+dino,6,Real,300,density dense (3-4),375,64,0.5244722222222221
+dino,6,Real,300,subtle (1-3),336,54,0.6156305114638448
+dino,6,Real,300,obvious (4-5),761,136,0.5197334518564324
+dino,6,Real,300,margin circumscribed,243,46,0.5509333810461025
+dino,6,Real,300,margin ill-defined,216,52,0.528786799620133
+dino,6,Real,300,margin spiculated,260,44,0.5363053613053613
+dino,6,Real,300,margin obscured,167,25,0.5825149700598802
+dino,6,Real,300,shape oval/round,354,65,0.5031580472258438
+dino,6,Real,300,shape irregular,316,69,0.5154100165107319
+dino,6,Real,300,shape lobulated,255,35,0.6073949579831933
+dino,6,Real,300,BI-RADS 0,106,23,0.55701394585726
+dino,6,Real,300,BI-RADS 2-3,297,46,0.5208119845801006
+dino,6,Real,300,BI-RADS 4,436,86,0.5956101984211649
+dino,6,Real,300,BI-RADS 5,245,37,0.47369001654715936
+dino,6,Real,300,benign,573,90,0.5568159782819468
+dino,6,Real,300,malignant,517,102,0.5263334218277897
+dino,6,Mixed,5,density fatty (1-2),729,128,0.5344435871056241
+dino,6,Mixed,5,density dense (3-4),375,64,0.5343749999999999
+dino,6,Mixed,5,subtle (1-3),336,54,0.5772707231040565
+dino,6,Mixed,5,obvious (4-5),761,136,0.5187768931488496
+dino,6,Mixed,5,margin circumscribed,243,46,0.5631597781356236
+dino,6,Mixed,5,margin ill-defined,216,52,0.5526768755935422
+dino,6,Mixed,5,margin spiculated,260,44,0.5203962703962705
+dino,6,Mixed,5,margin obscured,167,25,0.49197604790419164
+dino,6,Mixed,5,shape oval/round,354,65,0.4896566710126032
+dino,6,Mixed,5,shape irregular,316,69,0.5907172995780591
+dino,6,Mixed,5,shape lobulated,255,35,0.5330345471521941
+dino,6,Mixed,5,BI-RADS 0,106,23,0.49248017500683616
+dino,6,Mixed,5,BI-RADS 2-3,297,46,0.5625091494656712
+dino,6,Mixed,5,BI-RADS 4,436,86,0.5578906194438518
+dino,6,Mixed,5,BI-RADS 5,245,37,0.4553778268063982
+dino,6,Mixed,5,benign,573,90,0.5359317432615861
+dino,6,Mixed,5,malignant,517,102,0.5586465404988559
+dino,6,Mixed,15,density fatty (1-2),729,128,0.5387517146776406
+dino,6,Mixed,15,density dense (3-4),375,64,0.5206666666666666
+dino,6,Mixed,15,subtle (1-3),336,54,0.5880364491475603
+dino,6,Mixed,15,obvious (4-5),761,136,0.5131953569864213
+dino,6,Mixed,15,margin circumscribed,243,46,0.5066797876781773
+dino,6,Mixed,15,margin ill-defined,216,52,0.5352860873694207
+dino,6,Mixed,15,margin spiculated,260,44,0.5240093240093241
+dino,6,Mixed,15,margin obscured,167,25,0.5747704590818363
+dino,6,Mixed,15,shape oval/round,354,65,0.46744893524554537
+dino,6,Mixed,15,shape irregular,316,69,0.5485232067510548
+dino,6,Mixed,15,shape lobulated,255,35,0.5792717086834734
+dino,6,Mixed,15,BI-RADS 0,106,23,0.5184577522559475
+dino,6,Mixed,15,BI-RADS 2-3,297,46,0.5058312594544478
+dino,6,Mixed,15,BI-RADS 4,436,86,0.5820976459711258
+dino,6,Mixed,15,BI-RADS 5,245,37,0.47078507078507076
+dino,6,Mixed,15,benign,573,90,0.49341994699760844
+dino,6,Mixed,15,malignant,517,102,0.5447781949659296
+dino,6,Mixed,50,density fatty (1-2),729,128,0.5128707990397805
+dino,6,Mixed,50,density dense (3-4),375,64,0.5622638888888889
+dino,6,Mixed,50,subtle (1-3),336,54,0.5791262492651382
+dino,6,Mixed,50,obvious (4-5),761,136,0.5110084769781763
+dino,6,Mixed,50,margin circumscribed,243,46,0.5276734060953062
+dino,6,Mixed,50,margin ill-defined,216,52,0.5566239316239315
+dino,6,Mixed,50,margin spiculated,260,44,0.5429778554778555
+dino,6,Mixed,50,margin obscured,167,25,0.5009181636726546
+dino,6,Mixed,50,shape oval/round,354,65,0.5014631319716066
+dino,6,Mixed,50,shape irregular,316,69,0.5278695040665321
+dino,6,Mixed,50,shape lobulated,255,35,0.5562651727357609
+dino,6,Mixed,50,BI-RADS 0,106,23,0.5560568772217664
+dino,6,Mixed,50,BI-RADS 2-3,297,46,0.4754550334260479
+dino,6,Mixed,50,BI-RADS 4,436,86,0.5815375862314202
+dino,6,Mixed,50,BI-RADS 5,245,37,0.4647913219341791
+dino,6,Mixed,50,benign,573,90,0.5196238122939695
+dino,6,Mixed,50,malignant,517,102,0.5409413281753707
+dino,6,Mixed,100,density fatty (1-2),729,128,0.5071730681298582
+dino,6,Mixed,100,density dense (3-4),375,64,0.5485000000000001
+dino,6,Mixed,100,subtle (1-3),336,54,0.5205577601410935
+dino,6,Mixed,100,obvious (4-5),761,136,0.5182551338538044
+dino,6,Mixed,100,margin circumscribed,243,46,0.463768115942029
+dino,6,Mixed,100,margin ill-defined,216,52,0.49415360873694203
+dino,6,Mixed,100,margin spiculated,260,44,0.5853729603729604
+dino,6,Mixed,100,margin obscured,167,25,0.5819560878243513
+dino,6,Mixed,100,shape oval/round,354,65,0.5367086773866435
+dino,6,Mixed,100,shape irregular,316,69,0.5048003424448114
+dino,6,Mixed,100,shape lobulated,255,35,0.5144724556489263
+dino,6,Mixed,100,BI-RADS 0,106,23,0.6166256494394312
+dino,6,Mixed,100,BI-RADS 2-3,297,46,0.4670375250085395
+dino,6,Mixed,100,BI-RADS 4,436,86,0.5317456084204538
+dino,6,Mixed,100,BI-RADS 5,245,37,0.5143592572164001
+dino,6,Mixed,100,benign,573,90,0.5146596858638742
+dino,6,Mixed,100,malignant,517,102,0.5329768270944741
+dino,6,Mixed,200,density fatty (1-2),729,128,0.5200795896204846
+dino,6,Mixed,200,density dense (3-4),375,64,0.5605555555555556
+dino,6,Mixed,200,subtle (1-3),336,54,0.5843253968253969
+dino,6,Mixed,200,obvious (4-5),761,136,0.5130472031125196
+dino,6,Mixed,200,margin circumscribed,243,46,0.45237669231228006
+dino,6,Mixed,200,margin ill-defined,216,52,0.5573955365622032
+dino,6,Mixed,200,margin spiculated,260,44,0.5821969696969697
+dino,6,Mixed,200,margin obscured,167,25,0.5560079840319362
+dino,6,Mixed,200,shape oval/round,354,65,0.5180790960451976
+dino,6,Mixed,200,shape irregular,316,69,0.5583226319329787
+dino,6,Mixed,200,shape lobulated,255,35,0.5198506069094304
+dino,6,Mixed,200,BI-RADS 0,106,23,0.6177194421657096
+dino,6,Mixed,200,BI-RADS 2-3,297,46,0.4756746206021569
+dino,6,Mixed,200,BI-RADS 4,436,86,0.548031790057606
+dino,6,Mixed,200,BI-RADS 5,245,37,0.5176319176319176
+dino,6,Mixed,200,benign,573,90,0.5075431452394804
+dino,6,Mixed,200,malignant,517,102,0.5550877991428679
+dino,6,Mixed,300,density fatty (1-2),729,128,0.5340470679012346
+dino,6,Mixed,300,density dense (3-4),375,64,0.5754444444444444
+dino,6,Mixed,300,subtle (1-3),336,54,0.5925925925925927
+dino,6,Mixed,300,obvious (4-5),761,136,0.53178222668831
+dino,6,Mixed,300,margin circumscribed,243,46,0.506023737102642
+dino,6,Mixed,300,margin ill-defined,216,52,0.5668922127255461
+dino,6,Mixed,300,margin spiculated,260,44,0.5874125874125874
+dino,6,Mixed,300,margin obscured,167,25,0.5523353293413173
+dino,6,Mixed,300,shape oval/round,354,65,0.5460089816022019
+dino,6,Mixed,300,shape irregular,316,69,0.5577111233412829
+dino,6,Mixed,300,shape lobulated,255,35,0.5319887955182073
+dino,6,Mixed,300,BI-RADS 0,106,23,0.5851791085589281
+dino,6,Mixed,300,BI-RADS 2-3,297,46,0.5219099204606451
+dino,6,Mixed,300,BI-RADS 4,436,86,0.5710386885712254
+dino,6,Mixed,300,BI-RADS 5,245,37,0.5086964515535943
+dino,6,Mixed,300,benign,573,90,0.5389696852175038
+dino,6,Mixed,300,malignant,517,102,0.554089075991454
+dino,6,Pretrain,5,density fatty (1-2),729,128,0.508852023319616
+dino,6,Pretrain,5,density dense (3-4),375,64,0.5318472222222222
+dino,6,Pretrain,5,subtle (1-3),336,54,0.5629041740152851
+dino,6,Pretrain,5,obvious (4-5),761,136,0.49872780912627857
+dino,6,Pretrain,5,margin circumscribed,243,46,0.4913222401145107
+dino,6,Pretrain,5,margin ill-defined,216,52,0.5270655270655271
+dino,6,Pretrain,5,margin spiculated,260,44,0.5200174825174825
+dino,6,Pretrain,5,margin obscured,167,25,0.5140918163672654
+dino,6,Pretrain,5,shape oval/round,354,65,0.4736636245110821
+dino,6,Pretrain,5,shape irregular,316,69,0.537668929248456
+dino,6,Pretrain,5,shape lobulated,255,35,0.5350887021475257
+dino,6,Pretrain,5,BI-RADS 0,106,23,0.5009570686354935
+dino,6,Pretrain,5,BI-RADS 2-3,297,46,0.5170302054360025
+dino,6,Pretrain,5,BI-RADS 4,436,86,0.5482006969632316
+dino,6,Pretrain,5,BI-RADS 5,245,37,0.4368082368082368
+dino,6,Pretrain,5,benign,573,90,0.5123262878934781
+dino,6,Pretrain,5,malignant,517,102,0.5155370981403522
+dino,6,Pretrain,15,density fatty (1-2),729,128,0.5384730795610425
+dino,6,Pretrain,15,density dense (3-4),375,64,0.5579027777777777
+dino,6,Pretrain,15,subtle (1-3),336,54,0.6387051734273956
+dino,6,Pretrain,15,obvious (4-5),761,136,0.5110503465512355
+dino,6,Pretrain,15,margin circumscribed,243,46,0.5377825490546908
+dino,6,Pretrain,15,margin ill-defined,216,52,0.5670702754036087
+dino,6,Pretrain,15,margin spiculated,260,44,0.5090909090909091
+dino,6,Pretrain,15,margin obscured,167,25,0.5659081836327345
+dino,6,Pretrain,15,shape oval/round,354,65,0.4681153121831088
+dino,6,Pretrain,15,shape irregular,316,69,0.5789457591879166
+dino,6,Pretrain,15,shape lobulated,255,35,0.5763585434173669
+dino,6,Pretrain,15,BI-RADS 0,106,23,0.5324036095159967
+dino,6,Pretrain,15,BI-RADS 2-3,297,46,0.5536524666959449
+dino,6,Pretrain,15,BI-RADS 4,436,86,0.5944100704075103
+dino,6,Pretrain,15,BI-RADS 5,245,37,0.4174296745725317
+dino,6,Pretrain,15,benign,573,90,0.5336371275289251
+dino,6,Pretrain,15,malignant,517,102,0.5375658967648955
+dino,6,Pretrain,50,density fatty (1-2),729,128,0.5414416152263374
+dino,6,Pretrain,50,density dense (3-4),375,64,0.5543611111111112
+dino,6,Pretrain,50,subtle (1-3),336,54,0.6456128747795414
+dino,6,Pretrain,50,obvious (4-5),761,136,0.5112757980984772
+dino,6,Pretrain,50,margin circumscribed,243,46,0.5259736386950559
+dino,6,Pretrain,50,margin ill-defined,216,52,0.5874287749287749
+dino,6,Pretrain,50,margin spiculated,260,44,0.5192016317016317
+dino,6,Pretrain,50,margin obscured,167,25,0.575568862275449
+dino,6,Pretrain,50,shape oval/round,354,65,0.48177603940315805
+dino,6,Pretrain,50,shape irregular,316,69,0.582232617868281
+dino,6,Pretrain,50,shape lobulated,255,35,0.5681045751633986
+dino,6,Pretrain,50,BI-RADS 0,106,23,0.6152584085315832
+dino,6,Pretrain,50,BI-RADS 2-3,297,46,0.5635826867710926
+dino,6,Pretrain,50,BI-RADS 4,436,86,0.5773593627764739
+dino,6,Pretrain,50,BI-RADS 5,245,37,0.43618312189740766
+dino,6,Pretrain,50,benign,573,90,0.5358671061986944
+dino,6,Pretrain,50,malignant,517,102,0.5473066080074841
+dino,6,Pretrain,100,density fatty (1-2),729,128,0.543549239826246
+dino,6,Pretrain,100,density dense (3-4),375,64,0.5370694444444445
+dino,6,Pretrain,100,subtle (1-3),336,54,0.6310258671369783
+dino,6,Pretrain,100,obvious (4-5),761,136,0.5075944964056581
+dino,6,Pretrain,100,margin circumscribed,243,46,0.5247808194668098
+dino,6,Pretrain,100,margin ill-defined,216,52,0.5839268755935422
+dino,6,Pretrain,100,margin spiculated,260,44,0.5379079254079254
+dino,6,Pretrain,100,margin obscured,167,25,0.5328542914171658
+dino,6,Pretrain,100,shape oval/round,354,65,0.4813124728378966
+dino,6,Pretrain,100,shape irregular,316,69,0.5712866140769277
+dino,6,Pretrain,100,shape lobulated,255,35,0.5733333333333334
+dino,6,Pretrain,100,BI-RADS 0,106,23,0.6447908121410992
+dino,6,Pretrain,100,BI-RADS 2-3,297,46,0.530839798955741
+dino,6,Pretrain,100,BI-RADS 4,436,86,0.5665582106535808
+dino,6,Pretrain,100,BI-RADS 5,245,37,0.46582092296378014
+dino,6,Pretrain,100,benign,573,90,0.5131665697110722
+dino,6,Pretrain,100,malignant,517,102,0.5574012970758903
+dino,6,Pretrain,200,density fatty (1-2),729,128,0.550697302240512
+dino,6,Pretrain,200,density dense (3-4),375,64,0.5393333333333333
+dino,6,Pretrain,200,subtle (1-3),336,54,0.6326609347442681
+dino,6,Pretrain,200,obvious (4-5),761,136,0.5143065110406844
+dino,6,Pretrain,200,margin circumscribed,243,46,0.5236476411999761
+dino,6,Pretrain,200,margin ill-defined,216,52,0.5869242640075973
+dino,6,Pretrain,200,margin spiculated,260,44,0.5627039627039626
+dino,6,Pretrain,200,margin obscured,167,25,0.5441117764471057
+dino,6,Pretrain,200,shape oval/round,354,65,0.524931189337969
+dino,6,Pretrain,200,shape irregular,316,69,0.5577569864856601
+dino,6,Pretrain,200,shape lobulated,255,35,0.5514472455648926
+dino,6,Pretrain,200,BI-RADS 0,106,23,0.6365873666940115
+dino,6,Pretrain,200,BI-RADS 2-3,297,46,0.5202752159273899
+dino,6,Pretrain,200,BI-RADS 4,436,86,0.5750302254462699
+dino,6,Pretrain,200,BI-RADS 5,245,37,0.47894833609119325
+dino,6,Pretrain,200,benign,573,90,0.5314523948031802
+dino,6,Pretrain,200,malignant,517,102,0.5598348946283864
+dino,6,Pretrain,300,density fatty (1-2),729,128,0.5594385859625056
+dino,6,Pretrain,300,density dense (3-4),375,64,0.5264722222222223
+dino,6,Pretrain,300,subtle (1-3),336,54,0.6324404761904763
+dino,6,Pretrain,300,obvious (4-5),761,136,0.5169410734070238
+dino,6,Pretrain,300,margin circumscribed,243,46,0.5278523289795432
+dino,6,Pretrain,300,margin ill-defined,216,52,0.6107253086419754
+dino,6,Pretrain,300,margin spiculated,260,44,0.5401806526806526
+dino,6,Pretrain,300,margin obscured,167,25,0.5549700598802395
+dino,6,Pretrain,300,shape oval/round,354,65,0.511516731855715
+dino,6,Pretrain,300,shape irregular,316,69,0.5672812328013209
+dino,6,Pretrain,300,shape lobulated,255,35,0.5473015873015873
+dino,6,Pretrain,300,BI-RADS 0,106,23,0.6182663385288487
+dino,6,Pretrain,300,BI-RADS 2-3,297,46,0.5182501341921631
+dino,6,Pretrain,300,BI-RADS 4,436,86,0.5744434961951498
+dino,6,Pretrain,300,BI-RADS 5,245,37,0.5234785806214378
+dino,6,Pretrain,300,benign,573,90,0.5241354792838213
+dino,6,Pretrain,300,malignant,517,102,0.5600371676717109
+dino,1,Real,5,density fatty (1-2),729,128,0.5235053726566072
+dino,1,Real,5,density dense (3-4),375,64,0.5123611111111112
+dino,1,Real,5,subtle (1-3),336,54,0.5452307466196356
+dino,1,Real,5,obvious (4-5),761,136,0.5091790987091288
+dino,1,Real,5,margin circumscribed,243,46,0.5234985387964454
+dino,1,Real,5,margin ill-defined,216,52,0.530389363722697
+dino,1,Real,5,margin spiculated,260,44,0.5074592074592074
+dino,1,Real,5,margin obscured,167,25,0.5121756487025948
+dino,1,Real,5,shape oval/round,354,65,0.4959727654642909
+dino,1,Real,5,shape irregular,316,69,0.5646211704274445
+dino,1,Real,5,shape lobulated,255,35,0.5056209150326797
+dino,1,Real,5,BI-RADS 0,106,23,0.5520918785890073
+dino,1,Real,5,BI-RADS 2-3,297,46,0.5140291806958474
+dino,1,Real,5,BI-RADS 4,436,86,0.5221356944740773
+dino,1,Real,5,BI-RADS 5,245,37,0.5103143960286817
+dino,1,Real,5,benign,573,90,0.504964126430095
+dino,1,Real,5,malignant,517,102,0.527654517642002
+dino,1,Real,15,density fatty (1-2),729,128,0.5268739997713763
+dino,1,Real,15,density dense (3-4),375,64,0.525875
+dino,1,Real,15,subtle (1-3),336,54,0.5624081422692534
+dino,1,Real,15,obvious (4-5),761,136,0.5126639354822086
+dino,1,Real,15,margin circumscribed,243,46,0.5275541241724816
+dino,1,Real,15,margin ill-defined,216,52,0.5335648148148149
+dino,1,Real,15,margin spiculated,260,44,0.5067307692307693
+dino,1,Real,15,margin obscured,167,25,0.5136127744510978
+dino,1,Real,15,shape oval/round,354,65,0.48574532811820953
+dino,1,Real,15,shape irregular,316,69,0.5735950590105791
+dino,1,Real,15,shape lobulated,255,35,0.5212324929971989
+dino,1,Real,15,BI-RADS 0,106,23,0.5326770576975663
+dino,1,Real,15,BI-RADS 2-3,297,46,0.5346703752500854
+dino,1,Real,15,BI-RADS 4,436,86,0.5339147286821705
+dino,1,Real,15,BI-RADS 5,245,37,0.5020775877918736
+dino,1,Real,15,benign,573,90,0.5123327515997673
+dino,1,Real,15,malignant,517,102,0.5373256975259478
+dino,1,Real,50,density fatty (1-2),729,128,0.5534907978966621
+dino,1,Real,50,density dense (3-4),375,64,0.5235972222222222
+dino,1,Real,50,subtle (1-3),336,54,0.5999779541446207
+dino,1,Real,50,obvious (4-5),761,136,0.5227673855350288
+dino,1,Real,50,margin circumscribed,243,46,0.5286574819586092
+dino,1,Real,50,margin ill-defined,216,52,0.5644586894586894
+dino,1,Real,50,margin spiculated,260,44,0.47508741258741255
+dino,1,Real,50,margin obscured,167,25,0.5878642714570858
+dino,1,Real,50,shape oval/round,354,65,0.4510937273649138
+dino,1,Real,50,shape irregular,316,69,0.6098269430685501
+dino,1,Real,50,shape lobulated,255,35,0.566125116713352
+dino,1,Real,50,BI-RADS 0,106,23,0.49316379546076017
+dino,1,Real,50,BI-RADS 2-3,297,46,0.5728541453179136
+dino,1,Real,50,BI-RADS 4,436,86,0.5780349903989759
+dino,1,Real,50,BI-RADS 5,245,37,0.4806030520316235
+dino,1,Real,50,benign,573,90,0.5185702281688319
+dino,1,Real,50,malignant,517,102,0.5409982174688057
+dino,1,Real,100,density fatty (1-2),729,128,0.5543195587562871
+dino,1,Real,100,density dense (3-4),375,64,0.5226527777777777
+dino,1,Real,100,subtle (1-3),336,54,0.6043320105820107
+dino,1,Real,100,obvious (4-5),761,136,0.5211409136584989
+dino,1,Real,100,margin circumscribed,243,46,0.5392437526092921
+dino,1,Real,100,margin ill-defined,216,52,0.5766263057929725
+dino,1,Real,100,margin spiculated,260,44,0.46719114219114216
+dino,1,Real,100,margin obscured,167,25,0.5907385229540918
+dino,1,Real,100,shape oval/round,354,65,0.44553092858177606
+dino,1,Real,100,shape irregular,316,69,0.6047055586130985
+dino,1,Real,100,shape lobulated,255,35,0.5815499533146592
+dino,1,Real,100,BI-RADS 0,106,23,0.46363139185124425
+dino,1,Real,100,BI-RADS 2-3,297,46,0.5851022300297664
+dino,1,Real,100,BI-RADS 4,436,86,0.5800352037550671
+dino,1,Real,100,BI-RADS 5,245,37,0.4657473800330944
+dino,1,Real,100,benign,573,90,0.5154224032059983
+dino,1,Real,100,malignant,517,102,0.5453154827372599
+dino,1,Real,200,density fatty (1-2),729,128,0.5174539894833105
+dino,1,Real,200,density dense (3-4),375,64,0.5594583333333333
+dino,1,Real,200,subtle (1-3),336,54,0.595844356261023
+dino,1,Real,200,obvious (4-5),761,136,0.5092982659555281
+dino,1,Real,200,margin circumscribed,243,46,0.47125305659927236
+dino,1,Real,200,margin ill-defined,216,52,0.5356125356125356
+dino,1,Real,200,margin spiculated,260,44,0.5342948717948718
+dino,1,Real,200,margin obscured,167,25,0.5742115768463073
+dino,1,Real,200,shape oval/round,354,65,0.4342170070983631
+dino,1,Real,200,shape irregular,316,69,0.5786858680364458
+dino,1,Real,200,shape lobulated,255,35,0.5827077497665732
+dino,1,Real,200,BI-RADS 0,106,23,0.45652173913043476
+dino,1,Real,200,BI-RADS 2-3,297,46,0.5651441955789782
+dino,1,Real,200,BI-RADS 4,436,86,0.5677049996444065
+dino,1,Real,200,BI-RADS 5,245,37,0.42228350799779374
+dino,1,Real,200,benign,573,90,0.4999030444056622
+dino,1,Real,200,malignant,517,102,0.5456568184978697
+dino,1,Real,300,density fatty (1-2),729,128,0.5172860939643348
+dino,1,Real,300,density dense (3-4),375,64,0.5338055555555555
+dino,1,Real,300,subtle (1-3),336,54,0.5927579365079365
+dino,1,Real,300,obvious (4-5),761,136,0.4981609595217851
+dino,1,Real,300,margin circumscribed,243,46,0.42771515476829486
+dino,1,Real,300,margin ill-defined,216,52,0.5181920702754036
+dino,1,Real,300,margin spiculated,260,44,0.5460664335664336
+dino,1,Real,300,margin obscured,167,25,0.5715768463073853
+dino,1,Real,300,shape oval/round,354,65,0.4328552803129075
+dino,1,Real,300,shape irregular,316,69,0.5689628814284841
+dino,1,Real,300,shape lobulated,255,35,0.5617553688141923
+dino,1,Real,300,BI-RADS 0,106,23,0.4473612250478534
+dino,1,Real,300,BI-RADS 2-3,297,46,0.5293270872981019
+dino,1,Real,300,BI-RADS 4,436,86,0.5651802858971623
+dino,1,Real,300,BI-RADS 5,245,37,0.42107004964147826
+dino,1,Real,300,benign,573,90,0.47974920819597955
+dino,1,Real,300,malignant,517,102,0.5467693202361538
+dino,1,Mixed,5,density fatty (1-2),729,128,0.5261738397347965
+dino,1,Mixed,5,density dense (3-4),375,64,0.522625
+dino,1,Mixed,5,subtle (1-3),336,54,0.5524691358024691
+dino,1,Mixed,5,obvious (4-5),761,136,0.5171761871634332
+dino,1,Mixed,5,margin circumscribed,243,46,0.5799785292538916
+dino,1,Mixed,5,margin ill-defined,216,52,0.543951804368471
+dino,1,Mixed,5,margin spiculated,260,44,0.4995629370629371
+dino,1,Mixed,5,margin obscured,167,25,0.48199600798403197
+dino,1,Mixed,5,shape oval/round,354,65,0.499521946979574
+dino,1,Mixed,5,shape irregular,316,69,0.5691616217207852
+dino,1,Mixed,5,shape lobulated,255,35,0.5211577964519141
+dino,1,Mixed,5,BI-RADS 0,106,23,0.567815149029259
+dino,1,Mixed,5,BI-RADS 2-3,297,46,0.5272044112623823
+dino,1,Mixed,5,BI-RADS 4,436,86,0.5386352322025459
+dino,1,Mixed,5,BI-RADS 5,245,37,0.4722191579334436
+dino,1,Mixed,5,benign,573,90,0.5310451813069614
+dino,1,Mixed,5,malignant,517,102,0.5292474178581813
+dino,1,Mixed,15,density fatty (1-2),729,128,0.5291780978509374
+dino,1,Mixed,15,density dense (3-4),375,64,0.5337361111111111
+dino,1,Mixed,15,subtle (1-3),336,54,0.5660089653145209
+dino,1,Mixed,15,obvious (4-5),761,136,0.5188896189224704
+dino,1,Mixed,15,margin circumscribed,243,46,0.5465497703822986
+dino,1,Mixed,15,margin ill-defined,216,52,0.5475427350427351
+dino,1,Mixed,15,margin spiculated,260,44,0.5127913752913753
+dino,1,Mixed,15,margin obscured,167,25,0.49812375249500995
+dino,1,Mixed,15,shape oval/round,354,65,0.4838041431261771
+dino,1,Mixed,15,shape irregular,316,69,0.5892955421023666
+dino,1,Mixed,15,shape lobulated,255,35,0.5488702147525677
+dino,1,Mixed,15,BI-RADS 0,106,23,0.5195515449822259
+dino,1,Mixed,15,BI-RADS 2-3,297,46,0.5524325379397843
+dino,1,Mixed,15,BI-RADS 4,436,86,0.5468227722068132
+dino,1,Mixed,15,BI-RADS 5,245,37,0.48093399521970953
+dino,1,Mixed,15,benign,573,90,0.5228685928511408
+dino,1,Mixed,15,malignant,517,102,0.5625592596806616
+dino,1,Mixed,50,density fatty (1-2),729,128,0.5005572702331962
+dino,1,Mixed,50,density dense (3-4),375,64,0.5632777777777779
+dino,1,Mixed,50,subtle (1-3),336,54,0.586548353909465
+dino,1,Mixed,50,obvious (4-5),761,136,0.49609968823271755
+dino,1,Mixed,50,margin circumscribed,243,46,0.4828532235939644
+dino,1,Mixed,50,margin ill-defined,216,52,0.5344551282051282
+dino,1,Mixed,50,margin spiculated,260,44,0.5327214452214452
+dino,1,Mixed,50,margin obscured,167,25,0.5068263473053892
+dino,1,Mixed,50,shape oval/round,354,65,0.4501521077792264
+dino,1,Mixed,50,shape irregular,316,69,0.5588118388063353
+dino,1,Mixed,50,shape lobulated,255,35,0.5511858076563959
+dino,1,Mixed,50,BI-RADS 0,106,23,0.5760185944763467
+dino,1,Mixed,50,BI-RADS 2-3,297,46,0.4835553603669546
+dino,1,Mixed,50,BI-RADS 4,436,86,0.5704430694829671
+dino,1,Mixed,50,BI-RADS 5,245,37,0.4122816694245266
+dino,1,Mixed,50,benign,573,90,0.498784823217633
+dino,1,Mixed,50,malignant,517,102,0.5253220566111679
+dino,1,Mixed,100,density fatty (1-2),729,128,0.504765374942844
+dino,1,Mixed,100,density dense (3-4),375,64,0.5034166666666667
+dino,1,Mixed,100,subtle (1-3),336,54,0.5029394473838918
+dino,1,Mixed,100,obvious (4-5),761,136,0.5046314189276236
+dino,1,Mixed,100,margin circumscribed,243,46,0.4820778910956045
+dino,1,Mixed,100,margin ill-defined,216,52,0.4804427825261159
+dino,1,Mixed,100,margin spiculated,260,44,0.5086829836829837
+dino,1,Mixed,100,margin obscured,167,25,0.5782035928143713
+dino,1,Mixed,100,shape oval/round,354,65,0.5014486455164421
+dino,1,Mixed,100,shape irregular,316,69,0.48319880144316024
+dino,1,Mixed,100,shape lobulated,255,35,0.5379271708683473
+dino,1,Mixed,100,BI-RADS 0,106,23,0.6220946130708231
+dino,1,Mixed,100,BI-RADS 2-3,297,46,0.4405650709998536
+dino,1,Mixed,100,BI-RADS 4,436,86,0.5363149847094801
+dino,1,Mixed,100,BI-RADS 5,245,37,0.4528038242323957
+dino,1,Mixed,100,benign,573,90,0.4928446771378709
+dino,1,Mixed,100,malignant,517,102,0.5008659814667324
+dino,1,Mixed,200,density fatty (1-2),729,128,0.5001250285779607
+dino,1,Mixed,200,density dense (3-4),375,64,0.5157638888888889
+dino,1,Mixed,200,subtle (1-3),336,54,0.5182429453262787
+dino,1,Mixed,200,obvious (4-5),761,136,0.5019936358248951
+dino,1,Mixed,200,margin circumscribed,243,46,0.43600524840460436
+dino,1,Mixed,200,margin ill-defined,216,52,0.5178952991452991
+dino,1,Mixed,200,margin spiculated,260,44,0.5119463869463869
+dino,1,Mixed,200,margin obscured,167,25,0.5981636726546906
+dino,1,Mixed,200,shape oval/round,354,65,0.5216427640156454
+dino,1,Mixed,200,shape irregular,316,69,0.49756925334800955
+dino,1,Mixed,200,shape lobulated,255,35,0.5035667600373482
+dino,1,Mixed,200,BI-RADS 0,106,23,0.5334974022422752
+dino,1,Mixed,200,BI-RADS 2-3,297,46,0.44071146245059295
+dino,1,Mixed,200,BI-RADS 4,436,86,0.5347325936988835
+dino,1,Mixed,200,BI-RADS 5,245,37,0.49968744254458536
+dino,1,Mixed,200,benign,573,90,0.49129338762846614
+dino,1,Mixed,200,malignant,517,102,0.5117191944476049
+dino,1,Mixed,300,density fatty (1-2),729,128,0.5077481995884774
+dino,1,Mixed,300,density dense (3-4),375,64,0.5355833333333333
+dino,1,Mixed,300,subtle (1-3),336,54,0.5554085831863609
+dino,1,Mixed,300,obvious (4-5),761,136,0.5027730540310736
+dino,1,Mixed,300,margin circumscribed,243,46,0.49701795192938514
+dino,1,Mixed,300,margin ill-defined,216,52,0.5343660968660969
+dino,1,Mixed,300,margin spiculated,260,44,0.5268065268065268
+dino,1,Mixed,300,margin obscured,167,25,0.5647904191616767
+dino,1,Mixed,300,shape oval/round,354,65,0.5190352020860495
+dino,1,Mixed,300,shape irregular,316,69,0.5209900324099553
+dino,1,Mixed,300,shape lobulated,255,35,0.5129411764705881
+dino,1,Mixed,300,BI-RADS 0,106,23,0.5209187858900739
+dino,1,Mixed,300,BI-RADS 2-3,297,46,0.4953642707265895
+dino,1,Mixed,300,BI-RADS 4,436,86,0.5442802787852926
+dino,1,Mixed,300,BI-RADS 5,245,37,0.4711160139731569
+dino,1,Mixed,300,benign,573,90,0.529713657811389
+dino,1,Mixed,300,malignant,517,102,0.5024019923894767
+dino,1,Pretrain,5,density fatty (1-2),729,128,0.5023148148148148
+dino,1,Pretrain,5,density dense (3-4),375,64,0.50225
+dino,1,Pretrain,5,subtle (1-3),336,54,0.5268592004703115
+dino,1,Pretrain,5,obvious (4-5),761,136,0.49424454407255675
+dino,1,Pretrain,5,margin circumscribed,243,46,0.49424464722371325
+dino,1,Pretrain,5,margin ill-defined,216,52,0.5246616809116809
+dino,1,Pretrain,5,margin spiculated,260,44,0.494988344988345
+dino,1,Pretrain,5,margin obscured,167,25,0.4806387225548902
+dino,1,Pretrain,5,shape oval/round,354,65,0.47677821237143275
+dino,1,Pretrain,5,shape irregular,316,69,0.5109765792209381
+dino,1,Pretrain,5,shape lobulated,255,35,0.4984126984126984
+dino,1,Pretrain,5,BI-RADS 0,106,23,0.5088870659010117
+dino,1,Pretrain,5,BI-RADS 2-3,297,46,0.4962670180061484
+dino,1,Pretrain,5,BI-RADS 4,436,86,0.5250693407296779
+dino,1,Pretrain,5,BI-RADS 5,245,37,0.4514065085493657
+dino,1,Pretrain,5,benign,573,90,0.5031284338439662
+dino,1,Pretrain,5,malignant,517,102,0.4953793251665592
+dino,1,Pretrain,15,density fatty (1-2),729,128,0.4910336648376772
+dino,1,Pretrain,15,density dense (3-4),375,64,0.5285416666666666
+dino,1,Pretrain,15,subtle (1-3),336,54,0.5342813051146384
+dino,1,Pretrain,15,obvious (4-5),761,136,0.4915294632964881
+dino,1,Pretrain,15,margin circumscribed,243,46,0.5071270948887696
+dino,1,Pretrain,15,margin ill-defined,216,52,0.5122863247863249
+dino,1,Pretrain,15,margin spiculated,260,44,0.4952505827505827
+dino,1,Pretrain,15,margin obscured,167,25,0.47992015968063867
+dino,1,Pretrain,15,shape oval/round,354,65,0.48547008547008547
+dino,1,Pretrain,15,shape irregular,316,69,0.5092490674493977
+dino,1,Pretrain,15,shape lobulated,255,35,0.5090943043884221
+dino,1,Pretrain,15,BI-RADS 0,106,23,0.5064260322668853
+dino,1,Pretrain,15,BI-RADS 2-3,297,46,0.5037817791440979
+dino,1,Pretrain,15,BI-RADS 4,436,86,0.523673636298983
+dino,1,Pretrain,15,BI-RADS 5,245,37,0.43570509284795
+dino,1,Pretrain,15,benign,573,90,0.5116928446771379
+dino,1,Pretrain,15,malignant,517,102,0.5005120036409149
+dino,1,Pretrain,50,density fatty (1-2),729,128,0.5257987540009145
+dino,1,Pretrain,50,density dense (3-4),375,64,0.5398194444444444
+dino,1,Pretrain,50,subtle (1-3),336,54,0.6252939447383891
+dino,1,Pretrain,50,obvious (4-5),761,136,0.4956809925021257
+dino,1,Pretrain,50,margin circumscribed,243,46,0.501997972207312
+dino,1,Pretrain,50,margin ill-defined,216,52,0.56582383665717
+dino,1,Pretrain,50,margin spiculated,260,44,0.4839452214452215
+dino,1,Pretrain,50,margin obscured,167,25,0.5798003992015968
+dino,1,Pretrain,50,shape oval/round,354,65,0.45570042010719974
+dino,1,Pretrain,50,shape irregular,316,69,0.5641778266984652
+dino,1,Pretrain,50,shape lobulated,255,35,0.550999066293184
+dino,1,Pretrain,50,BI-RADS 0,106,23,0.5231063713426306
+dino,1,Pretrain,50,BI-RADS 2-3,297,46,0.5520665593129361
+dino,1,Pretrain,50,BI-RADS 4,436,86,0.5685584240096722
+dino,1,Pretrain,50,BI-RADS 5,245,37,0.42353373781945214
+dino,1,Pretrain,50,benign,573,90,0.5145045569129338
+dino,1,Pretrain,50,malignant,517,102,0.5209415810166749
+dino,1,Pretrain,100,density fatty (1-2),729,128,0.5128636545496114
+dino,1,Pretrain,100,density dense (3-4),375,64,0.5523333333333333
+dino,1,Pretrain,100,subtle (1-3),336,54,0.6122868900646677
+dino,1,Pretrain,100,obvious (4-5),761,136,0.49666331710082195
+dino,1,Pretrain,100,margin circumscribed,243,46,0.5022663565336672
+dino,1,Pretrain,100,margin ill-defined,216,52,0.5561490978157645
+dino,1,Pretrain,100,margin spiculated,260,44,0.5261363636363637
+dino,1,Pretrain,100,margin obscured,167,25,0.524630738522954
+dino,1,Pretrain,100,shape oval/round,354,65,0.44777632913226134
+dino,1,Pretrain,100,shape irregular,316,69,0.5712254632177581
+dino,1,Pretrain,100,shape lobulated,255,35,0.5567880485527544
+dino,1,Pretrain,100,BI-RADS 0,106,23,0.48851517637407715
+dino,1,Pretrain,100,BI-RADS 2-3,297,46,0.5521397550383057
+dino,1,Pretrain,100,BI-RADS 4,436,86,0.5592774340374084
+dino,1,Pretrain,100,BI-RADS 5,245,37,0.44239749954035673
+dino,1,Pretrain,100,benign,573,90,0.49674229203025017
+dino,1,Pretrain,100,malignant,517,102,0.5394495644808536
+dino,1,Pretrain,200,density fatty (1-2),729,128,0.5172182213077275
+dino,1,Pretrain,200,density dense (3-4),375,64,0.5424027777777778
+dino,1,Pretrain,200,subtle (1-3),336,54,0.6130584950029395
+dino,1,Pretrain,200,obvious (4-5),761,136,0.4965505913272011
+dino,1,Pretrain,200,margin circumscribed,243,46,0.487594680026242
+dino,1,Pretrain,200,margin ill-defined,216,52,0.5533594491927826
+dino,1,Pretrain,200,margin spiculated,260,44,0.5345571095571096
+dino,1,Pretrain,200,margin obscured,167,25,0.5333333333333333
+dino,1,Pretrain,200,shape oval/round,354,65,0.46827466318991745
+dino,1,Pretrain,200,shape irregular,316,69,0.5646670335718217
+dino,1,Pretrain,200,shape lobulated,255,35,0.5549579831932773
+dino,1,Pretrain,200,BI-RADS 0,106,23,0.5359584358764015
+dino,1,Pretrain,200,BI-RADS 2-3,297,46,0.5138583906699848
+dino,1,Pretrain,200,BI-RADS 4,436,86,0.5746924116350188
+dino,1,Pretrain,200,BI-RADS 5,245,37,0.4331310902739474
+dino,1,Pretrain,200,benign,573,90,0.49766660202960383
+dino,1,Pretrain,200,malignant,517,102,0.5427301804022705
+dino,1,Pretrain,300,density fatty (1-2),729,128,0.5319037208504801
+dino,1,Pretrain,300,density dense (3-4),375,64,0.5020833333333333
+dino,1,Pretrain,300,subtle (1-3),336,54,0.5977366255144033
+dino,1,Pretrain,300,obvious (4-5),761,136,0.4949724304965087
+dino,1,Pretrain,300,margin circumscribed,243,46,0.4798711755233494
+dino,1,Pretrain,300,margin ill-defined,216,52,0.570542497625831
+dino,1,Pretrain,300,margin spiculated,260,44,0.5146561771561772
+dino,1,Pretrain,300,margin obscured,167,25,0.5378043912175648
+dino,1,Pretrain,300,shape oval/round,354,65,0.47858901926698544
+dino,1,Pretrain,300,shape irregular,316,69,0.5541185103650705
+dino,1,Pretrain,300,shape lobulated,255,35,0.5216059757236228
+dino,1,Pretrain,300,BI-RADS 0,106,23,0.5534591194968553
+dino,1,Pretrain,300,BI-RADS 2-3,297,46,0.5086858927438637
+dino,1,Pretrain,300,BI-RADS 4,436,86,0.5477473152691843
+dino,1,Pretrain,300,BI-RADS 5,245,37,0.4761904761904762
+dino,1,Pretrain,300,benign,573,90,0.4879257966518001
+dino,1,Pretrain,300,malignant,517,102,0.5309540966612306
+dino,0.1,Real,5,density fatty (1-2),729,128,0.5195187471422039
+dino,0.1,Real,5,density dense (3-4),375,64,0.511375
+dino,0.1,Real,5,subtle (1-3),336,54,0.5346119929453262
+dino,0.1,Real,5,obvious (4-5),761,136,0.5087185334054777
+dino,0.1,Real,5,margin circumscribed,243,46,0.524810639947516
+dino,0.1,Real,5,margin ill-defined,216,52,0.5219907407407407
+dino,0.1,Real,5,margin spiculated,260,44,0.5095571095571095
+dino,0.1,Real,5,margin obscured,167,25,0.5113772455089821
+dino,0.1,Real,5,shape oval/round,354,65,0.5059539330725772
+dino,0.1,Real,5,shape irregular,316,69,0.5553873906928392
+dino,0.1,Real,5,shape lobulated,255,35,0.4993837535014005
+dino,0.1,Real,5,BI-RADS 0,106,23,0.5650806672135631
+dino,0.1,Real,5,BI-RADS 2-3,297,46,0.5031962133411408
+dino,0.1,Real,5,BI-RADS 4,436,86,0.5134414337529337
+dino,0.1,Real,5,BI-RADS 5,245,37,0.5134767420481706
+dino,0.1,Real,5,benign,573,90,0.5065865167086807
+dino,0.1,Real,5,malignant,517,102,0.5232424368844893
+dino,0.1,Real,15,density fatty (1-2),729,128,0.5152177640603567
+dino,0.1,Real,15,density dense (3-4),375,64,0.5115833333333334
+dino,0.1,Real,15,subtle (1-3),336,54,0.5216233098177542
+dino,0.1,Real,15,obvious (4-5),761,136,0.5091340083996805
+dino,0.1,Real,15,margin circumscribed,243,46,0.5301186855132104
+dino,0.1,Real,15,margin ill-defined,216,52,0.5123456790123457
+dino,0.1,Real,15,margin spiculated,260,44,0.5116841491841492
+dino,0.1,Real,15,margin obscured,167,25,0.5060279441117764
+dino,0.1,Real,15,shape oval/round,354,65,0.5076633347819789
+dino,0.1,Real,15,shape irregular,316,69,0.5436617134470739
+dino,0.1,Real,15,shape lobulated,255,35,0.4984500466853408
+dino,0.1,Real,15,BI-RADS 0,106,23,0.5727372162975115
+dino,0.1,Real,15,BI-RADS 2-3,297,46,0.4995120284975358
+dino,0.1,Real,15,BI-RADS 4,436,86,0.5072718867790341
+dino,0.1,Real,15,BI-RADS 5,245,37,0.5148372862658577
+dino,0.1,Real,15,benign,573,90,0.5111434296425571
+dino,0.1,Real,15,malignant,517,102,0.5242285179706957
+dino,0.1,Real,50,density fatty (1-2),729,128,0.5459104938271605
+dino,0.1,Real,50,density dense (3-4),375,64,0.5060416666666666
+dino,0.1,Real,50,subtle (1-3),336,54,0.5750477660199883
+dino,0.1,Real,50,obvious (4-5),761,136,0.5207479838190204
+dino,0.1,Real,50,margin circumscribed,243,46,0.5232897954315024
+dino,0.1,Real,50,margin ill-defined,216,52,0.5650522317188984
+dino,0.1,Real,50,margin spiculated,260,44,0.47129953379953377
+dino,0.1,Real,50,margin obscured,167,25,0.5557684630738523
+dino,0.1,Real,50,shape oval/round,354,65,0.4693466608720846
+dino,0.1,Real,50,shape irregular,316,69,0.577172384271999
+dino,0.1,Real,50,shape lobulated,255,35,0.5402054154995332
+dino,0.1,Real,50,BI-RADS 0,106,23,0.5534591194968553
+dino,0.1,Real,50,BI-RADS 2-3,297,46,0.5155174937783634
+dino,0.1,Real,50,BI-RADS 4,436,86,0.5620599530616599
+dino,0.1,Real,50,BI-RADS 5,245,37,0.5102776245633388
+dino,0.1,Real,50,benign,573,90,0.5130890052356021
+dino,0.1,Real,50,malignant,517,102,0.5110997332524241
+dino,0.1,Real,100,density fatty (1-2),729,128,0.5311285436671239
+dino,0.1,Real,100,density dense (3-4),375,64,0.5120138888888889
+dino,0.1,Real,100,subtle (1-3),336,54,0.546112580834803
+dino,0.1,Real,100,obvious (4-5),761,136,0.519243899925279
+dino,0.1,Real,100,margin circumscribed,243,46,0.5375439852090416
+dino,0.1,Real,100,margin ill-defined,216,52,0.5356422127255461
+dino,0.1,Real,100,margin spiculated,260,44,0.4800990675990677
+dino,0.1,Real,100,margin obscured,167,25,0.5482634730538921
+dino,0.1,Real,100,shape oval/round,354,65,0.46456613066782565
+dino,0.1,Real,100,shape irregular,316,69,0.5454656637925762
+dino,0.1,Real,100,shape lobulated,255,35,0.5611951447245564
+dino,0.1,Real,100,BI-RADS 0,106,23,0.5232430954334154
+dino,0.1,Real,100,BI-RADS 2-3,297,46,0.5432098765432098
+dino,0.1,Real,100,BI-RADS 4,436,86,0.5422267264063723
+dino,0.1,Real,100,BI-RADS 5,245,37,0.49873138444567017
+dino,0.1,Real,100,benign,573,90,0.520237864391442
+dino,0.1,Real,100,malignant,517,102,0.506004980973692
+dino,0.1,Real,200,density fatty (1-2),729,128,0.5392661179698216
+dino,0.1,Real,200,density dense (3-4),375,64,0.4987916666666667
+dino,0.1,Real,200,subtle (1-3),336,54,0.5252792475014697
+dino,0.1,Real,200,obvious (4-5),761,136,0.5290381592847389
+dino,0.1,Real,200,margin circumscribed,243,46,0.5210234388978351
+dino,0.1,Real,200,margin ill-defined,216,52,0.5305971035137702
+dino,0.1,Real,200,margin spiculated,260,44,0.4770979020979021
+dino,0.1,Real,200,margin obscured,167,25,0.5690219560878244
+dino,0.1,Real,200,shape oval/round,354,65,0.45613501376213245
+dino,0.1,Real,200,shape irregular,316,69,0.547284901852871
+dino,0.1,Real,200,shape lobulated,255,35,0.5653034547152194
+dino,0.1,Real,200,BI-RADS 0,106,23,0.5139458572600493
+dino,0.1,Real,200,BI-RADS 2-3,297,46,0.5371102327624068
+dino,0.1,Real,200,BI-RADS 4,436,86,0.5442091600881872
+dino,0.1,Real,200,BI-RADS 5,245,37,0.5100202243059386
+dino,0.1,Real,200,benign,573,90,0.5008273544050158
+dino,0.1,Real,200,malignant,517,102,0.508659814667324
+dino,0.1,Real,300,density fatty (1-2),729,128,0.5289959133516232
+dino,0.1,Real,300,density dense (3-4),375,64,0.4722916666666667
+dino,0.1,Real,300,subtle (1-3),336,54,0.5167732216343328
+dino,0.1,Real,300,obvious (4-5),761,136,0.5089955167349463
+dino,0.1,Real,300,margin circumscribed,243,46,0.48538796445398696
+dino,0.1,Real,300,margin ill-defined,216,52,0.5095560303893637
+dino,0.1,Real,300,margin spiculated,260,44,0.4643065268065268
+dino,0.1,Real,300,margin obscured,167,25,0.5587225548902196
+dino,0.1,Real,300,shape oval/round,354,65,0.4609445168767203
+dino,0.1,Real,300,shape irregular,316,69,0.516969363419556
+dino,0.1,Real,300,shape lobulated,255,35,0.5393090569561158
+dino,0.1,Real,300,BI-RADS 0,106,23,0.46814328684714246
+dino,0.1,Real,300,BI-RADS 2-3,297,46,0.5096862343239156
+dino,0.1,Real,300,BI-RADS 4,436,86,0.5327323803427921
+dino,0.1,Real,300,BI-RADS 5,245,37,0.4925905497334069
+dino,0.1,Real,300,benign,573,90,0.46539331652769694
+dino,0.1,Real,300,malignant,517,102,0.4889887612040303
+dino,0.1,Mixed,5,density fatty (1-2),729,128,0.5191793838591678
+dino,0.1,Mixed,5,density dense (3-4),375,64,0.5193333333333334
+dino,0.1,Mixed,5,subtle (1-3),336,54,0.5415380658436214
+dino,0.1,Mixed,5,obvious (4-5),761,136,0.513839504264255
+dino,0.1,Mixed,5,margin circumscribed,243,46,0.5805451183873084
+dino,0.1,Mixed,5,margin ill-defined,216,52,0.5317545109211775
+dino,0.1,Mixed,5,margin spiculated,260,44,0.4914918414918415
+dino,0.1,Mixed,5,margin obscured,167,25,0.48327345309381237
+dino,0.1,Mixed,5,shape oval/round,354,65,0.5086484137331595
+dino,0.1,Mixed,5,shape irregular,316,69,0.5537668929248456
+dino,0.1,Mixed,5,shape lobulated,255,35,0.5092436974789917
+dino,0.1,Mixed,5,BI-RADS 0,106,23,0.5902378999179655
+dino,0.1,Mixed,5,BI-RADS 2-3,297,46,0.5125164690382081
+dino,0.1,Mixed,5,BI-RADS 4,436,86,0.5253893748666525
+dino,0.1,Mixed,5,BI-RADS 5,245,37,0.4729913587056444
+dino,0.1,Mixed,5,benign,573,90,0.5294033999095081
+dino,0.1,Mixed,5,malignant,517,102,0.5181729687361727
+dino,0.1,Mixed,15,density fatty (1-2),729,128,0.5248842592592592
+dino,0.1,Mixed,15,density dense (3-4),375,64,0.5005555555555555
+dino,0.1,Mixed,15,subtle (1-3),336,54,0.524323927101705
+dino,0.1,Mixed,15,obvious (4-5),761,136,0.5132017984591997
+dino,0.1,Mixed,15,margin circumscribed,243,46,0.563845649191865
+dino,0.1,Mixed,15,margin ill-defined,216,52,0.5377196106362773
+dino,0.1,Mixed,15,margin spiculated,260,44,0.48446969696969705
+dino,0.1,Mixed,15,margin obscured,167,25,0.46898203592814375
+dino,0.1,Mixed,15,shape oval/round,354,65,0.510488193539041
+dino,0.1,Mixed,15,shape irregular,316,69,0.5532012474775271
+dino,0.1,Mixed,15,shape lobulated,255,35,0.5143230625583567
+dino,0.1,Mixed,15,BI-RADS 0,106,23,0.5835384194695105
+dino,0.1,Mixed,15,BI-RADS 2-3,297,46,0.5042453520714391
+dino,0.1,Mixed,15,BI-RADS 4,436,86,0.5126502382476353
+dino,0.1,Mixed,15,BI-RADS 5,245,37,0.5038058466629894
+dino,0.1,Mixed,15,benign,573,90,0.5173938336242001
+dino,0.1,Mixed,15,malignant,517,102,0.5256760344369856
+dino,0.1,Mixed,50,density fatty (1-2),729,128,0.5035686728395062
+dino,0.1,Mixed,50,density dense (3-4),375,64,0.5171250000000001
+dino,0.1,Mixed,50,subtle (1-3),336,54,0.5233318636096413
+dino,0.1,Mixed,50,obvious (4-5),761,136,0.5046636262915153
+dino,0.1,Mixed,50,margin circumscribed,243,46,0.5261525615792927
+dino,0.1,Mixed,50,margin ill-defined,216,52,0.5182217473884141
+dino,0.1,Mixed,50,margin spiculated,260,44,0.4787004662004662
+dino,0.1,Mixed,50,margin obscured,167,25,0.4674650698602794
+dino,0.1,Mixed,50,shape oval/round,354,65,0.4838765754019992
+dino,0.1,Mixed,50,shape irregular,316,69,0.5474989298599645
+dino,0.1,Mixed,50,shape lobulated,255,35,0.49796451914098977
+dino,0.1,Mixed,50,BI-RADS 0,106,23,0.5810773858353842
+dino,0.1,Mixed,50,BI-RADS 2-3,297,46,0.4749670619235837
+dino,0.1,Mixed,50,BI-RADS 4,436,86,0.5231491359078302
+dino,0.1,Mixed,50,BI-RADS 5,245,37,0.4375436661150947
+dino,0.1,Mixed,50,benign,573,90,0.5046667959407926
+dino,0.1,Mixed,50,malignant,517,102,0.5022629296721912
+dino,0.1,Mixed,100,density fatty (1-2),729,128,0.5505294067215364
+dino,0.1,Mixed,100,density dense (3-4),375,64,0.5173888888888888
+dino,0.1,Mixed,100,subtle (1-3),336,54,0.5620590828924162
+dino,0.1,Mixed,100,obvious (4-5),761,136,0.5318401999433151
+dino,0.1,Mixed,100,margin circumscribed,243,46,0.5435080813502714
+dino,0.1,Mixed,100,margin ill-defined,216,52,0.5555555555555556
+dino,0.1,Mixed,100,margin spiculated,260,44,0.5178321678321678
+dino,0.1,Mixed,100,margin obscured,167,25,0.5353293413173653
+dino,0.1,Mixed,100,shape oval/round,354,65,0.4807185281761553
+dino,0.1,Mixed,100,shape irregular,316,69,0.6011282333516786
+dino,0.1,Mixed,100,shape lobulated,255,35,0.5316900093370681
+dino,0.1,Mixed,100,BI-RADS 0,106,23,0.6082854799015586
+dino,0.1,Mixed,100,BI-RADS 2-3,297,46,0.5218855218855218
+dino,0.1,Mixed,100,BI-RADS 4,436,86,0.565455870848446
+dino,0.1,Mixed,100,BI-RADS 5,245,37,0.46806398234969665
+dino,0.1,Mixed,100,benign,573,90,0.5108331717406761
+dino,0.1,Mixed,100,malignant,517,102,0.531813757095359
+dino,0.1,Mixed,200,density fatty (1-2),729,128,0.5144104366712392
+dino,0.1,Mixed,200,density dense (3-4),375,64,0.5212222222222221
+dino,0.1,Mixed,200,subtle (1-3),336,54,0.552744708994709
+dino,0.1,Mixed,200,obvious (4-5),761,136,0.5050984257040531
+dino,0.1,Mixed,200,margin circumscribed,243,46,0.45565694518995653
+dino,0.1,Mixed,200,margin ill-defined,216,52,0.5503917378917379
+dino,0.1,Mixed,200,margin spiculated,260,44,0.4983682983682984
+dino,0.1,Mixed,200,margin obscured,167,25,0.5592814371257485
+dino,0.1,Mixed,200,shape oval/round,354,65,0.4883818629581342
+dino,0.1,Mixed,200,shape irregular,316,69,0.5560906255732893
+dino,0.1,Mixed,200,shape lobulated,255,35,0.5070401493930906
+dino,0.1,Mixed,200,BI-RADS 0,106,23,0.5317199890620729
+dino,0.1,Mixed,200,BI-RADS 2-3,297,46,0.4749914604987069
+dino,0.1,Mixed,200,BI-RADS 4,436,86,0.54889410426001
+dino,0.1,Mixed,200,BI-RADS 5,245,37,0.48328736900165475
+dino,0.1,Mixed,200,benign,573,90,0.4845452782625557
+dino,0.1,Mixed,200,malignant,517,102,0.5246899533507794
+dino,0.1,Mixed,300,density fatty (1-2),729,128,0.5167931241426612
+dino,0.1,Mixed,300,density dense (3-4),375,64,0.5041666666666668
+dino,0.1,Mixed,300,subtle (1-3),336,54,0.5698669900058789
+dino,0.1,Mixed,300,obvious (4-5),761,136,0.4922895570843317
+dino,0.1,Mixed,300,margin circumscribed,243,46,0.5054869684499314
+dino,0.1,Mixed,300,margin ill-defined,216,52,0.5446343779677113
+dino,0.1,Mixed,300,margin spiculated,260,44,0.4999708624708625
+dino,0.1,Mixed,300,margin obscured,167,25,0.5292614770459082
+dino,0.1,Mixed,300,shape oval/round,354,65,0.49116326234970303
+dino,0.1,Mixed,300,shape irregular,316,69,0.5475753684339265
+dino,0.1,Mixed,300,shape lobulated,255,35,0.4920261437908497
+dino,0.1,Mixed,300,BI-RADS 0,106,23,0.528165162701668
+dino,0.1,Mixed,300,BI-RADS 2-3,297,46,0.4917776801834773
+dino,0.1,Mixed,300,BI-RADS 4,436,86,0.5446447621079583
+dino,0.1,Mixed,300,BI-RADS 5,245,37,0.456848685420114
+dino,0.1,Mixed,300,benign,573,90,0.5115700342576434
+dino,0.1,Mixed,300,malignant,517,102,0.5056889293434975
+dino,0.1,Pretrain,5,density fatty (1-2),729,128,0.5069730224051212
+dino,0.1,Pretrain,5,density dense (3-4),375,64,0.49291666666666667
+dino,0.1,Pretrain,5,subtle (1-3),336,54,0.5268408289241623
+dino,0.1,Pretrain,5,obvious (4-5),761,136,0.49472443379454284
+dino,0.1,Pretrain,5,margin circumscribed,243,46,0.4957654917397269
+dino,0.1,Pretrain,5,margin ill-defined,216,52,0.5335351377018044
+dino,0.1,Pretrain,5,margin spiculated,260,44,0.4831293706293706
+dino,0.1,Pretrain,5,margin obscured,167,25,0.4821556886227545
+dino,0.1,Pretrain,5,shape oval/round,354,65,0.47490945965522235
+dino,0.1,Pretrain,5,shape irregular,316,69,0.5082400782730997
+dino,0.1,Pretrain,5,shape lobulated,255,35,0.4995331465919701
+dino,0.1,Pretrain,5,BI-RADS 0,106,23,0.5176374077112387
+dino,0.1,Pretrain,5,BI-RADS 2-3,297,46,0.4892646269457863
+dino,0.1,Pretrain,5,BI-RADS 4,436,86,0.5257627480264562
+dino,0.1,Pretrain,5,BI-RADS 5,245,37,0.45725317153888584
+dino,0.1,Pretrain,5,benign,573,90,0.49926313748303275
+dino,0.1,Pretrain,5,malignant,517,102,0.4909988495720661
+dino,0.1,Pretrain,15,density fatty (1-2),729,128,0.49308770576131683
+dino,0.1,Pretrain,15,density dense (3-4),375,64,0.5062916666666667
+dino,0.1,Pretrain,15,subtle (1-3),336,54,0.5238830099941211
+dino,0.1,Pretrain,15,obvious (4-5),761,136,0.48833449279843344
+dino,0.1,Pretrain,15,margin circumscribed,243,46,0.5027434842249656
+dino,0.1,Pretrain,15,margin ill-defined,216,52,0.5249881291547958
+dino,0.1,Pretrain,15,margin spiculated,260,44,0.47674825174825175
+dino,0.1,Pretrain,15,margin obscured,167,25,0.47137724550898197
+dino,0.1,Pretrain,15,shape oval/round,354,65,0.47871939736346514
+dino,0.1,Pretrain,15,shape irregular,316,69,0.4965449764569192
+dino,0.1,Pretrain,15,shape lobulated,255,35,0.49198879551820723
+dino,0.1,Pretrain,15,BI-RADS 0,106,23,0.5166803390757452
+dino,0.1,Pretrain,15,BI-RADS 2-3,297,46,0.4862880007807544
+dino,0.1,Pretrain,15,BI-RADS 4,436,86,0.5193887347983784
+dino,0.1,Pretrain,15,BI-RADS 5,245,37,0.44754550468836185
+dino,0.1,Pretrain,15,benign,573,90,0.5021588779005882
+dino,0.1,Pretrain,15,malignant,517,102,0.4864856322928914
+dino,0.1,Pretrain,50,density fatty (1-2),729,128,0.5075910208047554
+dino,0.1,Pretrain,50,density dense (3-4),375,64,0.5035138888888889
+dino,0.1,Pretrain,50,subtle (1-3),336,54,0.5755254262198707
+dino,0.1,Pretrain,50,obvious (4-5),761,136,0.480446909381361
+dino,0.1,Pretrain,50,margin circumscribed,243,46,0.48917516550366785
+dino,0.1,Pretrain,50,margin ill-defined,216,52,0.5499169040835707
+dino,0.1,Pretrain,50,margin spiculated,260,44,0.4614219114219114
+dino,0.1,Pretrain,50,margin obscured,167,25,0.505309381237525
+dino,0.1,Pretrain,50,shape oval/round,354,65,0.4651600753295668
+dino,0.1,Pretrain,50,shape irregular,316,69,0.5230538739069284
+dino,0.1,Pretrain,50,shape lobulated,255,35,0.4954248366013072
+dino,0.1,Pretrain,50,BI-RADS 0,106,23,0.5370522286026799
+dino,0.1,Pretrain,50,BI-RADS 2-3,297,46,0.5066608110086371
+dino,0.1,Pretrain,50,BI-RADS 4,436,86,0.532047862883152
+dino,0.1,Pretrain,50,BI-RADS 5,245,37,0.4418459275602133
+dino,0.1,Pretrain,50,benign,573,90,0.4926701570680628
+dino,0.1,Pretrain,50,malignant,517,102,0.48582192386948336
+dino,0.1,Pretrain,100,density fatty (1-2),729,128,0.4643525663008688
+dino,0.1,Pretrain,100,density dense (3-4),375,64,0.5112083333333334
+dino,0.1,Pretrain,100,subtle (1-3),336,54,0.48554159318048207
+dino,0.1,Pretrain,100,obvious (4-5),761,136,0.4774645074849914
+dino,0.1,Pretrain,100,margin circumscribed,243,46,0.4786485358143973
+dino,0.1,Pretrain,100,margin ill-defined,216,52,0.47539767331433996
+dino,0.1,Pretrain,100,margin spiculated,260,44,0.5168997668997669
+dino,0.1,Pretrain,100,margin obscured,167,25,0.41868263473053896
+dino,0.1,Pretrain,100,shape oval/round,354,65,0.47677821237143275
+dino,0.1,Pretrain,100,shape irregular,316,69,0.4901241362441143
+dino,0.1,Pretrain,100,shape lobulated,255,35,0.4753688141923436
+dino,0.1,Pretrain,100,BI-RADS 0,106,23,0.4547443259502324
+dino,0.1,Pretrain,100,BI-RADS 2-3,297,46,0.48623920363050804
+dino,0.1,Pretrain,100,BI-RADS 4,436,86,0.4831270891117274
+dino,0.1,Pretrain,100,BI-RADS 5,245,37,0.45949623092480235
+dino,0.1,Pretrain,100,benign,573,90,0.4715209100898455
+dino,0.1,Pretrain,100,malignant,517,102,0.49553102994905246
+dino,0.1,Pretrain,200,density fatty (1-2),729,128,0.4719292981252858
+dino,0.1,Pretrain,200,density dense (3-4),375,64,0.5079583333333333
+dino,0.1,Pretrain,200,subtle (1-3),336,54,0.5138154027042916
+dino,0.1,Pretrain,200,obvious (4-5),761,136,0.4747301022905877
+dino,0.1,Pretrain,200,margin circumscribed,243,46,0.45747599451303156
+dino,0.1,Pretrain,200,margin ill-defined,216,52,0.4870311016144349
+dino,0.1,Pretrain,200,margin spiculated,260,44,0.500058275058275
+dino,0.1,Pretrain,200,margin obscured,167,25,0.47888223552894216
+dino,0.1,Pretrain,200,shape oval/round,354,65,0.4672026655077503
+dino,0.1,Pretrain,200,shape irregular,316,69,0.49639209930899525
+dino,0.1,Pretrain,200,shape lobulated,255,35,0.4927731092436975
+dino,0.1,Pretrain,200,BI-RADS 0,106,23,0.42821985233798193
+dino,0.1,Pretrain,200,BI-RADS 2-3,297,46,0.4723320158102767
+dino,0.1,Pretrain,200,BI-RADS 4,436,86,0.5204110660692697
+dino,0.1,Pretrain,200,BI-RADS 5,245,37,0.4418459275602133
+dino,0.1,Pretrain,200,benign,573,90,0.45741710296684124
+dino,0.1,Pretrain,200,malignant,517,102,0.499614417011163
+dino,0.1,Pretrain,300,density fatty (1-2),729,128,0.5153570816186557
+dino,0.1,Pretrain,300,density dense (3-4),375,64,0.4775833333333333
+dino,0.1,Pretrain,300,subtle (1-3),336,54,0.5445142563198119
+dino,0.1,Pretrain,300,obvious (4-5),761,136,0.4882797402798176
+dino,0.1,Pretrain,300,margin circumscribed,243,46,0.46913580246913583
+dino,0.1,Pretrain,300,margin ill-defined,216,52,0.532110636277303
+dino,0.1,Pretrain,300,margin spiculated,260,44,0.48441142191142195
+dino,0.1,Pretrain,300,margin obscured,167,25,0.5137724550898204
+dino,0.1,Pretrain,300,shape oval/round,354,65,0.48473127625670004
+dino,0.1,Pretrain,300,shape irregular,316,69,0.5202715098147128
+dino,0.1,Pretrain,300,shape lobulated,255,35,0.48593837535014006
+dino,0.1,Pretrain,300,BI-RADS 0,106,23,0.44872846595570137
+dino,0.1,Pretrain,300,BI-RADS 2-3,297,46,0.4932415946908701
+dino,0.1,Pretrain,300,BI-RADS 4,436,86,0.5275318256169547
+dino,0.1,Pretrain,300,BI-RADS 5,245,37,0.48174296745725315
+dino,0.1,Pretrain,300,benign,573,90,0.4651218408635512
+dino,0.1,Pretrain,300,malignant,517,102,0.5062072540170163

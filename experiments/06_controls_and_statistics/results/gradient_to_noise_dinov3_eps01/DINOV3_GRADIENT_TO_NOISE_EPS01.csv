@@ -1,0 +1,4 @@
+model,epsilon,arm,n_seeds,seeds,snr_mean,snr_sd,snr_cv_pct,ratio_to_Real_same_seed_mean,ratio_to_Real_same_seed_sd
+DINOv3,0.1,Real,10,42 43 44 45 46 47 48 49 50 51,0.0002645,4.061e-06,1.535,1.0,0.0
+DINOv3,0.1,Mixed,10,42 43 44 45 46 47 48 49 50 51,0.0004629,6.46e-06,1.396,1.75,0.03296
+DINOv3,0.1,"Mixed, shuffled labels",10,42 43 44 45 46 47 48 49 50 51,0.0003907,2.554e-06,0.6537,1.477,0.02006

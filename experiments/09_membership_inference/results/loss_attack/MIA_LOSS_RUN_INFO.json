@@ -1,0 +1,10 @@
+{
+ "n_models": 90,
+ "swin_backbone_digests": [
+  "fdc36cf6dc538751d8759222d2af664732b1986d61d15ef0776babd9bfa2944b"
+ ],
+ "device": "cuda",
+ "torch": "2.5.1+cu121",
+ "max_repro_abs_diff": 2.220446049250313e-16,
+ "seconds": 200.17234635353088
+}
