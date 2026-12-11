@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 712" width="1200" height="712" font-family="Helvetica, Arial, sans-serif" fill="#222">
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#222"/></marker>
+    <marker id="ab" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#4aa3df"/></marker>
+    <marker id="ap" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#8e3b8e"/></marker>
+    <marker id="ag" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#777"/></marker>
+    <radialGradient id="gd" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#c9c9c9"/><stop offset="1" stop-color="#555"/></radialGradient>
+    <radialGradient id="gl" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#f0f0f0"/><stop offset="1" stop-color="#a8a8a8"/></radialGradient>
+    <g id="pr"><rect width="60" height="60" fill="url(#gd)" stroke="#333" stroke-width="1.2"/></g>
+    <g id="ps"><rect width="60" height="60" fill="url(#gl)" stroke="#333" stroke-width="1.2" stroke-dasharray="4 2"/></g>
+  </defs>
+
+  <!-- ================= TOP PANEL ================= -->
+  <rect x="10" y="10" width="1180" height="350" rx="8" fill="#fff" stroke="#333" stroke-width="1.5"/>
+  <text x="28" y="34" font-size="15" font-weight="bold">Privacy</text>
+  <text x="28" y="52" font-size="15" font-weight="bold">Framework</text>
+
+  <!-- step headings -->
+  <circle cx="205" cy="40" r="11" fill="#1f6f8b"/><text x="205" y="45" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+  <text x="222" y="36" font-size="13">sample labelled</text><text x="222" y="51" font-size="13">synthetic patches</text>
+
+  <circle cx="420" cy="40" r="11" fill="#1f6f8b"/><text x="420" y="45" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+  <text x="437" y="36" font-size="13">pool with real</text><text x="437" y="51" font-size="13">training patches</text>
+
+  <circle cx="600" cy="40" r="11" fill="#1f6f8b"/><text x="600" y="45" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+  <text x="617" y="36" font-size="13">train head with DP-SGD</text><text x="617" y="51" font-size="13">(classifier only)</text>
+
+  <circle cx="930" cy="40" r="11" fill="#1f6f8b"/><text x="930" y="45" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+  <text x="947" y="36" font-size="13">evaluate malignancy</text><text x="947" y="51" font-size="13">AUROC on two test sets</text>
+
+  <!-- CC-NET icon -->
+  <rect x="62" y="116" width="46" height="21" rx="4" fill="#fff" stroke="#222" stroke-width="1.5"/>
+  <text x="85" y="131" font-size="12" font-weight="bold" text-anchor="middle">no DP</text>
+  <polygon points="40,160 80,172 80,208 40,220" fill="#ccc" stroke="#333" stroke-width="1.3"/>
+  <polygon points="130,160 90,172 90,208 130,220" fill="#ccc" stroke="#333" stroke-width="1.3"/>
+  <text x="85" y="243" font-size="14" font-weight="bold" text-anchor="middle">CC-NET</text>
+  <text x="85" y="258" font-size="11" text-anchor="middle">class-conditioned</text>
+  <text x="85" y="271" font-size="11" text-anchor="middle">diffusion</text>
+
+  <!-- step 1 arrow -->
+  <polygon points="79,382 79,300 70,300 85,282 100,300 91,300 91,382" fill="#fff" stroke="#333" stroke-width="1.5"/>
+  <circle cx="118" cy="325" r="11" fill="#1f6f8b"/><text x="118" y="330" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+  <text x="134" y="330" font-size="13">train</text>
+
+  <!-- CC-NET -> synthetic -->
+  <path d="M135,185 C175,185 180,108 216,108" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- synthetic cylinder -->
+  <path d="M220,74 L220,142 A60,12 0 0 0 340,142 L340,74" fill="#fff" stroke="#222" stroke-width="1.5"/>
+  <ellipse cx="280" cy="74" rx="60" ry="12" fill="#fff" stroke="#222" stroke-width="1.5"/>
+  <use href="#ps" transform="translate(246,84) scale(0.6)"/>
+  <use href="#ps" transform="translate(258,92) scale(0.6)"/>
+  <use href="#ps" transform="translate(270,100) scale(0.6)"/>
+  <text x="280" y="172" font-size="12.5" font-weight="bold" text-anchor="middle">3,000 synthetic</text>
+  <text x="280" y="187" font-size="11" text-anchor="middle">(1,500 benign + 1,500 malignant)</text>
+
+  <!-- real cylinder -->
+  <path d="M220,219 L220,287 A60,12 0 0 0 340,287 L340,219" fill="#fff" stroke="#222" stroke-width="1.5"/>
+  <ellipse cx="280" cy="219" rx="60" ry="12" fill="#fff" stroke="#222" stroke-width="1.5"/>
+  <use href="#pr" transform="translate(246,229) scale(0.6)"/>
+  <use href="#pr" transform="translate(258,237) scale(0.6)"/>
+  <use href="#pr" transform="translate(270,245) scale(0.6)"/>
+  <text x="280" y="318" font-size="12.5" font-weight="bold" text-anchor="middle">1,104 real patches</text>
+  <text x="280" y="333" font-size="11" text-anchor="middle">CBIS-DDSM training set</text>
+
+  <!-- cylinders -> batch -->
+  <!-- DP region -->
+  <rect x="400" y="70" width="470" height="270" rx="12" fill="#eef0f2"/>
+  <path d="M340,108 C380,108 390,190 416,195" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M340,255 C380,255 390,215 416,212" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="414" y="92" font-size="13.5" font-weight="bold">classifier DP-SGD, ε ∈ {0.1, 1, 6, 60}</text>
+
+  <!-- batch grid (dark = real, light = synthetic) -->
+  <g stroke="#555" stroke-width="1">
+    <rect x="420" y="175" width="17" height="17" fill="#6a6a6a"/><rect x="440" y="175" width="17" height="17" fill="#6a6a6a"/><rect x="460" y="175" width="17" height="17" fill="#d0d0d0"/><rect x="480" y="175" width="17" height="17" fill="#d0d0d0"/>
+    <rect x="420" y="195" width="17" height="17" fill="#d0d0d0"/><rect x="440" y="195" width="17" height="17" fill="#6a6a6a"/><rect x="460" y="195" width="17" height="17" fill="#d0d0d0"/><rect x="480" y="195" width="17" height="17" fill="#d0d0d0"/>
+    <rect x="420" y="215" width="17" height="17" fill="#d0d0d0"/><rect x="440" y="215" width="17" height="17" fill="#d0d0d0"/><rect x="460" y="215" width="17" height="17" fill="#6a6a6a"/><rect x="480" y="215" width="17" height="17" fill="#d0d0d0"/>
+  </g>
+  <text x="458" y="250" font-size="11" text-anchor="middle">Poisson-sampled</text>
+  <text x="458" y="263" font-size="11" text-anchor="middle">batch</text>
+  <!-- legend -->
+  <rect x="416" y="300" width="12" height="12" fill="#6a6a6a" stroke="#555"/><text x="433" y="310" font-size="11">real</text>
+  <rect x="470" y="300" width="12" height="12" fill="#d0d0d0" stroke="#555"/><text x="487" y="310" font-size="11">synthetic</text>
+
+  <path d="M502,204 L522,204" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- frozen backbone -->
+  <g stroke="#333" stroke-width="1.3" fill="#e6e6e6">
+    <rect x="526" y="149" width="18" height="110" rx="2"/>
+    <rect x="550" y="164" width="16" height="80" rx="2"/>
+    <rect x="572" y="177" width="14" height="54" rx="2"/>
+    <rect x="592" y="189" width="12" height="30" rx="2"/>
+  </g>
+  <g stroke="#333" stroke-width="1.5">
+    <line x1="556" y1="116" x2="556" y2="138"/><line x1="545" y1="127" x2="567" y2="127"/>
+    <line x1="548" y1="119" x2="564" y2="135"/><line x1="564" y1="119" x2="548" y2="135"/>
+  </g>
+  <text x="565" y="283" font-size="12.5" font-weight="bold" text-anchor="middle">frozen backbone</text>
+  <text x="565" y="297" font-size="11" text-anchor="middle">Swin-T / DINOv3</text>
+
+  <path d="M612,204 L652,204" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- trained head -->
+  <g stroke="#999" stroke-width="1">
+    <line x1="665" y1="175" x2="705" y2="190"/><line x1="665" y1="175" x2="705" y2="220"/>
+    <line x1="665" y1="205" x2="705" y2="190"/><line x1="665" y1="205" x2="705" y2="220"/>
+    <line x1="665" y1="235" x2="705" y2="190"/><line x1="665" y1="235" x2="705" y2="220"/>
+    <line x1="705" y1="190" x2="745" y2="205"/><line x1="705" y1="220" x2="745" y2="205"/>
+  </g>
+  <g fill="#aaa" stroke="#333" stroke-width="1.3">
+    <circle cx="665" cy="175" r="7"/><circle cx="665" cy="205" r="7"/><circle cx="665" cy="235" r="7"/>
+    <circle cx="705" cy="190" r="7"/><circle cx="705" cy="220" r="7"/>
+    <circle cx="745" cy="205" r="7"/>
+  </g>
+  <text x="705" y="283" font-size="12.5" font-weight="bold" text-anchor="middle">trained head</text>
+  <text x="705" y="297" font-size="11" text-anchor="middle">two-layer, AdamW</text>
+
+  <!-- clip + noise -->
+  <path d="M680,140 C690,140 695,112 705,112 C715,112 720,140 730,140" fill="none" stroke="#333" stroke-width="1.5"/>
+  <line x1="672" y1="140" x2="738" y2="140" stroke="#333" stroke-width="1.5"/>
+  <text x="748" y="128" font-size="12">clip + noise</text>
+  <path d="M705,144 L705,180" stroke="#444" stroke-width="1.3" stroke-dasharray="4 3" fill="none" marker-end="url(#a)"/>
+  <text x="640" y="328" font-size="11" font-style="italic" text-anchor="middle">formal DP guarantee: classifier head only</text>
+
+  <!-- head -> outputs -->
+  <path d="M752,205 L790,205" stroke="#222" stroke-width="1.5" fill="none"/>
+  <path d="M790,205 C850,205 880,148 925,148" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M790,205 C850,205 880,262 925,262" fill="none" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- test sets -->
+  <use href="#pr" transform="translate(935,122) scale(0.62)"/>
+  <use href="#pr" transform="translate(942,129) scale(0.62)"/>
+  <use href="#pr" transform="translate(949,136) scale(0.62)"/>
+  <text x="1000" y="146" font-size="13" font-weight="bold">CBIS-DDSM test</text>
+  <text x="1000" y="162" font-size="12">in-domain, 402 patches</text>
+
+  <use href="#pr" transform="translate(935,236) scale(0.62)"/>
+  <use href="#pr" transform="translate(942,243) scale(0.62)"/>
+  <use href="#pr" transform="translate(949,250) scale(0.62)"/>
+  <text x="1000" y="260" font-size="13" font-weight="bold">BCDR</text>
+  <text x="1000" y="276" font-size="12">external, 1,106 patches</text>
+
+  <!-- ================= BOTTOM PANEL ================= -->
+  <rect x="10" y="380" width="1180" height="320" rx="8" fill="#f0f0f0" stroke="#333" stroke-width="1.5"/>
+  <text x="28" y="404" font-size="15" font-weight="bold">CC-NET</text>
+  <text x="96" y="404" font-size="13">class-conditioned latent diffusion (Stable Diffusion 2.1-base, fine-tuned)</text>
+
+  <!-- training header -->
+  <circle cx="48" cy="436" r="11" fill="#1f6f8b"/><text x="48" y="441" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+  <text x="65" y="441" font-size="13" font-weight="bold">fine-tune</text>
+
+  <!-- real patch -->
+  <use href="#pr" transform="translate(40,500) scale(1.1667)"/>
+  <text x="75" y="585" font-size="12" text-anchor="middle">real patch x</text>
+  <text x="75" y="599" font-size="11" text-anchor="middle">1,104 train images</text>
+  <path d="M115,535 L138,535" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- VAE encoder -->
+  <polygon points="140,505 175,520 175,550 140,565" fill="#ccc" stroke="#333" stroke-width="1.3"/>
+  <text x="158" y="585" font-size="12" text-anchor="middle">VAE</text>
+  <text x="158" y="599" font-size="12" text-anchor="middle">encoder</text>
+  <path d="M180,535 L205,535" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- latent -->
+  <g fill="#cfe8cf" stroke="#4d7a4d" stroke-width="1">
+    <rect x="208" y="515" width="13" height="13"/><rect x="221" y="515" width="13" height="13"/><rect x="234" y="515" width="13" height="13"/>
+    <rect x="208" y="528" width="13" height="13"/><rect x="221" y="528" width="13" height="13"/><rect x="234" y="528" width="13" height="13"/>
+    <rect x="208" y="541" width="13" height="13"/><rect x="221" y="541" width="13" height="13"/><rect x="234" y="541" width="13" height="13"/>
+  </g>
+  <text x="228" y="585" font-size="12" text-anchor="middle">latent z<tspan dy="3" font-size="9">0</tspan></text>
+  <path d="M252,535 L284,535" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- noise source and add -->
+  <rect x="245" y="440" width="110" height="24" rx="4" fill="#d9efd9" stroke="#4d7a4d" stroke-width="1.2"/>
+  <text x="300" y="457" font-size="12" text-anchor="middle">noise n ~ N(0, I)</text>
+  <path d="M300,464 L300,519" stroke="#222" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+  <circle cx="300" cy="535" r="14" fill="#fff" stroke="#333" stroke-width="1.5"/>
+  <line x1="293" y1="535" x2="307" y2="535" stroke="#333" stroke-width="1.8"/><line x1="300" y1="528" x2="300" y2="542" stroke="#333" stroke-width="1.8"/>
+  <text x="300" y="567" font-size="10.5" text-anchor="middle">noised latent z<tspan dy="3" font-size="8">t</tspan></text>
+  <path d="M316,535 L345,535" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- U-Net (train) -->
+  <polygon points="348,505 392,520 392,550 348,565" fill="#ccc" stroke="#333" stroke-width="1.3"/>
+  <polygon points="436,505 396,520 396,550 436,565" fill="#ccc" stroke="#333" stroke-width="1.3"/>
+  <text x="392" y="496" font-size="12.5" font-weight="bold" text-anchor="middle">U-Net</text>
+  <!-- class condition (train) -->
+  <rect x="320" y="612" width="100" height="26" rx="4" fill="#ecd3ec" stroke="#8e3b8e" stroke-width="1.3"/>
+  <text x="370" y="629" font-size="12" text-anchor="middle" fill="#6b256b">class label c</text>
+  <path d="M385,612 L385,566" stroke="#8e3b8e" stroke-width="1.5" fill="none" marker-end="url(#ap)"/>
+
+  <path d="M440,535 L475,535" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="478" y="512" width="64" height="46" rx="4" fill="#fff" stroke="#333" stroke-width="1.3"/>
+  <text x="510" y="532" font-size="11.5" text-anchor="middle">predicted</text>
+  <text x="510" y="547" font-size="11.5" text-anchor="middle">noise</text>
+  <path d="M546,535 L590,535" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+  <rect x="592" y="512" width="70" height="46" rx="4" fill="#cfe8f7" stroke="#4aa3df" stroke-width="1.5"/>
+  <text x="627" y="532" font-size="12.5" font-weight="bold" text-anchor="middle">Loss</text>
+  <text x="627" y="548" font-size="11" text-anchor="middle">MSE vs. n</text>
+  <!-- target noise -->
+  <path d="M355,452 L627,452 L627,509" stroke="#777" stroke-width="1.3" stroke-dasharray="2 3" fill="none" marker-end="url(#ag)"/>
+  <!-- update -->
+  <path d="M627,560 L627,665 L432,665 L432,570" fill="none" stroke="#4aa3df" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#ab)"/>
+  <text x="530" y="657" font-size="11.5" fill="#2a7fb8" text-anchor="middle">gradient update (no DP)</text>
+
+  <!-- divider -->
+  <line x1="715" y1="420" x2="715" y2="680" stroke="#999" stroke-width="1.3" stroke-dasharray="5 4"/>
+
+  <!-- sampling header -->
+  <circle cx="752" cy="436" r="11" fill="#1f6f8b"/><text x="752" y="441" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+  <text x="769" y="441" font-size="13" font-weight="bold">sample 1,500 per class</text>
+
+  <!-- noise z_T -->
+  <g fill="#cfe8cf" stroke="#4d7a4d" stroke-width="1">
+    <rect x="750" y="515" width="13" height="13"/><rect x="763" y="515" width="13" height="13"/><rect x="776" y="515" width="13" height="13"/>
+    <rect x="750" y="528" width="13" height="13"/><rect x="763" y="528" width="13" height="13"/><rect x="776" y="528" width="13" height="13"/>
+    <rect x="750" y="541" width="13" height="13"/><rect x="763" y="541" width="13" height="13"/><rect x="776" y="541" width="13" height="13"/>
+  </g>
+  <text x="770" y="585" font-size="12" text-anchor="middle">random noise</text>
+  <text x="770" y="599" font-size="12" text-anchor="middle">z<tspan dy="3" font-size="9">T</tspan></text>
+  <path d="M794,535 L838,535" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- U-Net (sample) -->
+  <polygon points="842,505 886,520 886,550 842,565" fill="#ccc" stroke="#333" stroke-width="1.3"/>
+  <polygon points="930,505 890,520 890,550 930,565" fill="#ccc" stroke="#333" stroke-width="1.3"/>
+  <text x="886" y="496" font-size="12.5" font-weight="bold" text-anchor="middle">U-Net, T denoising steps</text>
+  <rect x="826" y="612" width="100" height="26" rx="4" fill="#ecd3ec" stroke="#8e3b8e" stroke-width="1.3"/>
+  <text x="876" y="629" font-size="12" text-anchor="middle" fill="#6b256b">class label c</text>
+  <path d="M876,612 L876,566" stroke="#8e3b8e" stroke-width="1.5" fill="none" marker-end="url(#ap)"/>
+
+  <path d="M934,535 L960,535" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- VAE decoder -->
+  <polygon points="962,520 998,505 998,565 962,550" fill="#ccc" stroke="#333" stroke-width="1.3"/>
+  <text x="980" y="585" font-size="12" text-anchor="middle">VAE</text>
+  <text x="980" y="599" font-size="12" text-anchor="middle">decoder</text>
+  <path d="M1002,535 L1030,535" stroke="#222" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- synthetic output -->
+  <use href="#ps" transform="translate(1048,512)"/>
+  <use href="#ps" transform="translate(1040,505)"/>
+  <use href="#ps" transform="translate(1032,498)"/>
+  <text x="1070" y="585" font-size="12" font-weight="bold" text-anchor="middle">synthetic patch</text>
+  <text x="1070" y="599" font-size="11" text-anchor="middle">to pool in step 2</text>
+
+  <!-- footnote -->
+  <text x="28" y="690" font-size="12" font-style="italic">CC-NET trains on the CBIS-DDSM training images without DP, and the reported ε covers classifier-head training.</text>
+</svg>
